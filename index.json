@@ -1,0 +1,335 @@
+{
+  "apps": [
+    {
+      "manifest": {
+        "name": "calculator",
+        "display_name": "Calculator",
+        "version": "0.1.0",
+        "description": "Add, subtract, multiply and divide, with brackets",
+        "translations": {
+          "ru": {
+            "display_name": "Калькулятор",
+            "description": "Сложение, вычитание, умножение и деление, со скобками"
+          },
+          "uz": {
+            "display_name": "Kalkulyator",
+            "description": "Qoʻshish, ayirish, koʻpaytirish va boʻlish, qavslar bilan"
+          }
+        }
+      },
+      "publisher": "s2ky2mqttooefye64yzs2nydwm",
+      "file": "calculator-0.1.0.wasm",
+      "size": 110411,
+      "sha256": "b05a6d359bff81a1afa8a44d79600a0a66b6cfadcf20834e03e7f979ba7c2458"
+    },
+    {
+      "manifest": {
+        "name": "calendar",
+        "display_name": "Calendar",
+        "version": "0.1.0",
+        "description": "The month, its days and your events, with reminders at their times",
+        "permissions": [
+          "storage",
+          "notify",
+          "background"
+        ],
+        "translations": {
+          "ru": {
+            "display_name": "Календарь",
+            "description": "Месяц, его дни и ваши события, с напоминаниями в их время"
+          },
+          "uz": {
+            "display_name": "Taqvim",
+            "description": "Oy, uning kunlari va tadbirlaringiz, vaqtida eslatmalar bilan"
+          }
+        }
+      },
+      "publisher": "s2ky2mqttooefye64yzs2nydwm",
+      "file": "calendar-0.1.0.wasm",
+      "size": 115323,
+      "sha256": "19eab06dec28da6e1ed7133328496c8f2fccf7113900da10eacbbe29ed3b1919"
+    },
+    {
+      "manifest": {
+        "name": "camera",
+        "display_name": "Camera",
+        "version": "0.1.0",
+        "description": "Take photos and videos",
+        "permissions": [
+          "camera",
+          "files"
+        ],
+        "translations": {
+          "ru": {
+            "display_name": "Камера",
+            "description": "Фото и видео"
+          },
+          "uz": {
+            "display_name": "Kamera",
+            "description": "Surat va video olish"
+          }
+        }
+      },
+      "publisher": "s2ky2mqttooefye64yzs2nydwm",
+      "file": "camera-0.1.0.wasm",
+      "size": 81914,
+      "sha256": "9c67121d7c2a08c73b529d0dddef2e629449d8f3586efd0c4c51f45ec4691c85"
+    },
+    {
+      "manifest": {
+        "name": "clock",
+        "display_name": "Clock",
+        "version": "0.1.0",
+        "description": "Alarms the phone rings on time, a clock, a stopwatch and a timer",
+        "permissions": [
+          "storage",
+          "alarm",
+          "background",
+          "notify"
+        ],
+        "translations": {
+          "ru": {
+            "display_name": "Часы",
+            "description": "Будильники, которые телефон звонит вовремя, часы, секундомер и таймер"
+          },
+          "uz": {
+            "display_name": "Soat",
+            "description": "Telefon oʻz vaqtida chaladigan budilniklar, soat, sekundomer va taymer"
+          }
+        }
+      },
+      "publisher": "s2ky2mqttooefye64yzs2nydwm",
+      "file": "clock-0.1.0.wasm",
+      "size": 506354,
+      "sha256": "af6a4eaaf37fe5ccdd877fe964bae2e708b5f4e9657906c01b7eb2e98254e865"
+    },
+    {
+      "manifest": {
+        "name": "contacts",
+        "display_name": "Contacts",
+        "version": "0.1.0",
+        "description": "The people you call and write to: a name for each number, kept by the phone",
+        "permissions": [
+          "contacts",
+          "telephony"
+        ],
+        "translations": {
+          "ru": {
+            "display_name": "Контакты",
+            "description": "Те, кому вы звоните и пишете: имя для каждого номера, хранится в телефоне"
+          },
+          "uz": {
+            "display_name": "Kontaktlar",
+            "description": "Qoʻngʻiroq qiladigan va yozadigan odamlaringiz: har bir raqam uchun ism, telefonda saqlanadi"
+          }
+        }
+      },
+      "publisher": "s2ky2mqttooefye64yzs2nydwm",
+      "file": "contacts-0.1.0.wasm",
+      "size": 145084,
+      "sha256": "409444c00c0459a4a81489666c17ef472e95ffd6986275c68dadd7e85102db32"
+    },
+    {
+      "manifest": {
+        "name": "files",
+        "display_name": "Files",
+        "version": "0.1.0",
+        "description": "Browse and manage the files on your phone",
+        "permissions": [
+          "files"
+        ],
+        "translations": {
+          "ru": {
+            "display_name": "Файлы",
+            "description": "Просмотр файлов на телефоне и управление ими"
+          },
+          "uz": {
+            "display_name": "Fayllar",
+            "description": "Telefondagi fayllarni koʻrish va boshqarish"
+          }
+        }
+      },
+      "publisher": "s2ky2mqttooefye64yzs2nydwm",
+      "file": "files-0.1.0.wasm",
+      "size": 148282,
+      "sha256": "06cf6f0a2479df8018e8d4eaceffd62ec3c49bb6658f6146edf8ea40a0f4d2a2"
+    },
+    {
+      "manifest": {
+        "name": "messages",
+        "display_name": "Messages",
+        "version": "0.1.0",
+        "description": "Text messages: your conversations, by your contacts' names, and new ones",
+        "permissions": [
+          "messaging",
+          "contacts"
+        ],
+        "translations": {
+          "ru": {
+            "display_name": "Сообщения",
+            "description": "SMS: ваши переписки с именами контактов и новые сообщения"
+          },
+          "uz": {
+            "display_name": "Xabarlar",
+            "description": "SMS xabarlar: kontaktlaringiz nomi bilan suhbatlaringiz va yangilari"
+          }
+        }
+      },
+      "publisher": "s2ky2mqttooefye64yzs2nydwm",
+      "file": "messages-0.1.0.wasm",
+      "size": 114585,
+      "sha256": "8d2e65782fc5de611fe75b3350591707a11e05a1ee1833386acfdf5099e03ae7"
+    },
+    {
+      "manifest": {
+        "name": "music",
+        "display_name": "Music",
+        "version": "0.1.0",
+        "description": "Play the songs on your phone",
+        "permissions": [
+          "files"
+        ],
+        "translations": {
+          "ru": {
+            "display_name": "Музыка",
+            "description": "Слушайте песни на телефоне"
+          },
+          "uz": {
+            "display_name": "Musiqa",
+            "description": "Telefondagi qoʻshiqlarni tinglash"
+          }
+        }
+      },
+      "publisher": "s2ky2mqttooefye64yzs2nydwm",
+      "file": "music-0.1.0.wasm",
+      "size": 168846,
+      "sha256": "25c0a53debb6c7f2555a3f9bb552e8abb11ece18d3a2adb4ef2884000f0d7925"
+    },
+    {
+      "manifest": {
+        "name": "notes",
+        "display_name": "Notes",
+        "version": "0.1.0",
+        "description": "Write notes, kept as you type",
+        "permissions": [
+          "storage"
+        ],
+        "translations": {
+          "ru": {
+            "display_name": "Заметки",
+            "description": "Пишите заметки, они сохраняются по мере ввода"
+          },
+          "uz": {
+            "display_name": "Eslatmalar",
+            "description": "Eslatmalar yozing, ular yozilishi bilan saqlanadi"
+          }
+        }
+      },
+      "publisher": "s2ky2mqttooefye64yzs2nydwm",
+      "file": "notes-0.1.0.wasm",
+      "size": 100155,
+      "sha256": "7b30907d88deba445ccf380acea2c07ce5893a533d28a4d25c6f144ea73d54e5"
+    },
+    {
+      "manifest": {
+        "name": "phone",
+        "display_name": "Phone",
+        "version": "0.1.0",
+        "description": "Call a number, call back a recent call, or call a contact",
+        "permissions": [
+          "telephony",
+          "contacts"
+        ],
+        "translations": {
+          "ru": {
+            "display_name": "Телефон",
+            "description": "Звоните на номер, перезванивайте по недавним вызовам или контактам"
+          },
+          "uz": {
+            "display_name": "Telefon",
+            "description": "Raqamga, soʻnggi qoʻngʻiroqqa yoki kontaktga qoʻngʻiroq qiling"
+          }
+        }
+      },
+      "publisher": "s2ky2mqttooefye64yzs2nydwm",
+      "file": "phone-0.1.0.wasm",
+      "size": 94527,
+      "sha256": "42d9fbecba3d02d66436a3967b389555e0152ecacac64f46b332c3ba62fd4011"
+    },
+    {
+      "manifest": {
+        "name": "photos",
+        "display_name": "Photos",
+        "version": "0.1.0",
+        "description": "Your photos and videos, day by day",
+        "permissions": [
+          "files"
+        ],
+        "translations": {
+          "ru": {
+            "display_name": "Фото",
+            "description": "Ваши фото и видео по дням"
+          },
+          "uz": {
+            "display_name": "Rasmlar",
+            "description": "Suratlar va videolaringiz, kunma-kun"
+          }
+        }
+      },
+      "publisher": "s2ky2mqttooefye64yzs2nydwm",
+      "file": "photos-0.1.0.wasm",
+      "size": 120865,
+      "sha256": "b48bd8b1f3a687b3f6579445317d28aac925e5d3f59202b4df395016297b7faa"
+    },
+    {
+      "manifest": {
+        "name": "todo",
+        "display_name": "Todo",
+        "version": "0.1.0",
+        "description": "Tasks to do, ticked off as they are done",
+        "permissions": [
+          "storage"
+        ],
+        "translations": {
+          "ru": {
+            "display_name": "Задачи",
+            "description": "Список дел, выполненное отмечается"
+          },
+          "uz": {
+            "display_name": "Vazifalar",
+            "description": "Qilinadigan ishlar, bajarilgani belgilanadi"
+          }
+        }
+      },
+      "publisher": "s2ky2mqttooefye64yzs2nydwm",
+      "file": "todo-0.1.0.wasm",
+      "size": 18467926,
+      "sha256": "be1ac17235cfecfc91928bd63ae9ec0c95e4cd8c6e5c0c50e8e63f43312ce44e"
+    },
+    {
+      "manifest": {
+        "name": "todo-cs",
+        "display_name": "Todo",
+        "version": "0.1.0",
+        "description": "Tasks to do, ticked off as they are done",
+        "permissions": [
+          "storage"
+        ],
+        "translations": {
+          "ru": {
+            "display_name": "Задачи",
+            "description": "Список дел, выполненное отмечается"
+          },
+          "uz": {
+            "display_name": "Vazifalar",
+            "description": "Qilinadigan ishlar, bajarilgani belgilanadi"
+          }
+        }
+      },
+      "publisher": "s2ky2mqttooefye64yzs2nydwm",
+      "file": "todo-cs-0.1.0.wasm",
+      "size": 4326627,
+      "sha256": "581dfbd4ff50cc9ead286368be81921e688cf08da8f29edb33a92a4e559addd9"
+    }
+  ]
+}

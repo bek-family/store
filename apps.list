@@ -1,0 +1,15 @@
+# The apps the store offers: each app's name, its repository, and the
+# commit published. publish.sh builds each at its commit and signs it.
+calculator https://github.com/bek-family/calculator a33330826125743d95ea056bfb0b142378d7ed8b
+calendar https://github.com/bek-family/calendar 50e4199a0d89ea7bff04a0f03a9be3463a11a3e2
+camera https://github.com/bek-family/camera 0f35268e29f9ee1dad4c82c0b4b8b0fed0b1a453
+clock https://github.com/bek-family/clock 50645916faaa739fb09498a5db79e6a02b648d91
+contacts https://github.com/bek-family/contacts df0448912840dc2e1e0b52dc555b43bb3c53e60d
+files https://github.com/bek-family/files a65fc3994183d22b6c4f93817e307e93fdf449ba
+messages https://github.com/bek-family/messages b959abc266bd90a2368d0acddb7896e0d374efd2
+music https://github.com/bek-family/music 14cdf7b884c4b81961e805470c2c4b46f90878c5
+notes https://github.com/bek-family/notes 9a2894c454b5033b578710c0423f05e703814611
+phone https://github.com/bek-family/phone f709eff8cb2fc4f5c22ed1bdeb17a9f9bc5c471a
+photos https://github.com/bek-family/photos 4d1be95651d0d52bd4c7969e66bb1b9cb195b99c
+todo https://github.com/bek-family/todo 08cfeb578de70892c5e0cbe6541c22c397f37fc7
+todo-cs https://github.com/bek-family/todo-cs 28533e1f46385ac3d63a338325ad3608c1a31541
