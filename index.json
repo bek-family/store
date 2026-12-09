@@ -133,7 +133,7 @@
       "manifest": {
         "name": "files",
         "display_name": "Files",
-        "version": "0.1.0",
+        "version": "0.2.0",
         "description": "Browse and manage the files on your phone",
         "permissions": [
           "files"
@@ -150,9 +150,9 @@
         }
       },
       "publisher": "s2ky2mqttooefye64yzs2nydwm",
-      "file": "files-0.1.0.wasm",
-      "size": 148282,
-      "sha256": "06cf6f0a2479df8018e8d4eaceffd62ec3c49bb6658f6146edf8ea40a0f4d2a2"
+      "file": "files-0.2.0.wasm",
+      "size": 165560,
+      "sha256": "87468c888db202b2fdea8ade4e96a324699f8595327e0eb78c12f181561aace8"
     },
     {
       "manifest": {
@@ -184,7 +184,7 @@
       "manifest": {
         "name": "music",
         "display_name": "Music",
-        "version": "0.1.0",
+        "version": "0.2.0",
         "description": "Play the songs on your phone",
         "permissions": [
           "files"
@@ -201,9 +201,9 @@
         }
       },
       "publisher": "s2ky2mqttooefye64yzs2nydwm",
-      "file": "music-0.1.0.wasm",
-      "size": 168846,
-      "sha256": "25c0a53debb6c7f2555a3f9bb552e8abb11ece18d3a2adb4ef2884000f0d7925"
+      "file": "music-0.2.0.wasm",
+      "size": 184644,
+      "sha256": "7d589e7b8cc68247bdd23950dbc191f3286ca3ffedcc19d6ef4454a6b8ca5288"
     },
     {
       "manifest": {
@@ -303,8 +303,8 @@
       },
       "publisher": "s2ky2mqttooefye64yzs2nydwm",
       "file": "todo-0.1.0.wasm",
-      "size": 18467926,
-      "sha256": "be1ac17235cfecfc91928bd63ae9ec0c95e4cd8c6e5c0c50e8e63f43312ce44e"
+      "size": 18460125,
+      "sha256": "d48ec0e506e1878e21a3f98fe66dd1940e8f4b81bed49338e3d66625b859541e"
     },
     {
       "manifest": {
@@ -329,7 +329,7 @@
       "publisher": "s2ky2mqttooefye64yzs2nydwm",
       "file": "todo-cs-0.1.0.wasm",
       "size": 4326627,
-      "sha256": "581dfbd4ff50cc9ead286368be81921e688cf08da8f29edb33a92a4e559addd9"
+      "sha256": "d5dd4bbac6be062d4ddc588fd6ca807486c951bb235b8e3c9b70b82c550f4dea"
     }
   ]
 }
