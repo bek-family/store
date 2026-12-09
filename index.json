@@ -260,7 +260,7 @@
       "manifest": {
         "name": "photos",
         "display_name": "Photos",
-        "version": "0.1.0",
+        "version": "0.2.0",
         "description": "Your photos and videos, day by day",
         "permissions": [
           "files"
@@ -277,9 +277,9 @@
         }
       },
       "publisher": "s2ky2mqttooefye64yzs2nydwm",
-      "file": "photos-0.1.0.wasm",
-      "size": 120865,
-      "sha256": "b48bd8b1f3a687b3f6579445317d28aac925e5d3f59202b4df395016297b7faa"
+      "file": "photos-0.2.0.wasm",
+      "size": 129227,
+      "sha256": "aaa6754e9218273841b827bac69ca84f51ff5ee45007ab4f20b277bce3303396"
     },
     {
       "manifest": {
