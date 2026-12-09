@@ -30,6 +30,7 @@ publisher (`s2ky2mqttooefye64yzs2nydwm`).
 | photos | Your photos and videos, day by day |
 | todo | Tasks to do — written in Python |
 | todo-cs | Tasks to do — the same, written in C# |
+| vault | Your passwords, sealed under one master password, never on the network |
 
 ## Publishing
 

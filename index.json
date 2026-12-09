@@ -330,6 +330,31 @@
       "file": "todo-cs-0.1.0.wasm",
       "size": 4326627,
       "sha256": "d5dd4bbac6be062d4ddc588fd6ca807486c951bb235b8e3c9b70b82c550f4dea"
+    },
+    {
+      "manifest": {
+        "name": "vault",
+        "display_name": "Vault",
+        "version": "0.1.0",
+        "description": "Your passwords, sealed under one master password, never on the network",
+        "permissions": [
+          "storage"
+        ],
+        "translations": {
+          "ru": {
+            "display_name": "Сейф",
+            "description": "Ваши пароли под одним главным паролем, никогда не в сети"
+          },
+          "uz": {
+            "display_name": "Seyf",
+            "description": "Parollaringiz bitta bosh parol ostida shifrlangan, internetga hech chiqmaydi"
+          }
+        }
+      },
+      "publisher": "s2ky2mqttooefye64yzs2nydwm",
+      "file": "vault-0.1.0.wasm",
+      "size": 304361,
+      "sha256": "eab3e529c157b6127b08c04cd003fca2ce42b46fa651000fc990599703092cdf"
     }
   ]
 }
