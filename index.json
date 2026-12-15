@@ -355,6 +355,38 @@
       "file": "vault-0.1.0.wasm",
       "size": 304361,
       "sha256": "eab3e529c157b6127b08c04cd003fca2ce42b46fa651000fc990599703092cdf"
+    },
+    {
+      "manifest": {
+        "name": "weather",
+        "display_name": "Weather",
+        "version": "0.1.0",
+        "description": "The weather now, for 24 hours and for a week, and the air's quality, in the cities you choose",
+        "permissions": [
+          "storage",
+          {
+            "network": [
+              "https://api.open-meteo.com",
+              "https://air-quality-api.open-meteo.com",
+              "https://geocoding-api.open-meteo.com"
+            ]
+          }
+        ],
+        "translations": {
+          "ru": {
+            "display_name": "Погода",
+            "description": "Погода сейчас, на сутки и на неделю, и качество воздуха в выбранных вами городах"
+          },
+          "uz": {
+            "display_name": "Ob-havo",
+            "description": "Siz tanlagan shaharlarda hozirgi, 24 soatlik va haftalik ob-havo hamda havo sifati"
+          }
+        }
+      },
+      "publisher": "s2ky2mqttooefye64yzs2nydwm",
+      "file": "weather-0.1.0.wasm",
+      "size": 430432,
+      "sha256": "33da79f8b263f6b8c8280b44a30b48bec4de2e8d044ea9eb642bd1cafb8b78b6"
     }
   ]
 }

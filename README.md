@@ -31,6 +31,7 @@ publisher (`s2ky2mqttooefye64yzs2nydwm`).
 | todo | Tasks to do — written in Python |
 | todo-cs | Tasks to do — the same, written in C# |
 | vault | Your passwords, sealed under one master password, never on the network |
+| weather | The weather now, for 24 hours and for a week, and the air's quality, from Open-Meteo |
 
 ## Publishing
 
