@@ -360,10 +360,11 @@
       "manifest": {
         "name": "weather",
         "display_name": "Weather",
-        "version": "0.1.0",
+        "version": "0.1.1",
         "description": "The weather now, for 24 hours and for a week, and the air's quality, in the cities you choose",
         "permissions": [
           "storage",
+          "network",
           {
             "network": [
               "https://api.open-meteo.com",
@@ -384,9 +385,9 @@
         }
       },
       "publisher": "s2ky2mqttooefye64yzs2nydwm",
-      "file": "weather-0.1.0.wasm",
-      "size": 430432,
-      "sha256": "33da79f8b263f6b8c8280b44a30b48bec4de2e8d044ea9eb642bd1cafb8b78b6"
+      "file": "weather-0.1.1.wasm",
+      "size": 430442,
+      "sha256": "f1a93bd651b6a6a6a7b968f83c96f00d2c44f6f8db21ab1c232677c3deda9f97"
     }
   ]
 }
