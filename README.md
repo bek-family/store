@@ -10,6 +10,12 @@ url: https://bek-family.github.io/store
 key: b0531834dd3facc0df47934664f1698e8743b026cb72be14ae25c98f2639f44f
 ```
 
+**Bek Store**, the program that shows it, is on the
+[releases page](https://github.com/bek-family/store/releases/latest), for
+Linux (`sudo apt install ./bek-store_0.1.0_amd64.deb`: Ubuntu 26.04,
+Debian 14) and for Android 9 and later (`bek-store-0.1.0.apk`). Its source is
+in [bek-browser](https://github.com/bek-family/bek-browser).
+
 A browser or a phone installs an app only when it is what `index.json`
 says it is — its size, SHA-256, publisher and manifest — and `index.sig`,
 over the index, holds for the key above. Updates come only from the same
