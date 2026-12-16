@@ -20,7 +20,84 @@
       "publisher": "s2ky2mqttooefye64yzs2nydwm",
       "file": "calculator-0.1.0.wasm",
       "size": 110411,
-      "sha256": "b05a6d359bff81a1afa8a44d79600a0a66b6cfadcf20834e03e7f979ba7c2458"
+      "sha256": "b05a6d359bff81a1afa8a44d79600a0a66b6cfadcf20834e03e7f979ba7c2458",
+      "page": {
+        "category": "tools",
+        "publisher": "bek-family",
+        "updated": "2026-11-22",
+        "website": "",
+        "icon": {
+          "file": "pages/calculator/icon.png",
+          "width": 512,
+          "height": 512,
+          "size": 141073,
+          "sha256": "a4e25eb16913e7003b50516ae0b92d2d1a934dffb9d0f308b66572ce681c6a0e"
+        },
+        "texts": {
+          "en": {
+            "description": "A calculator that shows the result while you type. What you type is along the top, what it comes to is under it, and = puts the result in its place so that you can go on from it.\n\nTimes and divide come before plus and minus, and brackets come first. A bracket after a number multiplies it: 2(3+4) is 14. A bracket left open is closed at the end.\n\nDividing by zero, an unfinished expression or a number too large is said in words, not with a code. It asks the device for nothing: no network, no files, no storage.",
+            "news": "The first version."
+          },
+          "ru": {
+            "description": "Калькулятор, который показывает результат, пока вы печатаете. Выражение — сверху, результат — под ним, а = ставит результат на место выражения, чтобы считать дальше.\n\nУмножение и деление выполняются раньше сложения и вычитания, скобки — раньше всего. Скобка после числа умножает его: 2(3+4) — это 14. Незакрытая скобка закрывается в конце.\n\nО делении на ноль, незаконченном выражении и слишком большом числе сказано словами, а не кодом. Приложению не нужно ничего: ни интернета, ни файлов, ни памяти.",
+            "news": "Первая версия."
+          },
+          "uz": {
+            "description": "Natijani yozayotganingizdayoq koʻrsatadigan kalkulyator. Yozganingiz yuqorida, natijasi uning ostida turadi; = natijani yozganingiz oʻrniga qoʻyadi va hisobni davom ettirasiz.\n\nKoʻpaytirish va boʻlish qoʻshish va ayirishdan oldin bajariladi, qavslar esa hammasidan oldin. Sondan keyingi qavs unga koʻpaytiriladi: 2(3+4) — 14. Ochiq qolgan qavs oxirida yopiladi.\n\nNolga boʻlish, tugallanmagan ifoda yoki juda katta son kod bilan emas, soʻz bilan aytiladi. Ilova qurilmadan hech narsa soʻramaydi: na internet, na fayllar, na xotira.",
+            "news": "Birinchi versiya."
+          }
+        },
+        "shots": {
+          "en": [
+            {
+              "file": "pages/calculator/shots/en-1.png",
+              "width": 536,
+              "height": 984,
+              "size": 10989,
+              "sha256": "be2e7518ed74c876e7fd0e76754d0b179dad41690aae8e1b820b92e0a35d7b5a"
+            },
+            {
+              "file": "pages/calculator/shots/en-2.png",
+              "width": 536,
+              "height": 984,
+              "size": 10895,
+              "sha256": "1fc42e01bdda8139957fc247567e93baff1183a299ef2f722dd73e2a9de304be"
+            }
+          ],
+          "ru": [
+            {
+              "file": "pages/calculator/shots/ru-1.png",
+              "width": 536,
+              "height": 984,
+              "size": 10989,
+              "sha256": "be2e7518ed74c876e7fd0e76754d0b179dad41690aae8e1b820b92e0a35d7b5a"
+            },
+            {
+              "file": "pages/calculator/shots/ru-2.png",
+              "width": 536,
+              "height": 984,
+              "size": 10895,
+              "sha256": "1fc42e01bdda8139957fc247567e93baff1183a299ef2f722dd73e2a9de304be"
+            }
+          ],
+          "uz": [
+            {
+              "file": "pages/calculator/shots/uz-1.png",
+              "width": 536,
+              "height": 984,
+              "size": 10989,
+              "sha256": "be2e7518ed74c876e7fd0e76754d0b179dad41690aae8e1b820b92e0a35d7b5a"
+            },
+            {
+              "file": "pages/calculator/shots/uz-2.png",
+              "width": 536,
+              "height": 984,
+              "size": 10895,
+              "sha256": "1fc42e01bdda8139957fc247567e93baff1183a299ef2f722dd73e2a9de304be"
+            }
+          ]
+        }
+      }
     },
     {
       "manifest": {
@@ -47,7 +124,105 @@
       "publisher": "s2ky2mqttooefye64yzs2nydwm",
       "file": "calendar-0.1.0.wasm",
       "size": 115323,
-      "sha256": "19eab06dec28da6e1ed7133328496c8f2fccf7113900da10eacbbe29ed3b1919"
+      "sha256": "19eab06dec28da6e1ed7133328496c8f2fccf7113900da10eacbbe29ed3b1919",
+      "page": {
+        "category": "productivity",
+        "publisher": "bek-family",
+        "updated": "2026-11-22",
+        "website": "",
+        "icon": {
+          "file": "pages/calendar/icon.png",
+          "width": 512,
+          "height": 512,
+          "size": 128660,
+          "sha256": "cabb3602b18e4b16fdd56b749de7eba1cb353926f198601064d774fa6f45ced9"
+        },
+        "texts": {
+          "en": {
+            "description": "A month at a glance. Today is filled, a dot marks the days with events, and a tap on a day lists its events in the order of their times.\n\nAdding one takes a moment: its title, its day, its time on two steppers, and whether to be reminded of it. One button always brings you back to today.\n\nYour events stay on the device: the app never uses the network. Reminders come as notifications on a Bek phone; on a computer and on Android the app keeps your events but does not remind you yet.",
+            "news": "The first version."
+          },
+          "ru": {
+            "description": "Весь месяц на одном экране. Сегодняшний день выделен, точка отмечает дни с событиями, а нажатие на день показывает его события по порядку.\n\nДобавить событие — дело минуты: название, день, время и нужно ли напомнить. Одна кнопка всегда возвращает к сегодняшнему дню.\n\nСобытия остаются на устройстве: приложение не выходит в сеть. Напоминания приходят уведомлениями на телефоне Bek; на компьютере и на Android приложение хранит события, но пока не напоминает о них.",
+            "news": "Первая версия."
+          },
+          "uz": {
+            "description": "Bir oy bir qarashda. Bugungi kun ajratib koʻrsatiladi, tadbiri bor kunlarda nuqta turadi, kunni bossangiz, tadbirlari vaqti boʻyicha chiqadi.\n\nTadbir qoʻshish bir zumda: nomi, kuni, vaqti va eslatish kerakmi-yoʻqmi. Bitta tugma sizni doim bugungi kunga qaytaradi.\n\nTadbirlaringiz qurilmada qoladi: ilova internetdan foydalanmaydi. Eslatmalar Bek telefonida bildirishnoma boʻlib keladi; kompyuterda va Androidda ilova tadbirlarni saqlaydi, lekin hozircha eslatmaydi.",
+            "news": "Birinchi versiya."
+          }
+        },
+        "shots": {
+          "en": [
+            {
+              "file": "pages/calendar/shots/en-1.png",
+              "width": 536,
+              "height": 984,
+              "size": 17791,
+              "sha256": "65170dbcfd58a7aaf91c850827c960e08ce647260372ff9b5b42644e6f190eb8"
+            },
+            {
+              "file": "pages/calendar/shots/en-2.png",
+              "width": 536,
+              "height": 984,
+              "size": 10484,
+              "sha256": "21eab04535f2dd3faadc0d875707446ac75c9e89bc775ee61de2e5995d57380c"
+            },
+            {
+              "file": "pages/calendar/shots/en-3.png",
+              "width": 536,
+              "height": 984,
+              "size": 16684,
+              "sha256": "09c5f096383d90ddacb3a234ce5892dddc4a786fc11b8742b7a041c926012fcc"
+            }
+          ],
+          "ru": [
+            {
+              "file": "pages/calendar/shots/ru-1.png",
+              "width": 536,
+              "height": 984,
+              "size": 17822,
+              "sha256": "c58bc739a22e3003f0e88396fbaf75ae8d5455139de33606ea8ca4f7f8f4f5a2"
+            },
+            {
+              "file": "pages/calendar/shots/ru-2.png",
+              "width": 536,
+              "height": 984,
+              "size": 11935,
+              "sha256": "1ef97a2a99633e8a9a0b535b36bc5626eee6ca17e18606375155005b2bdb751e"
+            },
+            {
+              "file": "pages/calendar/shots/ru-3.png",
+              "width": 536,
+              "height": 984,
+              "size": 16664,
+              "sha256": "7b49a193c5f1b0d3415dd90439722ed2b8f08cd24e755837a25de36d8ba2df4f"
+            }
+          ],
+          "uz": [
+            {
+              "file": "pages/calendar/shots/uz-1.png",
+              "width": 536,
+              "height": 984,
+              "size": 17476,
+              "sha256": "1067ca29336bfadc8fdca370051fb69c630e5446bdd6940b08e5426ad4340298"
+            },
+            {
+              "file": "pages/calendar/shots/uz-2.png",
+              "width": 536,
+              "height": 984,
+              "size": 11322,
+              "sha256": "cdffdc03074f92daa5495e43f1b9e9acc4a3703907f94767658a798e58d96def"
+            },
+            {
+              "file": "pages/calendar/shots/uz-3.png",
+              "width": 536,
+              "height": 984,
+              "size": 16400,
+              "sha256": "e5c760da0e5ab6de6d1810ea5845d88714884f545edc1a9757b8e4636b115443"
+            }
+          ]
+        }
+      }
     },
     {
       "manifest": {
@@ -73,7 +248,85 @@
       "publisher": "s2ky2mqttooefye64yzs2nydwm",
       "file": "camera-0.1.0.wasm",
       "size": 81914,
-      "sha256": "9c67121d7c2a08c73b529d0dddef2e629449d8f3586efd0c4c51f45ec4691c85"
+      "sha256": "9c67121d7c2a08c73b529d0dddef2e629449d8f3586efd0c4c51f45ec4691c85",
+      "page": {
+        "category": "media",
+        "publisher": "bek-family",
+        "updated": "2026-11-22",
+        "website": "",
+        "bek_phone": true,
+        "icon": {
+          "file": "pages/camera/icon.png",
+          "width": 512,
+          "height": 512,
+          "size": 149782,
+          "sha256": "4fc44b199c6de5bc8468da7c83505708f0677c102c9e23b727c1041d0d49c5b8"
+        },
+        "texts": {
+          "en": {
+            "description": "The Bek phone's camera. The view fills the screen's width, the shutter is under your thumb, and one button turns to the front camera and back.\n\nPhotos go to Pictures and videos to Movies, named by when they were taken. While a video records, a red dot and its time show at the top. The newest photo is on the gallery's button, and a tap opens Photos.\n\nIt needs a Bek phone's camera. On a computer and on Android it opens and says that there is none.",
+            "news": "The first version."
+          },
+          "ru": {
+            "description": "Камера телефона Bek. Изображение — во всю ширину экрана, кнопка съёмки — под большим пальцем, а ещё одна кнопка переключает на фронтальную камеру и обратно.\n\nФото попадают в папку изображений, видео — в папку видео, с именами по времени съёмки. Во время записи сверху видны красная точка и время. Последний снимок — на кнопке галереи, нажатие открывает «Фото».\n\nНужна камера телефона Bek. На компьютере и на Android приложение откроется и скажет, что камеры нет.",
+            "news": "Первая версия."
+          },
+          "uz": {
+            "description": "Bek telefonining kamerasi. Koʻrinish ekranning butun enini egallaydi, suratga olish tugmasi barmogʻingiz ostida, bitta tugma old kameraga oʻtkazadi va qaytaradi.\n\nSuratlar «Rasmlar», videolar «Videolar» jildiga olingan vaqti nomi bilan tushadi. Video yozilayotganda yuqorida qizil nuqta va vaqt koʻrinib turadi. Eng yangi surat galereya tugmasida, bossangiz, Rasmlar ochiladi.\n\nUnga Bek telefonining kamerasi kerak. Kompyuterda va Androidda ilova ochiladi va kamera yoʻqligini aytadi.",
+            "news": "Birinchi versiya."
+          }
+        },
+        "shots": {
+          "en": [
+            {
+              "file": "pages/camera/shots/en-1.jpg",
+              "width": 536,
+              "height": 984,
+              "size": 52851,
+              "sha256": "3655449744fb9e0fb4a6c735352d62d20bdcd4d3b6dc1c35ca5a939ee2b2bcd8"
+            },
+            {
+              "file": "pages/camera/shots/en-2.jpg",
+              "width": 536,
+              "height": 984,
+              "size": 51299,
+              "sha256": "cac8ca86bb157923c25e592063674fb8d27647c6f5fc4d4f418a472de249cb3b"
+            }
+          ],
+          "ru": [
+            {
+              "file": "pages/camera/shots/ru-1.jpg",
+              "width": 536,
+              "height": 984,
+              "size": 52829,
+              "sha256": "e93d28190a9d50b80265ec2e24937e7e01c2495acc1893c26e4508e4e0877674"
+            },
+            {
+              "file": "pages/camera/shots/ru-2.jpg",
+              "width": 536,
+              "height": 984,
+              "size": 51297,
+              "sha256": "40b97de8a555d115f7a89927c53087b55c7bed9292cbd77b6c1ceb89937e683b"
+            }
+          ],
+          "uz": [
+            {
+              "file": "pages/camera/shots/uz-1.jpg",
+              "width": 536,
+              "height": 984,
+              "size": 52836,
+              "sha256": "669a97aa6bbf1acb95b5df1f9bd6782acd048721c4277da9763e0d128f7760b9"
+            },
+            {
+              "file": "pages/camera/shots/uz-2.jpg",
+              "width": 536,
+              "height": 984,
+              "size": 51298,
+              "sha256": "10e9cb301044ff15447f0f68a5395860ce8264c486158c5f0b6709dab1cfa4c5"
+            }
+          ]
+        }
+      }
     },
     {
       "manifest": {
@@ -101,7 +354,105 @@
       "publisher": "s2ky2mqttooefye64yzs2nydwm",
       "file": "clock-0.1.0.wasm",
       "size": 506354,
-      "sha256": "af6a4eaaf37fe5ccdd877fe964bae2e708b5f4e9657906c01b7eb2e98254e865"
+      "sha256": "af6a4eaaf37fe5ccdd877fe964bae2e708b5f4e9657906c01b7eb2e98254e865",
+      "page": {
+        "category": "tools",
+        "publisher": "bek-family",
+        "updated": "2026-11-22",
+        "website": "",
+        "icon": {
+          "file": "pages/clock/icon.png",
+          "width": 512,
+          "height": 512,
+          "size": 145106,
+          "sha256": "f3c5c6851d9d77c321c3cf405c7e0253c75b9e469d2f90f6f5f03fa1a1ed1a1e"
+        },
+        "texts": {
+          "en": {
+            "description": "Four clocks in one: alarms, the time in other cities, a stopwatch and a timer.\n\nAn alarm has its time, its days and a label, and says how long is left until it rings. The clock shows fourteen cities, from London to Tokyo, each with its own summer time. The stopwatch keeps its laps, and both it and the timer count on while the app is closed.\n\nOn a Bek phone alarms ring even when the phone sleeps. On a computer and on Android they do not ring yet: there the app is for the world clock, the stopwatch and the timer on the screen.",
+            "news": "The first version."
+          },
+          "ru": {
+            "description": "Четыре вида часов в одном приложении: будильники, время в других городах, секундомер и таймер.\n\nУ будильника есть время, дни и название, и видно, сколько осталось до сигнала. Часы показывают четырнадцать городов, от Лондона до Токио, с учётом летнего времени. Секундомер хранит круги; он и таймер продолжают считать, когда приложение закрыто.\n\nНа телефоне Bek будильник звонит, даже когда телефон спит. На компьютере и на Android он пока не звонит: там приложение — для мирового времени, секундомера и таймера на экране.",
+            "news": "Первая версия."
+          },
+          "uz": {
+            "description": "Bitta ilovada toʻrtta soat: budilniklar, boshqa shaharlar vaqti, sekundomer va taymer.\n\nBudilnikning vaqti, kunlari va nomi bor, u jiringlashiga qancha qolganini ham aytadi. Soat Londondan Tokiogacha oʻn toʻrt shaharni yozgi vaqti bilan koʻrsatadi. Sekundomer davralarni saqlaydi; u ham, taymer ham ilova yopiq paytda hisoblashda davom etadi.\n\nBek telefonida budilnik telefon uxlab yotganda ham jiringlaydi. Kompyuterda va Androidda hozircha jiringlamaydi: u yerda ilova dunyo vaqti, sekundomer va ekrandagi taymer uchun.",
+            "news": "Birinchi versiya."
+          }
+        },
+        "shots": {
+          "en": [
+            {
+              "file": "pages/clock/shots/en-1.png",
+              "width": 536,
+              "height": 984,
+              "size": 16921,
+              "sha256": "0054bf5287b02350eea5025b3134e6d23707da31a496e8a52b2bc7d78d5523dd"
+            },
+            {
+              "file": "pages/clock/shots/en-2.png",
+              "width": 536,
+              "height": 984,
+              "size": 16019,
+              "sha256": "9f0f19b4a93b155e5967632887d025a358fe49f125d633c646e35cb48d6d6b41"
+            },
+            {
+              "file": "pages/clock/shots/en-3.png",
+              "width": 536,
+              "height": 984,
+              "size": 13263,
+              "sha256": "02f30ec46957f8a1c097ba9f9aaa96dd9479183c21e7c86e46a029ccfff8df2b"
+            }
+          ],
+          "ru": [
+            {
+              "file": "pages/clock/shots/ru-1.png",
+              "width": 536,
+              "height": 984,
+              "size": 18249,
+              "sha256": "59914dc29c67e69857b41ec2c339f690e311f93467ee3017d40be2fdc1c2510e"
+            },
+            {
+              "file": "pages/clock/shots/ru-2.png",
+              "width": 536,
+              "height": 984,
+              "size": 16288,
+              "sha256": "350741d669d481767b9fa5fe248c5b4af725194e4517c42c53fbe0bc18e5c2ab"
+            },
+            {
+              "file": "pages/clock/shots/ru-3.png",
+              "width": 536,
+              "height": 984,
+              "size": 14129,
+              "sha256": "fdd32b2c2f7607da765bcfd408eb51f791e3a21616e2f5a1339bb022b0c20d07"
+            }
+          ],
+          "uz": [
+            {
+              "file": "pages/clock/shots/uz-1.png",
+              "width": 536,
+              "height": 984,
+              "size": 17975,
+              "sha256": "49d63f14c6aefaba8c89ea222ea18fbe1a684f6e7b3f36d3b8ff898a93d9f360"
+            },
+            {
+              "file": "pages/clock/shots/uz-2.png",
+              "width": 536,
+              "height": 984,
+              "size": 16758,
+              "sha256": "3c78b09b60d1e53656e871061c0fec1ad5f3f7e463268cfa04b02245a3bcba0c"
+            },
+            {
+              "file": "pages/clock/shots/uz-3.png",
+              "width": 536,
+              "height": 984,
+              "size": 14047,
+              "sha256": "653f83e179c633e682e20acd4d34d02f8a65e20ea048941c2076d5dadc8f90ee"
+            }
+          ]
+        }
+      }
     },
     {
       "manifest": {
@@ -127,7 +478,106 @@
       "publisher": "s2ky2mqttooefye64yzs2nydwm",
       "file": "contacts-0.1.0.wasm",
       "size": 145084,
-      "sha256": "409444c00c0459a4a81489666c17ef472e95ffd6986275c68dadd7e85102db32"
+      "sha256": "409444c00c0459a4a81489666c17ef472e95ffd6986275c68dadd7e85102db32",
+      "page": {
+        "category": "communication",
+        "publisher": "bek-family",
+        "updated": "2026-11-22",
+        "website": "",
+        "bek_phone": true,
+        "icon": {
+          "file": "pages/contacts/icon.png",
+          "width": 512,
+          "height": 512,
+          "size": 123652,
+          "sha256": "cbee085b674662b1fde01807aa75bedcd989555a42258a6db47fbdb15410bce7"
+        },
+        "texts": {
+          "en": {
+            "description": "The people you call and write to, in the order of their names. A search finds them by name or by the digits of their number.\n\nA contact's page has their number with a button to call and one to write, and the last five calls with them. A number typed wrong is said at once, before it is saved.\n\nThe phone keeps the contacts, so Phone, Messages and the call screen say the same names. That is why it needs a Bek phone: on a computer and on Android the list starts empty each time, and nothing added stays.",
+            "news": "The first version."
+          },
+          "ru": {
+            "description": "Люди, которым вы звоните и пишете, по порядку имён. Поиск находит их по имени или по цифрам номера.\n\nНа странице контакта — номер с кнопками звонка и сообщения и последние пять звонков. Об ошибке в номере сказано сразу, до сохранения.\n\nКонтакты хранит телефон, поэтому «Телефон», «Сообщения» и экран звонка показывают одни и те же имена. Для этого и нужен телефон Bek: на компьютере и на Android список каждый раз пуст, и добавленное не сохраняется.",
+            "news": "Первая версия."
+          },
+          "uz": {
+            "description": "Qoʻngʻiroq qiladigan va yozadigan odamlaringiz, ismi boʻyicha tartibda. Qidiruv ularni ismidan yoki raqamining bir qismidan topadi.\n\nKontakt sahifasida raqami, qoʻngʻiroq va xabar tugmalari hamda u bilan oxirgi beshta qoʻngʻiroq bor. Notoʻgʻri yozilgan raqam saqlashdan oldin darrov aytiladi.\n\nKontaktlarni telefon saqlaydi, shuning uchun Telefon, Xabarlar va qoʻngʻiroq ekrani bir xil ismlarni koʻrsatadi. Shu sababli unga Bek telefoni kerak: kompyuterda va Androidda roʻyxat har safar boʻsh ochiladi, qoʻshilgani saqlanmaydi.",
+            "news": "Birinchi versiya."
+          }
+        },
+        "shots": {
+          "en": [
+            {
+              "file": "pages/contacts/shots/en-1.png",
+              "width": 536,
+              "height": 984,
+              "size": 20869,
+              "sha256": "a6bb6deb8eb4e0e66bfd7e0c4718f9cfd6f6102ab225daa3280006b020d8961e"
+            },
+            {
+              "file": "pages/contacts/shots/en-2.png",
+              "width": 536,
+              "height": 984,
+              "size": 12020,
+              "sha256": "5cb863e5aaeb1a79f2f4b24c6b83ff579255ce3ef7a5233367833283ad647f14"
+            },
+            {
+              "file": "pages/contacts/shots/en-3.png",
+              "width": 536,
+              "height": 984,
+              "size": 19880,
+              "sha256": "51e1120b1e92513bacc99ae2fa967b05f40e96284de586d25cb7c00665845112"
+            }
+          ],
+          "ru": [
+            {
+              "file": "pages/contacts/shots/ru-1.png",
+              "width": 536,
+              "height": 984,
+              "size": 22021,
+              "sha256": "0107f9f8d9ace0579999f16f1c7cd6bf442e4fabd88c10ecaf7ad5b3eb1e5784"
+            },
+            {
+              "file": "pages/contacts/shots/ru-2.png",
+              "width": 536,
+              "height": 984,
+              "size": 13037,
+              "sha256": "de12b191268dfb177d2e5d1dbd04aa3bceff7c65cd97381ab9bdc297201a4218"
+            },
+            {
+              "file": "pages/contacts/shots/ru-3.png",
+              "width": 536,
+              "height": 984,
+              "size": 21119,
+              "sha256": "be011340ec086b86bf3eeb11dd31a4ff51adeb35cd7e9ec290bdcfcf0e381a26"
+            }
+          ],
+          "uz": [
+            {
+              "file": "pages/contacts/shots/uz-1.png",
+              "width": 536,
+              "height": 984,
+              "size": 21099,
+              "sha256": "5d7a1c659cba6a3cddd17185dc02102d1511a9c4a5cb7747288e5e4127f47a04"
+            },
+            {
+              "file": "pages/contacts/shots/uz-2.png",
+              "width": 536,
+              "height": 984,
+              "size": 12331,
+              "sha256": "c607bf33fde8a82f91f3f845635db9192c2c71ed06fb7fa81f0c654e8516b311"
+            },
+            {
+              "file": "pages/contacts/shots/uz-3.png",
+              "width": 536,
+              "height": 984,
+              "size": 20188,
+              "sha256": "5e8ad907b2df90544cf4b714138436ca8a9ae25767bfcd0c735848da71f8fee9"
+            }
+          ]
+        }
+      }
     },
     {
       "manifest": {
@@ -152,7 +602,105 @@
       "publisher": "s2ky2mqttooefye64yzs2nydwm",
       "file": "files-0.2.0.wasm",
       "size": 165560,
-      "sha256": "87468c888db202b2fdea8ade4e96a324699f8595327e0eb78c12f181561aace8"
+      "sha256": "87468c888db202b2fdea8ade4e96a324699f8595327e0eb78c12f181561aace8",
+      "page": {
+        "category": "tools",
+        "publisher": "bek-family",
+        "updated": "2026-12-09",
+        "website": "",
+        "icon": {
+          "file": "pages/files/icon.png",
+          "width": 512,
+          "height": 512,
+          "size": 124681,
+          "sha256": "f50f5dc4b72204be28ffce55e08cfba0c592161b49b932dd9829f569c037146d"
+        },
+        "texts": {
+          "en": {
+            "description": "Your files in order. Recent shows the newest first, day by day, with their pictures; Browse has the documents, images, videos and music, and the folders with how much each holds.\n\nA picture, a text or a song opens right there. Make a folder, find your way by the path at the top, and delete a file once you have said yes.\n\nOn a computer and on Android the app has folders of its own, which Music and Photos share. Add files copies in what you pick, and Save a copy puts a file where you want it. It sees nothing else of your device.",
+            "news": "Add files from your computer or phone, and save a copy of any file where you want it."
+          },
+          "ru": {
+            "description": "Файлы в порядке. «Недавние» показывают новые файлы по дням, с миниатюрами; в «Обзоре» — документы, изображения, видео, музыка и папки с числом файлов в каждой.\n\nКартинка, текст или песня открываются прямо здесь. Создавайте папки, возвращайтесь по пути наверху, удаляйте лишнее после подтверждения.\n\nНа компьютере и на Android у приложения свои папки, общие с «Музыкой» и «Фото». «Добавить файлы» копирует выбранное вами, «Сохранить копию» кладёт файл куда нужно. Остального на устройстве оно не видит.",
+            "news": "Добавляйте файлы с компьютера или телефона и сохраняйте копию любого файла куда нужно."
+          },
+          "uz": {
+            "description": "Fayllaringiz tartibda. «Soʻnggilar» eng yangilarini kunma-kun, rasmlari bilan koʻrsatadi; «Koʻrish»da hujjatlar, rasmlar, videolar, musiqa va jildlar, har birida nechta fayl borligi bilan.\n\nRasm, matn yoki qoʻshiq shu yerning oʻzida ochiladi. Jild yarating, yuqoridagi yoʻl orqali qayting, keraksiz faylni tasdiqlab oʻchiring.\n\nKompyuterda va Androidda ilovaning oʻz jildlari bor, ularni Musiqa va Rasmlar ham koʻradi. «Fayl qoʻshish» siz tanlagan fayllarni nusxalaydi, «Nusxasini saqlash» esa faylni istagan joyingizga qoʻyadi. Qurilmangizdagi boshqa hech narsani koʻrmaydi.",
+            "news": "Kompyuter yoki telefoningizdan fayl qoʻshing va istalgan faylning nusxasini kerakli joyga saqlang."
+          }
+        },
+        "shots": {
+          "en": [
+            {
+              "file": "pages/files/shots/en-1.jpg",
+              "width": 536,
+              "height": 984,
+              "size": 103561,
+              "sha256": "8cadb268ef0a99a7ed879525fe7c92a0a61eb8b87237a5796b7c95c2ec06896f"
+            },
+            {
+              "file": "pages/files/shots/en-2.png",
+              "width": 536,
+              "height": 984,
+              "size": 14406,
+              "sha256": "8ee87a493b1980a7934f0915a14b0413ccc6818d9e146cc7a0ae6d39f493941a"
+            },
+            {
+              "file": "pages/files/shots/en-3.png",
+              "width": 536,
+              "height": 984,
+              "size": 10650,
+              "sha256": "9d739522e52d2759b55f7b8c018db0ac2ec79b466b5b7425cba07d0211c045b0"
+            }
+          ],
+          "ru": [
+            {
+              "file": "pages/files/shots/ru-1.jpg",
+              "width": 536,
+              "height": 984,
+              "size": 106485,
+              "sha256": "ff4c62e65aab86344556d177aa14b4921e3022f1000fe9677136e547f9063075"
+            },
+            {
+              "file": "pages/files/shots/ru-2.png",
+              "width": 536,
+              "height": 984,
+              "size": 16155,
+              "sha256": "32e9acb60adde0311212934994c22ef7bcf4c7cba26341df6c30b071e08af695"
+            },
+            {
+              "file": "pages/files/shots/ru-3.png",
+              "width": 536,
+              "height": 984,
+              "size": 12112,
+              "sha256": "7f0817798a37a0a3fc3c6d2b61184e67114e85782ed70c9c80e1372503479d5d"
+            }
+          ],
+          "uz": [
+            {
+              "file": "pages/files/shots/uz-1.jpg",
+              "width": 536,
+              "height": 984,
+              "size": 104932,
+              "sha256": "095a3f453b29cde7ea7d881fd1614edb745e1ca1ce057ba5d809265760c573af"
+            },
+            {
+              "file": "pages/files/shots/uz-2.png",
+              "width": 536,
+              "height": 984,
+              "size": 14159,
+              "sha256": "f79ae04ba7862bdac4ba7fe1f6f3291a3c250801d46dd42fb92a21ee8610841e"
+            },
+            {
+              "file": "pages/files/shots/uz-3.png",
+              "width": 536,
+              "height": 984,
+              "size": 11471,
+              "sha256": "07e57c27080d6cf0806eee5e1bdefb645745679917ea0594dfb784ae1bcc0bd9"
+            }
+          ]
+        }
+      }
     },
     {
       "manifest": {
@@ -178,7 +726,106 @@
       "publisher": "s2ky2mqttooefye64yzs2nydwm",
       "file": "messages-0.1.0.wasm",
       "size": 114585,
-      "sha256": "8d2e65782fc5de611fe75b3350591707a11e05a1ee1833386acfdf5099e03ae7"
+      "sha256": "8d2e65782fc5de611fe75b3350591707a11e05a1ee1833386acfdf5099e03ae7",
+      "page": {
+        "category": "communication",
+        "publisher": "bek-family",
+        "updated": "2026-11-22",
+        "website": "",
+        "bek_phone": true,
+        "icon": {
+          "file": "pages/messages/icon.png",
+          "width": 512,
+          "height": 512,
+          "size": 125601,
+          "sha256": "101c28e5d4f0dfe29c406a4ad7201dc4e2472aa70ccf0bb8a4566694163804ba"
+        },
+        "texts": {
+          "en": {
+            "description": "Text messages on the Bek phone. Conversations are listed with the latest first, each under the contact's name.\n\nA conversation opens on its last message, with what you write at the foot. To start a new one, type a few digits and pick the contact from those it finds. A message shows as being sent until it has gone.\n\nIt sends and reads messages through a Bek phone's SIM card. On a computer and on Android it has nothing to send with.",
+            "news": "The first version."
+          },
+          "ru": {
+            "description": "SMS на телефоне Bek. Переписки — от самых новых, под именами контактов.\n\nПереписка открывается на последнем сообщении, поле ввода — внизу. Чтобы начать новую, наберите несколько цифр и выберите контакт из найденных. Пока сообщение не ушло, видно, что оно отправляется.\n\nСообщения отправляются и читаются через SIM-карту телефона Bek. На компьютере и на Android отправлять их нечем.",
+            "news": "Первая версия."
+          },
+          "uz": {
+            "description": "Bek telefonidagi SMS xabarlar. Suhbatlar eng yangisidan boshlab, kontakt nomi bilan chiqadi.\n\nSuhbat oxirgi xabaridan ochiladi, yozish joyi pastda. Yangi suhbat uchun raqamning bir necha xonasini yozing va topilgan kontaktni tanlang. Xabar ketguncha «yuborilmoqda» deb turadi.\n\nU xabarlarni Bek telefonining SIM kartasi orqali yuboradi va oʻqiydi. Kompyuterda va Androidda xabar yuborib boʻlmaydi.",
+            "news": "Birinchi versiya."
+          }
+        },
+        "shots": {
+          "en": [
+            {
+              "file": "pages/messages/shots/en-1.png",
+              "width": 536,
+              "height": 984,
+              "size": 18241,
+              "sha256": "c4c2c5a70cdc5def010082d8c8f5f7d28163df9713c66d5daab2ecdf7e64218b"
+            },
+            {
+              "file": "pages/messages/shots/en-2.png",
+              "width": 536,
+              "height": 984,
+              "size": 16730,
+              "sha256": "b42969dc83f5dd33580858424465fdaf05fa3c5647f3a353039188fdf3be4f8c"
+            },
+            {
+              "file": "pages/messages/shots/en-3.png",
+              "width": 536,
+              "height": 984,
+              "size": 20601,
+              "sha256": "124a1f95d603608feca93b0d44d4707803a6b4af395f90ea471b903712ea4dfb"
+            }
+          ],
+          "ru": [
+            {
+              "file": "pages/messages/shots/ru-1.png",
+              "width": 536,
+              "height": 984,
+              "size": 18566,
+              "sha256": "b0db4b7c30c06a76a7bccad14614846558ad2240345a6860a1f3502f95b0fd4a"
+            },
+            {
+              "file": "pages/messages/shots/ru-2.png",
+              "width": 536,
+              "height": 984,
+              "size": 15857,
+              "sha256": "6ddbff08cc1232d66718135a14d178fadf74e26d2dba48838236ba74704e4cc0"
+            },
+            {
+              "file": "pages/messages/shots/ru-3.png",
+              "width": 536,
+              "height": 984,
+              "size": 21803,
+              "sha256": "3a39b73e11f2774b72e2cc97a556cfd56b5796a18fbce15c3d4df1ac7c08b77f"
+            }
+          ],
+          "uz": [
+            {
+              "file": "pages/messages/shots/uz-1.png",
+              "width": 536,
+              "height": 984,
+              "size": 17513,
+              "sha256": "9a4ab56f2c05125b82c129f26d753b6c168f907d8679d26a5476a0908e710323"
+            },
+            {
+              "file": "pages/messages/shots/uz-2.png",
+              "width": 536,
+              "height": 984,
+              "size": 16405,
+              "sha256": "3271bf5eb1eaf1d17c7c174edd92722280f06c1a7d383861963a67ecc40d8d0b"
+            },
+            {
+              "file": "pages/messages/shots/uz-3.png",
+              "width": 536,
+              "height": 984,
+              "size": 20681,
+              "sha256": "1e16f21ccf6b62566cacb1b42f0c6499a3272465e75215ae65cdb02621d052ba"
+            }
+          ]
+        }
+      }
     },
     {
       "manifest": {
@@ -203,7 +850,105 @@
       "publisher": "s2ky2mqttooefye64yzs2nydwm",
       "file": "music-0.2.0.wasm",
       "size": 184644,
-      "sha256": "7d589e7b8cc68247bdd23950dbc191f3286ca3ffedcc19d6ef4454a6b8ca5288"
+      "sha256": "7d589e7b8cc68247bdd23950dbc191f3286ca3ffedcc19d6ef4454a6b8ca5288",
+      "page": {
+        "category": "media",
+        "publisher": "bek-family",
+        "updated": "2026-12-09",
+        "website": "",
+        "icon": {
+          "file": "pages/music/icon.png",
+          "width": 512,
+          "height": 512,
+          "size": 148137,
+          "sha256": "414febbd58abcc4215a6480825688685401044570590076df6db12ffb66f0c49"
+        },
+        "texts": {
+          "en": {
+            "description": "Your own songs, with no account and no network. MP3, FLAC, Ogg Vorbis, WAV and M4A are listed by title, artist and album, with their covers.\n\nTap a song and the rest play after it. The player has the cover large, a bar to move along the song, shuffle, and repeat for all or for one. Leave the player and what plays stays at the foot of the list.\n\nAdd songs copies the ones you pick, as many as you like, into the app's Music folder. Your files stay where they were.",
+            "news": "Add songs from your computer or phone, as many as you like at once."
+          },
+          "ru": {
+            "description": "Ваши песни — без аккаунта и без сети. MP3, FLAC, Ogg Vorbis, WAV и M4A — по названию, исполнителю и альбому, с обложками.\n\nНажмите на песню — остальные зазвучат следом. В плеере — большая обложка, полоса перемотки, случайный порядок и повтор всех или одной. Вышли из плеера — играющая песня остаётся внизу списка.\n\n«Добавить песни» копирует выбранные, сколько угодно сразу, в папку «Музыка» приложения. Ваши файлы остаются на месте.",
+            "news": "Добавляйте песни с компьютера или телефона, сколько угодно сразу."
+          },
+          "uz": {
+            "description": "Oʻz qoʻshiqlaringiz, hisobsiz va internetsiz. MP3, FLAC, Ogg Vorbis, WAV va M4A fayllar nomi, ijrochisi va albomi boʻyicha, muqovasi bilan chiqadi.\n\nQoʻshiqni bossangiz, qolganlari ham ketma-ket ijro etiladi. Pleyerda katta muqova, qoʻshiq ichida surish chizigʻi, aralashtirish va takrorlash bor: hammasini yoki bittasini. Pleyerdan chiqsangiz, ijro roʻyxat pastida qoladi.\n\n«Qoʻshiq qoʻshish» siz tanlagan qoʻshiqlarni, nechta boʻlsa ham, ilovaning Musiqa jildiga nusxalaydi. Asl fayllaringiz joyida qoladi.",
+            "news": "Kompyuter yoki telefoningizdan birdaniga istagancha qoʻshiq qoʻshing."
+          }
+        },
+        "shots": {
+          "en": [
+            {
+              "file": "pages/music/shots/en-1.png",
+              "width": 536,
+              "height": 984,
+              "size": 22622,
+              "sha256": "6cead34d0f94548bdc3c9f2041499ca9544764d17ea28bcf0c1e92d9bc9e493d"
+            },
+            {
+              "file": "pages/music/shots/en-2.png",
+              "width": 536,
+              "height": 984,
+              "size": 15381,
+              "sha256": "8f5ad882ca8014d96ed500d5ad763d393417b1ad59954521a22c78ee00de443e"
+            },
+            {
+              "file": "pages/music/shots/en-3.jpg",
+              "width": 536,
+              "height": 984,
+              "size": 78357,
+              "sha256": "e8a37706d8de194e954ad8b2f78100765b7a82e90199c5d7c2da56ea1cb7caa5"
+            }
+          ],
+          "ru": [
+            {
+              "file": "pages/music/shots/ru-1.png",
+              "width": 536,
+              "height": 984,
+              "size": 23072,
+              "sha256": "f28a8c152d0b02f085b0719807e8dcbb952ad47b4b37836a9c7678aa8c5a2ee9"
+            },
+            {
+              "file": "pages/music/shots/ru-2.png",
+              "width": 536,
+              "height": 984,
+              "size": 15510,
+              "sha256": "d408c5140ca2ce466555b918ffa8d4417aca7311d7c5cf9ea41649ee81dd06d7"
+            },
+            {
+              "file": "pages/music/shots/ru-3.jpg",
+              "width": 536,
+              "height": 984,
+              "size": 78583,
+              "sha256": "e5948da35ce88c97ccd42ac8d9bec48cf7380124dddc7f3bba91c9921fe181fd"
+            }
+          ],
+          "uz": [
+            {
+              "file": "pages/music/shots/uz-1.png",
+              "width": 536,
+              "height": 984,
+              "size": 22992,
+              "sha256": "09073c7cc3dd4d61b10a9382ac5a9293b5afcf5edc0d2a2edece2c6811d058d4"
+            },
+            {
+              "file": "pages/music/shots/uz-2.png",
+              "width": 536,
+              "height": 984,
+              "size": 15525,
+              "sha256": "1f74ea676bcb0ae93bd9569044fa5e5783194f0fb12fe78aed6c12133fdf1085"
+            },
+            {
+              "file": "pages/music/shots/uz-3.jpg",
+              "width": 536,
+              "height": 984,
+              "size": 78950,
+              "sha256": "bc3bfe6eed1004620ebde33174202875895d224725cca5c4a5887ec36cd8977f"
+            }
+          ]
+        }
+      }
     },
     {
       "manifest": {
@@ -228,7 +973,105 @@
       "publisher": "s2ky2mqttooefye64yzs2nydwm",
       "file": "notes-0.1.0.wasm",
       "size": 100155,
-      "sha256": "7b30907d88deba445ccf380acea2c07ce5893a533d28a4d25c6f144ea73d54e5"
+      "sha256": "7b30907d88deba445ccf380acea2c07ce5893a533d28a4d25c6f144ea73d54e5",
+      "page": {
+        "category": "productivity",
+        "publisher": "bek-family",
+        "updated": "2026-11-22",
+        "website": "",
+        "icon": {
+          "file": "pages/notes/icon.png",
+          "width": 512,
+          "height": 512,
+          "size": 120305,
+          "sha256": "3c15322d99bdfaa4fd045d345bf5669161eaea28068da7442c687830207a716f"
+        },
+        "texts": {
+          "en": {
+            "description": "Notes with nothing in the way. Tap +, write a title and the text, and go back: it is kept as you type, with no button to save.\n\nEach note is a card with its title and first words, and the one you changed last is at the top. Swipe a card to delete it; Undo puts it back.\n\nYour notes stay on this device. The app has no network and asks for no account.",
+            "news": "Swipe a note away to delete it, with Undo to put it back."
+          },
+          "ru": {
+            "description": "Заметки без лишнего. Нажмите +, напишите заголовок и текст и вернитесь назад: всё сохраняется, пока вы печатаете, кнопки «Сохранить» нет.\n\nКаждая заметка — карточка с заголовком и первыми словами, последняя изменённая — сверху. Смахните карточку, чтобы удалить; «Отменить» вернёт её.\n\nЗаметки остаются на этом устройстве. Приложение не выходит в сеть и не просит аккаунта.",
+            "news": "Заметку можно смахнуть, чтобы удалить, а «Отменить» вернёт её."
+          },
+          "uz": {
+            "description": "Ortiqcha narsasiz eslatmalar. + ni bosing, sarlavha va matnni yozing, orqaga qayting: yozganingiz oʻsha zahoti saqlanadi, saqlash tugmasi yoʻq.\n\nHar bir eslatma sarlavhasi va birinchi soʻzlari bilan alohida kartada, oxirgi oʻzgartirganingiz eng yuqorida. Oʻchirish uchun kartani suring; «Qaytarish» uni joyiga qoʻyadi.\n\nEslatmalaringiz shu qurilmada qoladi. Ilova internetga chiqmaydi va hisob soʻramaydi.",
+            "news": "Eslatmani surib oʻchiring, «Qaytarish» uni joyiga qoʻyadi."
+          }
+        },
+        "shots": {
+          "en": [
+            {
+              "file": "pages/notes/shots/en-1.png",
+              "width": 536,
+              "height": 984,
+              "size": 24406,
+              "sha256": "19675228b6c1fe443b17bf9f195aacb72eb959945243711fa4624028933c33a9"
+            },
+            {
+              "file": "pages/notes/shots/en-2.png",
+              "width": 536,
+              "height": 984,
+              "size": 16100,
+              "sha256": "8e870b04b15c360e0d48ee6c200e14af895f534a9bfe39216b3201806d5c5074"
+            },
+            {
+              "file": "pages/notes/shots/en-3.png",
+              "width": 536,
+              "height": 984,
+              "size": 23472,
+              "sha256": "9830973d34b2c90a0c67d0be27bf1e33ae1a45ea453bba2b18483fd13cd2cac2"
+            }
+          ],
+          "ru": [
+            {
+              "file": "pages/notes/shots/ru-1.png",
+              "width": 536,
+              "height": 984,
+              "size": 25152,
+              "sha256": "57acf3f9c58424a0039da505dae9e26950eef392b831b4ace5c01645f20d8ebe"
+            },
+            {
+              "file": "pages/notes/shots/ru-2.png",
+              "width": 536,
+              "height": 984,
+              "size": 16126,
+              "sha256": "beb5cda392e1ac0cdf80e5ccf7fd4305c368e51b16c6fb506d248347f507d19f"
+            },
+            {
+              "file": "pages/notes/shots/ru-3.png",
+              "width": 536,
+              "height": 984,
+              "size": 24378,
+              "sha256": "a36b0be9feaca8d7ed06b926be869b4d4ad2ca85029ac7f7fc52eb57cff703c7"
+            }
+          ],
+          "uz": [
+            {
+              "file": "pages/notes/shots/uz-1.png",
+              "width": 536,
+              "height": 984,
+              "size": 25096,
+              "sha256": "7fbf1d63d8257ab13cd66c8f3b29a31999ce23108ca8add3267fbf250e6d4fa6"
+            },
+            {
+              "file": "pages/notes/shots/uz-2.png",
+              "width": 536,
+              "height": 984,
+              "size": 16902,
+              "sha256": "ac36bc01c727814bea75215a76aebea4c052786b2b6983af212c1eea6e3feb91"
+            },
+            {
+              "file": "pages/notes/shots/uz-3.png",
+              "width": 536,
+              "height": 984,
+              "size": 24155,
+              "sha256": "01fb70b3203b7b45886119ad2bfa3fe048a9b77d1cd9a925368be3572cdecc94"
+            }
+          ]
+        }
+      }
     },
     {
       "manifest": {
@@ -254,7 +1097,106 @@
       "publisher": "s2ky2mqttooefye64yzs2nydwm",
       "file": "phone-0.1.0.wasm",
       "size": 94527,
-      "sha256": "42d9fbecba3d02d66436a3967b389555e0152ecacac64f46b332c3ba62fd4011"
+      "sha256": "42d9fbecba3d02d66436a3967b389555e0152ecacac64f46b332c3ba62fd4011",
+      "page": {
+        "category": "communication",
+        "publisher": "bek-family",
+        "updated": "2026-11-22",
+        "website": "",
+        "bek_phone": true,
+        "icon": {
+          "file": "pages/phone/icon.png",
+          "width": 512,
+          "height": 512,
+          "size": 159445,
+          "sha256": "14767aa0b09d53d1c8bd9561e27b5b8f742d04e2d34b0d5df7874d4e708a64e2"
+        },
+        "texts": {
+          "en": {
+            "description": "The Bek phone's dialer, in three tabs. The keypad has large keys and says whose number you are typing.\n\nRecents has every call, made, received and missed, with its time; a tap calls back. Contacts has everyone you can call with one tap.\n\nIt calls through a Bek phone's SIM card. On a computer and on Android there is nothing to call with.",
+            "news": "The first version."
+          },
+          "ru": {
+            "description": "Звонки на телефоне Bek, в трёх вкладках. На клавиатуре крупные кнопки, и видно, чей номер вы набираете.\n\nВ «Недавних» — все звонки, исходящие, входящие и пропущенные, со временем; нажатие перезванивает. В «Контактах» — все, кому можно позвонить одним нажатием.\n\nЗвонит через SIM-карту телефона Bek. На компьютере и на Android звонить нечем.",
+            "news": "Первая версия."
+          },
+          "uz": {
+            "description": "Bek telefonining qoʻngʻiroq ilovasi, uchta boʻlimda. Klaviaturaning tugmalari katta, kimning raqamini terayotganingiz ham yozib turiladi.\n\n«Soʻnggilar»da kiruvchi, chiquvchi va javobsiz barcha qoʻngʻiroqlar vaqti bilan; bossangiz, qayta qoʻngʻiroq qiladi. «Kontaktlar»da bir bosishda qoʻngʻiroq qilinadigan odamlaringiz.\n\nU Bek telefonining SIM kartasi orqali qoʻngʻiroq qiladi. Kompyuterda va Androidda qoʻngʻiroq qilib boʻlmaydi.",
+            "news": "Birinchi versiya."
+          }
+        },
+        "shots": {
+          "en": [
+            {
+              "file": "pages/phone/shots/en-1.png",
+              "width": 536,
+              "height": 984,
+              "size": 14637,
+              "sha256": "891c69bc656e114df3150feb48106606b55559317a478859c57da9b7d40f8bd1"
+            },
+            {
+              "file": "pages/phone/shots/en-2.png",
+              "width": 536,
+              "height": 984,
+              "size": 22348,
+              "sha256": "6467e7eae1be29db7e78591982c9d9802f1289355835b2cfb104f4eea0cb5391"
+            },
+            {
+              "file": "pages/phone/shots/en-3.png",
+              "width": 536,
+              "height": 984,
+              "size": 20249,
+              "sha256": "0a297b79747dcbce16d3dd5c401cc57c88b32b84bd5a3417d70a1b7a125a4941"
+            }
+          ],
+          "ru": [
+            {
+              "file": "pages/phone/shots/ru-1.png",
+              "width": 536,
+              "height": 984,
+              "size": 14887,
+              "sha256": "c625e8a3bcc2e4629b3570c4485c26fb3a40301aa0a10be88a9c5879b7c8448b"
+            },
+            {
+              "file": "pages/phone/shots/ru-2.png",
+              "width": 536,
+              "height": 984,
+              "size": 23911,
+              "sha256": "b51e8168529f1775f62041dca61bb40aa763b1596851a6a4eeeee24674752e85"
+            },
+            {
+              "file": "pages/phone/shots/ru-3.png",
+              "width": 536,
+              "height": 984,
+              "size": 20940,
+              "sha256": "6ff854d5dcc6291e683706e722439da4fdfb3373c216d920f0c4c4491cccc474"
+            }
+          ],
+          "uz": [
+            {
+              "file": "pages/phone/shots/uz-1.png",
+              "width": 536,
+              "height": 984,
+              "size": 14771,
+              "sha256": "580c60cd6c63b4cc175034ef4be71bec0fd0c7951e1115abd6a56fe4c68e185e"
+            },
+            {
+              "file": "pages/phone/shots/uz-2.png",
+              "width": 536,
+              "height": 984,
+              "size": 22394,
+              "sha256": "d255a7a4f348d807ebad033076e432628cb11ee9a11af007da9074826ddf9f9b"
+            },
+            {
+              "file": "pages/phone/shots/uz-3.png",
+              "width": 536,
+              "height": 984,
+              "size": 20521,
+              "sha256": "77b350a4bbac99c01ced6a2a344570f7f8608d2eb8d4748f6fa2fb44ade26794"
+            }
+          ]
+        }
+      }
     },
     {
       "manifest": {
@@ -279,7 +1221,105 @@
       "publisher": "s2ky2mqttooefye64yzs2nydwm",
       "file": "photos-0.2.0.wasm",
       "size": 129227,
-      "sha256": "aaa6754e9218273841b827bac69ca84f51ff5ee45007ab4f20b277bce3303396"
+      "sha256": "aaa6754e9218273841b827bac69ca84f51ff5ee45007ab4f20b277bce3303396",
+      "page": {
+        "category": "media",
+        "publisher": "bek-family",
+        "updated": "2026-12-09",
+        "website": "",
+        "icon": {
+          "file": "pages/photos/icon.png",
+          "width": 512,
+          "height": 512,
+          "size": 143214,
+          "sha256": "7ea3427b5d951019b640a166941f00b09833d43191dc66a5969d60f96677f9e3"
+        },
+        "texts": {
+          "en": {
+            "description": "A gallery by days: Today, Yesterday, and every day before, with photos and videos side by side.\n\nA tap shows one whole on a dark stage; swipe or use the arrows to go to the next. Videos play with their sound, and Delete asks first.\n\nAdd photos and Add videos copy in what you pick from your computer or phone, and Save a copy puts one back wherever you want. Everything stays on the device. On Android videos do not play yet.",
+            "news": "Add photos and videos from your computer or phone, and save a copy of any of them."
+          },
+          "ru": {
+            "description": "Галерея по дням: сегодня, вчера и все дни до этого, фото и видео рядом.\n\nНажатие открывает снимок целиком на тёмном фоне; к следующему — смахиванием или стрелками. Видео идут со звуком, а перед удалением приложение спросит.\n\n«Добавить фото» и «Добавить видео» копируют выбранное с компьютера или телефона, «Сохранить копию» кладёт снимок куда нужно. Всё остаётся на устройстве. На Android видео пока не воспроизводятся.",
+            "news": "Добавляйте фото и видео с компьютера или телефона и сохраняйте копию любого из них."
+          },
+          "uz": {
+            "description": "Kunma-kun galereya: Bugun, Kecha va undan oldingi har bir kun, suratlar va videolar yonma-yon.\n\nBossangiz, surat qorongʻi fonda toʻliq ochiladi; keyingisiga surib yoki strelka bilan oʻtasiz. Videolar ovozi bilan ijro etiladi, oʻchirishdan oldin soʻraladi.\n\n«Rasm qoʻshish» va «Video qoʻshish» kompyuter yoki telefoningizdan tanlaganlaringizni nusxalaydi, «Nusxasini saqlash» istagan joyingizga qoʻyadi. Hammasi qurilmada qoladi. Androidda videolar hozircha ijro etilmaydi.",
+            "news": "Kompyuter yoki telefoningizdan surat va video qoʻshing, istalganining nusxasini saqlang."
+          }
+        },
+        "shots": {
+          "en": [
+            {
+              "file": "pages/photos/shots/en-1.jpg",
+              "width": 536,
+              "height": 984,
+              "size": 96928,
+              "sha256": "900edf03a66b8f6fca09856eac7f8422bcbafe0847e3b8205b821e0d8265b92f"
+            },
+            {
+              "file": "pages/photos/shots/en-2.jpg",
+              "width": 536,
+              "height": 984,
+              "size": 42355,
+              "sha256": "fb7a6b75a9a605c77143587626cb27c37549a4b3953ecef9cdfd00cb7020685b"
+            },
+            {
+              "file": "pages/photos/shots/en-3.jpg",
+              "width": 536,
+              "height": 984,
+              "size": 49780,
+              "sha256": "10e059aabcac375b6a299c9e000f25f520c9d874f99e2703d17114bf07689b26"
+            }
+          ],
+          "ru": [
+            {
+              "file": "pages/photos/shots/ru-1.jpg",
+              "width": 536,
+              "height": 984,
+              "size": 96529,
+              "sha256": "a485e058380ef08df49cea6917441cd3445a1a556a1f20ba316ad2268ca93841"
+            },
+            {
+              "file": "pages/photos/shots/ru-2.jpg",
+              "width": 536,
+              "height": 984,
+              "size": 42695,
+              "sha256": "9df5f602f375d4ebda5557309dd3b79a8a0700890243174af000a89127bcf6a6"
+            },
+            {
+              "file": "pages/photos/shots/ru-3.jpg",
+              "width": 536,
+              "height": 984,
+              "size": 49410,
+              "sha256": "4c5b8275a7ea007937bce3690a7cc49edecd615c5b0b4b7fa8ef523d000e63bd"
+            }
+          ],
+          "uz": [
+            {
+              "file": "pages/photos/shots/uz-1.jpg",
+              "width": 536,
+              "height": 984,
+              "size": 96434,
+              "sha256": "07df5fc9d76a2db992a80c96c8932a0ce6dfe619e4579c3feb4eab1c4d59ccfe"
+            },
+            {
+              "file": "pages/photos/shots/uz-2.jpg",
+              "width": 536,
+              "height": 984,
+              "size": 42403,
+              "sha256": "9bc42fd15dc987acd986b9063ed4e7aef260714c731a4eb79aa77e965f19e3a8"
+            },
+            {
+              "file": "pages/photos/shots/uz-3.jpg",
+              "width": 536,
+              "height": 984,
+              "size": 49397,
+              "sha256": "771ff3b4100c92a14c6ada997e70678b528b2c7d1adc6dccb1bf733438f5b882"
+            }
+          ]
+        }
+      }
     },
     {
       "manifest": {
@@ -304,7 +1344,84 @@
       "publisher": "s2ky2mqttooefye64yzs2nydwm",
       "file": "todo-0.1.0.wasm",
       "size": 18460125,
-      "sha256": "d48ec0e506e1878e21a3f98fe66dd1940e8f4b81bed49338e3d66625b859541e"
+      "sha256": "d48ec0e506e1878e21a3f98fe66dd1940e8f4b81bed49338e3d66625b859541e",
+      "page": {
+        "category": "productivity",
+        "publisher": "bek-family",
+        "updated": "2026-11-23",
+        "website": "https://github.com/bek-family/todo",
+        "icon": {
+          "file": "pages/todo/icon.png",
+          "width": 512,
+          "height": 512,
+          "size": 138505,
+          "sha256": "dd64c086d49208bf3b7c62440fc95f0484956100e5905ca18081c9e729488221"
+        },
+        "texts": {
+          "en": {
+            "description": "A list of things to do, and nothing more. Type a task, press Enter, type the next; tap one when it is done.\n\nFilters show every task, those left or those done, and the line above the list counts how many are left. Swipe a task away to delete it, or clear all the done ones at once; Undo puts them back.\n\nThis is the Todo written in Python, with its source open to read. It carries Python in it, so it takes about 18 MB; Todo in C# is the same app in a smaller package, with a list of its own.",
+            "news": "The first version."
+          },
+          "ru": {
+            "description": "Список дел и ничего лишнего. Напишите задачу, нажмите Enter, пишите следующую; готовую отметьте нажатием.\n\nФильтры показывают все задачи, оставшиеся или выполненные, а строка над списком считает, сколько осталось. Смахните задачу, чтобы удалить, или уберите сразу все готовые; «Отменить» вернёт их.\n\nЭто «Задачи» на Python, с открытым исходным кодом. Внутри сам Python, поэтому приложение занимает около 18 МБ; «Задачи» на C# — то же приложение поменьше, со своим списком.",
+            "news": "Первая версия."
+          },
+          "uz": {
+            "description": "Qilinadigan ishlar roʻyxati, ortiqchasiz. Vazifani yozing, Enter bosing, keyingisini yozing; bajarilganini bosib belgilang.\n\nSaralash hamma vazifani, qolganlarini yoki bajarilganlarini koʻrsatadi, roʻyxat ustida nechta qolgani yoziladi. Vazifani surib oʻchiring yoki bajarilganlarini birdaniga tozalang; «Qaytarish» joyiga qoʻyadi.\n\nBu Python tilida yozilgan Vazifalar, kodi ochiq. Ichida Python bor, shuning uchun 18 MB atrofida joy oladi; C# dagi Vazifalar — shu ilovaning ixchamroq nusxasi, roʻyxati alohida.",
+            "news": "Birinchi versiya."
+          }
+        },
+        "shots": {
+          "en": [
+            {
+              "file": "pages/todo/shots/en-1.png",
+              "width": 536,
+              "height": 984,
+              "size": 12241,
+              "sha256": "ded349eb8effce68b487a9e70957df1bf9f3b3f88ad882d51703fd5d0147f358"
+            },
+            {
+              "file": "pages/todo/shots/en-2.png",
+              "width": 536,
+              "height": 984,
+              "size": 12419,
+              "sha256": "7e3caf05fed07f48d94549684058753df1e4efe09a73e1ff59b42ce08212c3bd"
+            }
+          ],
+          "ru": [
+            {
+              "file": "pages/todo/shots/ru-1.png",
+              "width": 536,
+              "height": 984,
+              "size": 14205,
+              "sha256": "9a2325c61998f9ddd3b3c2ce6ddab548d919b0b15e30d6839c190a2672fef993"
+            },
+            {
+              "file": "pages/todo/shots/ru-2.png",
+              "width": 536,
+              "height": 984,
+              "size": 14347,
+              "sha256": "566b2058df29b06b4c881d228e3e62f5149e74b0e88c927fccc0cf5954d9c330"
+            }
+          ],
+          "uz": [
+            {
+              "file": "pages/todo/shots/uz-1.png",
+              "width": 536,
+              "height": 984,
+              "size": 14927,
+              "sha256": "5b9d6849a71a1a70d0df5aded9655bf6107d62ff127bb5c46b118dcdbfa5ce23"
+            },
+            {
+              "file": "pages/todo/shots/uz-2.png",
+              "width": 536,
+              "height": 984,
+              "size": 15047,
+              "sha256": "0693fb7899c0f37abcbd27988fb4f19debf325b485a52060e71eab37d9da82f0"
+            }
+          ]
+        }
+      }
     },
     {
       "manifest": {
@@ -329,7 +1446,84 @@
       "publisher": "s2ky2mqttooefye64yzs2nydwm",
       "file": "todo-cs-0.1.0.wasm",
       "size": 4326627,
-      "sha256": "d5dd4bbac6be062d4ddc588fd6ca807486c951bb235b8e3c9b70b82c550f4dea"
+      "sha256": "d5dd4bbac6be062d4ddc588fd6ca807486c951bb235b8e3c9b70b82c550f4dea",
+      "page": {
+        "category": "productivity",
+        "publisher": "bek-family",
+        "updated": "2026-11-23",
+        "website": "https://github.com/bek-family/todo-cs",
+        "icon": {
+          "file": "pages/todo-cs/icon.png",
+          "width": 512,
+          "height": 512,
+          "size": 137406,
+          "sha256": "62bac6ab141959fc7a5fd765b3bfbedc906d2cc24dcce7cecbc53def2cc0809a"
+        },
+        "texts": {
+          "en": {
+            "description": "The same to-do list as Todo, written in C#: a task typed and added with Enter, ticked with a tap, swiped away to delete, with Undo.\n\nCompiled ahead of time, it takes about 4 MB instead of 18. Its list is its own: tasks in the one app do not show in the other.\n\nIts source is open, for those who want to see how one app is made in two languages. Install either; you need only one of them.",
+            "news": "The first version."
+          },
+          "ru": {
+            "description": "Тот же список дел, что и «Задачи», но на C#: задача добавляется клавишей Enter, отмечается нажатием, удаляется смахиванием, с отменой.\n\nСобран заранее в машинный код и занимает около 4 МБ вместо 18. Список у него свой: задачи одного приложения не видны в другом.\n\nИсходный код открыт — для тех, кому интересно, как одно приложение пишется на двух языках. Достаточно установить любое из двух.",
+            "news": "Первая версия."
+          },
+          "uz": {
+            "description": "Vazifalar ilovasining C# tilida yozilgan nusxasi: vazifa yozilib, Enter bilan qoʻshiladi, bosib belgilanadi, surib oʻchiriladi, «Qaytarish» ham bor.\n\nOldindan kompilyatsiya qilingani uchun 18 emas, 4 MB atrofida joy oladi. Roʻyxati oʻziniki: bir ilovadagi vazifalar ikkinchisida koʻrinmaydi.\n\nKodi ochiq: bitta ilova ikki tilda qanday yozilishini koʻrmoqchi boʻlganlar uchun. Istalganini oʻrnating, sizga bittasi yetadi.",
+            "news": "Birinchi versiya."
+          }
+        },
+        "shots": {
+          "en": [
+            {
+              "file": "pages/todo-cs/shots/en-1.png",
+              "width": 536,
+              "height": 984,
+              "size": 11683,
+              "sha256": "fdad3a43e540550b2611d90ad07648a814d84d4196bbcd0d09b9e8cca0149af1"
+            },
+            {
+              "file": "pages/todo-cs/shots/en-2.png",
+              "width": 536,
+              "height": 984,
+              "size": 11490,
+              "sha256": "b0e5212686bf4efb2d8e580f8a5620ffd6a30cc22b7ae15f3e97b25cc4215430"
+            }
+          ],
+          "ru": [
+            {
+              "file": "pages/todo-cs/shots/ru-1.png",
+              "width": 536,
+              "height": 984,
+              "size": 14080,
+              "sha256": "6d353edfae8241be2f60beb0f846f8c8d00803f55443a67f633c75349f4a4150"
+            },
+            {
+              "file": "pages/todo-cs/shots/ru-2.png",
+              "width": 536,
+              "height": 984,
+              "size": 13890,
+              "sha256": "7ae7b265b0ed5e3b1b1daf05865b9218de9b4f993f3c72e53c997939905e12f8"
+            }
+          ],
+          "uz": [
+            {
+              "file": "pages/todo-cs/shots/uz-1.png",
+              "width": 536,
+              "height": 984,
+              "size": 14374,
+              "sha256": "454cb94ec6e9b89084400b59bfe078f6899441fa448ab7e9f01a4017d6586fbd"
+            },
+            {
+              "file": "pages/todo-cs/shots/uz-2.png",
+              "width": 536,
+              "height": 984,
+              "size": 14280,
+              "sha256": "22fd4a5d35c33e4fe5ec2757d631a8413a073a67b763a668b38c6b1f7f4052ac"
+            }
+          ]
+        }
+      }
     },
     {
       "manifest": {
@@ -354,7 +1548,126 @@
       "publisher": "s2ky2mqttooefye64yzs2nydwm",
       "file": "vault-0.1.0.wasm",
       "size": 304361,
-      "sha256": "eab3e529c157b6127b08c04cd003fca2ce42b46fa651000fc990599703092cdf"
+      "sha256": "eab3e529c157b6127b08c04cd003fca2ce42b46fa651000fc990599703092cdf",
+      "page": {
+        "category": "tools",
+        "publisher": "bek-family",
+        "updated": "2026-12-09",
+        "website": "",
+        "icon": {
+          "file": "pages/vault/icon.png",
+          "width": 512,
+          "height": 512,
+          "size": 143085,
+          "sha256": "07b368c668512d36ceecc9123e74b0f59ee4c281f30c3fb43c5d3b0fb2a9f3de"
+        },
+        "texts": {
+          "en": {
+            "description": "Your passwords under one master password. The vault asks for its storage and nothing else, so it cannot reach the network: what is in it stays on this device.\n\nEach password has its name, its site and a note, with a button to copy. Let the generator make strong ones, from 8 to 64 characters. The vault locks itself after five minutes without a touch, and a copied password leaves the clipboard after half a minute.\n\nSave a copy of the vault, sealed as it is, to keep it safe or to move it to another device. It is sealed with XChaCha20-Poly1305, its key made by Argon2id. Remember the master password: nobody can bring it back, not even us.",
+            "news": "The first version."
+          },
+          "ru": {
+            "description": "Все пароли под одним главным. Сейфу нужна только своя память, поэтому выйти в сеть он не может: всё остаётся на этом устройстве.\n\nУ каждого пароля есть имя, сайт и заметка, рядом — кнопка копирования. Надёжные пароли, от 8 до 64 знаков, составит генератор. Через пять минут без касаний сейф запирается сам, а скопированный пароль исчезает из буфера через полминуты.\n\nСохраните зашифрованную копию сейфа — на всякий случай или чтобы перенести на другое устройство. Шифр — XChaCha20-Poly1305, ключ — через Argon2id. Запомните главный пароль: восстановить его не может никто, даже мы.",
+            "news": "Первая версия."
+          },
+          "uz": {
+            "description": "Barcha parollaringiz bitta bosh parol ostida. Seyf oʻz xotirasidan boshqa hech narsa soʻramaydi, shuning uchun internetga chiqa olmaydi: ichidagisi shu qurilmada qoladi.\n\nHar bir parolning nomi, sayti va izohi bor, nusxa olish tugmasi bilan. Kuchli parollarni generator tuzib beradi, 8 tadan 64 tagacha belgi. Besh daqiqa tegilmasa, seyf oʻzi qulflanadi, nusxa olingan parol esa yarim daqiqadan keyin buferdan oʻchadi.\n\nSeyfning shifrlangan nusxasini saqlab qoʻying yoki boshqa qurilmaga oʻtkazing. U XChaCha20-Poly1305 bilan shifrlanadi, kaliti Argon2id orqali olinadi. Bosh parolni eslab qoling: uni hech kim, hatto biz ham tiklay olmaymiz.",
+            "news": "Birinchi versiya."
+          }
+        },
+        "shots": {
+          "en": [
+            {
+              "file": "pages/vault/shots/en-1.png",
+              "width": 536,
+              "height": 984,
+              "size": 11608,
+              "sha256": "e6df518c6dedef87a30673f1c25d59e7e66edb573c171a89b7c062effc603f31"
+            },
+            {
+              "file": "pages/vault/shots/en-2.png",
+              "width": 536,
+              "height": 984,
+              "size": 7905,
+              "sha256": "265b19be26483680a55b379d170b2f21354a785f4af8d30bd53cad9ec42a5532"
+            },
+            {
+              "file": "pages/vault/shots/en-3.png",
+              "width": 536,
+              "height": 984,
+              "size": 15650,
+              "sha256": "098340efdf8ee5a92a92c645b30c6684538766aff73e867e1631c3792ed4775c"
+            },
+            {
+              "file": "pages/vault/shots/en-4.png",
+              "width": 536,
+              "height": 984,
+              "size": 7706,
+              "sha256": "12531c39e77f1d916602c33f94f4f35526a5700a8ff066c1e6269a4c20e80e67"
+            }
+          ],
+          "ru": [
+            {
+              "file": "pages/vault/shots/ru-1.png",
+              "width": 536,
+              "height": 984,
+              "size": 12396,
+              "sha256": "93794bbdb1669166e12b4bab0bb0189e2273ade398fedf816b6b146f63e06312"
+            },
+            {
+              "file": "pages/vault/shots/ru-2.png",
+              "width": 536,
+              "height": 984,
+              "size": 7703,
+              "sha256": "e9b7fbacbedde9b6c188a077d018488caf4e6e648c73b178b9c4b7f4672298c7"
+            },
+            {
+              "file": "pages/vault/shots/ru-3.png",
+              "width": 536,
+              "height": 984,
+              "size": 15161,
+              "sha256": "a87e125fc064cdc7ffff0ebd831d33329f4164b4a5572c0a113c24a3ad641746"
+            },
+            {
+              "file": "pages/vault/shots/ru-4.png",
+              "width": 536,
+              "height": 984,
+              "size": 7957,
+              "sha256": "e0514c3f971fded55013e40b5e1cf341358365c4ce9ef1c0f95a7cdce57a3fa1"
+            }
+          ],
+          "uz": [
+            {
+              "file": "pages/vault/shots/uz-1.png",
+              "width": 536,
+              "height": 984,
+              "size": 12043,
+              "sha256": "b84df15162a3ea6cfb57ad7d9310b58b06076a8223ee8e4472bc04624a2fcb5d"
+            },
+            {
+              "file": "pages/vault/shots/uz-2.png",
+              "width": 536,
+              "height": 984,
+              "size": 7688,
+              "sha256": "2059febdbfe3fae4e97868329058ce51c226ed44e5cfd5302d3255954c67d559"
+            },
+            {
+              "file": "pages/vault/shots/uz-3.png",
+              "width": 536,
+              "height": 984,
+              "size": 15009,
+              "sha256": "833176a4e7dc83f0633426445de82073287a69cab442281d8a022e4f4c111aae"
+            },
+            {
+              "file": "pages/vault/shots/uz-4.png",
+              "width": 536,
+              "height": 984,
+              "size": 7776,
+              "sha256": "9e0ac8d4510cc14302617ae112f5f153de3634ed603b80703030897123d61537"
+            }
+          ]
+        }
+      }
     },
     {
       "manifest": {
@@ -387,7 +1700,298 @@
       "publisher": "s2ky2mqttooefye64yzs2nydwm",
       "file": "weather-0.1.1.wasm",
       "size": 430442,
-      "sha256": "f1a93bd651b6a6a6a7b968f83c96f00d2c44f6f8db21ab1c232677c3deda9f97"
+      "sha256": "f1a93bd651b6a6a6a7b968f83c96f00d2c44f6f8db21ab1c232677c3deda9f97",
+      "page": {
+        "category": "tools",
+        "publisher": "bek-family",
+        "updated": "2026-12-15",
+        "website": "",
+        "icon": {
+          "file": "pages/weather/icon.png",
+          "width": 512,
+          "height": 512,
+          "size": 137321,
+          "sha256": "154a826568af53ad746365e03704e67f409430158fa9aa83d41fc549f44df3f5"
+        },
+        "texts": {
+          "en": {
+            "description": "The weather now, for the next 24 hours and for a week, on a picture of the sky as it is there. The air's quality too, with what its number means.\n\nBelow are the details: what it feels like, humidity, wind, the chance of rain, the UV index, pressure, sunrise and sunset. Add as many cities as you like; their names are found in your language.\n\nWithout the network it shows the weather it was told last, and says from when. The data is Open-Meteo's, an open service, so there is no account, and nothing is asked but the weather of your cities.",
+            "news": "The network works from every version of Bek Browser's store."
+          },
+          "ru": {
+            "description": "Погода сейчас, на сутки и на неделю — на картинке неба, какое оно там. И качество воздуха, с пояснением, что значит число.\n\nНиже — подробности: как ощущается, влажность, ветер, вероятность осадков, УФ-индекс, давление, восход и закат. Городов можно добавить сколько угодно, искать — на своём языке.\n\nБез сети показывает последнюю полученную погоду и говорит, на какое время. Данные — открытого сервиса Open-Meteo: аккаунт не нужен, запрашивается только погода ваших городов.",
+            "news": "Сеть работает в магазине Bek Browser любой версии."
+          },
+          "uz": {
+            "description": "Hozirgi, 24 soatlik va haftalik ob-havo, oʻsha yerdagi osmon rasmi ustida. Havo sifati ham bor, raqami nimani anglatishi bilan.\n\nPastda tafsilotlar: qanday his qilinishi, namlik, shamol, yogʻin ehtimoli, UB indeksi, bosim, quyosh chiqishi va botishi. Istagancha shahar qoʻshing, nomini oʻzbekcha qidirsangiz ham topiladi.\n\nInternet boʻlmasa, oxirgi olingan ob-havoni koʻrsatadi va qaysi vaqtniki ekanini aytadi. Maʼlumot ochiq Open-Meteo xizmatidan olinadi: hisob kerak emas, shaharlaringiz ob-havosidan boshqa hech narsa soʻralmaydi.",
+            "news": "Internet Bek Browser doʻkonining barcha versiyalarida ishlaydi."
+          }
+        },
+        "shots": {
+          "en": [
+            {
+              "file": "pages/weather/shots/en-1.jpg",
+              "width": 536,
+              "height": 984,
+              "size": 83909,
+              "sha256": "5ce016f4911c1198bae7759a951d4a88a23d8f9a9fc842c53f1ba666b6abbc61"
+            },
+            {
+              "file": "pages/weather/shots/en-2.png",
+              "width": 536,
+              "height": 984,
+              "size": 43723,
+              "sha256": "bd0cd5d282fd336492061a7d46634005986c9f2efd1e953272769db1b38320c6"
+            },
+            {
+              "file": "pages/weather/shots/en-3.png",
+              "width": 536,
+              "height": 984,
+              "size": 22170,
+              "sha256": "9c40cc2a2c86cd3fa8a752fb8f7704f435e47e4f03c44119e13ac6aba737f234"
+            },
+            {
+              "file": "pages/weather/shots/en-4.png",
+              "width": 536,
+              "height": 984,
+              "size": 9885,
+              "sha256": "e45852178b061cc631212804170326eae5e8808a56105e0b1b4afa8ed87b6c33"
+            }
+          ],
+          "ru": [
+            {
+              "file": "pages/weather/shots/ru-1.jpg",
+              "width": 536,
+              "height": 984,
+              "size": 87504,
+              "sha256": "96b9a6adfe2abebd1537c13e10d674ffbb968e8524ee3cc1f372cdf901a7a8f5"
+            },
+            {
+              "file": "pages/weather/shots/ru-2.png",
+              "width": 536,
+              "height": 984,
+              "size": 45186,
+              "sha256": "9da579d7f6353cfe4b4f89f2cba9d1ab3f53bc3f300ccee728df5ce8ad57324f"
+            },
+            {
+              "file": "pages/weather/shots/ru-3.png",
+              "width": 536,
+              "height": 984,
+              "size": 23728,
+              "sha256": "21ce5cebeda7d667a2626ef4360ed8bdb12dc74f70830bf80b64dedd13f3210f"
+            },
+            {
+              "file": "pages/weather/shots/ru-4.png",
+              "width": 536,
+              "height": 984,
+              "size": 10596,
+              "sha256": "dcb7cf10d0d63bf7c24c2a84b9ce3ad247883ae4b65e683cd157f96c57ffc0b2"
+            }
+          ],
+          "uz": [
+            {
+              "file": "pages/weather/shots/uz-1.jpg",
+              "width": 536,
+              "height": 984,
+              "size": 85948,
+              "sha256": "e00af0b242413567c3fd06fcef9f8a67b7579eccd3d3a64df5aa81176e80b8eb"
+            },
+            {
+              "file": "pages/weather/shots/uz-2.png",
+              "width": 536,
+              "height": 984,
+              "size": 44224,
+              "sha256": "281c0b085f2121adee6a0b58e2d023de5a6080158ee0e006f3ad21a8fd04dcc4"
+            },
+            {
+              "file": "pages/weather/shots/uz-3.png",
+              "width": 536,
+              "height": 984,
+              "size": 22369,
+              "sha256": "0a58c3f7713803433a23474473a0d3d6344f156ef65875d18b7608daaaa4b5e1"
+            },
+            {
+              "file": "pages/weather/shots/uz-4.png",
+              "width": 536,
+              "height": 984,
+              "size": 10424,
+              "sha256": "1ace3c545e38bf2b8c2a3968d9843768e4891e5468cd28d5984b00b9478c3c12"
+            }
+          ]
+        }
+      }
     }
-  ]
+  ],
+  "front": {
+    "banners": [
+      {
+        "app": "weather",
+        "texts": {
+          "en": {
+            "title": "Sun or umbrella?",
+            "text": "The weather now, for a day and for a week, in your cities"
+          },
+          "ru": {
+            "title": "Солнце или зонт?",
+            "text": "Погода сейчас, на день и на неделю в ваших городах"
+          },
+          "uz": {
+            "title": "Quyoshmi yoki soyabon?",
+            "text": "Shaharlaringizda hozirgi, bir kunlik va haftalik ob-havo"
+          }
+        },
+        "ground": {
+          "file": "front/weather-ground.jpg",
+          "width": 1600,
+          "height": 640,
+          "size": 19853,
+          "sha256": "676374f8317a13e0c9863eea98b4ce21b250a0ee17f721c0923131e1e14d41b5"
+        },
+        "art": {
+          "file": "front/weather-art.png",
+          "width": 720,
+          "height": 640,
+          "size": 305636,
+          "sha256": "057aac1c44bb9ae89ed134435595cd7cfda164680f76b1c0655d4f37769f3f2e"
+        }
+      },
+      {
+        "app": "vault",
+        "texts": {
+          "en": {
+            "title": "One password for all",
+            "text": "The rest stay sealed on your device, never on the network"
+          },
+          "ru": {
+            "title": "Один пароль на всё",
+            "text": "Остальные зашифрованы на устройстве и не выходят в сеть"
+          },
+          "uz": {
+            "title": "Hammasiga bitta parol",
+            "text": "Qolganlari qurilmangizda shifrlangan, internetga chiqmaydi"
+          }
+        },
+        "ground": {
+          "file": "front/vault-ground.jpg",
+          "width": 1600,
+          "height": 640,
+          "size": 16800,
+          "sha256": "8e574b37a2c522efeb841a1fdca6ae3b2e994cd374a39095dcfbb429afd7bcec"
+        },
+        "art": {
+          "file": "front/vault-art.png",
+          "width": 720,
+          "height": 640,
+          "size": 153077,
+          "sha256": "5fdffae8dbaa09d7363412cb4e7f140f56f80880fa146baf8f3f4df4daa024be"
+        }
+      },
+      {
+        "app": "music",
+        "texts": {
+          "en": {
+            "title": "Your songs, your way",
+            "text": "No account, no network: just the music you have"
+          },
+          "ru": {
+            "title": "Ваша музыка",
+            "text": "Без аккаунта и без сети: только то, что есть у вас"
+          },
+          "uz": {
+            "title": "Oʻz qoʻshiqlaringiz",
+            "text": "Hisobsiz, internetsiz: faqat oʻzingizdagi musiqa"
+          }
+        },
+        "ground": {
+          "file": "front/music-ground.jpg",
+          "width": 1600,
+          "height": 640,
+          "size": 19553,
+          "sha256": "331c756f5ad794b43ebb9e98da11584b47d768adced8dad6926d6c3fe931a4ae"
+        },
+        "art": {
+          "file": "front/music-art.png",
+          "width": 720,
+          "height": 640,
+          "size": 241081,
+          "sha256": "d7fd9b3a56be45264ed2b94f36bf7bdc78787d898749dfde42d41a980ee25497"
+        }
+      },
+      {
+        "app": "notes",
+        "texts": {
+          "en": {
+            "title": "Write it down",
+            "text": "Notes kept as you type, with no button to save"
+          },
+          "ru": {
+            "title": "Запишите",
+            "text": "Заметки сохраняются, пока вы печатаете"
+          },
+          "uz": {
+            "title": "Yozib qoʻying",
+            "text": "Eslatmalar yozayotganingizdayoq saqlanadi"
+          }
+        },
+        "ground": {
+          "file": "front/notes-ground.jpg",
+          "width": 1600,
+          "height": 640,
+          "size": 19782,
+          "sha256": "35caa1a3021165ce7d9f55c67d64e725d094dabc5cb06a6bd3d3f96e8d37170e"
+        },
+        "art": {
+          "file": "front/notes-art.png",
+          "width": 720,
+          "height": 640,
+          "size": 201708,
+          "sha256": "d36e178233fc3843b6162d275dfada1c822079f67009d054e4804b8a64fbb20a"
+        }
+      }
+    ],
+    "shelves": [
+      {
+        "titles": {
+          "en": "For every day",
+          "ru": "На каждый день",
+          "uz": "Har kuni kerak"
+        },
+        "apps": [
+          "weather",
+          "notes",
+          "todo",
+          "calendar",
+          "clock",
+          "calculator"
+        ]
+      },
+      {
+        "titles": {
+          "en": "Work without the internet",
+          "ru": "Работают без интернета",
+          "uz": "Internetsiz ishlaydi"
+        },
+        "apps": [
+          "vault",
+          "notes",
+          "music",
+          "files",
+          "calculator",
+          "todo-cs"
+        ]
+      },
+      {
+        "titles": {
+          "en": "Photos, music and files",
+          "ru": "Фото, музыка и файлы",
+          "uz": "Surat, musiqa va fayllar"
+        },
+        "apps": [
+          "photos",
+          "music",
+          "files"
+        ]
+      }
+    ]
+  }
 }

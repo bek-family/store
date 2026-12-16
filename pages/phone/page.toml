@@ -1,0 +1,32 @@
+category = "communication"
+publisher = "bek-family"
+updated = "2026-11-22"
+bek_phone = true
+
+[description]
+en = """
+The Bek phone's dialer, in three tabs. The keypad has large keys and says whose number you are typing.
+
+Recents has every call, made, received and missed, with its time; a tap calls back. Contacts has everyone you can call with one tap.
+
+It calls through a Bek phone's SIM card. On a computer and on Android there is nothing to call with.
+"""
+uz = """
+Bek telefonining qoʻngʻiroq ilovasi, uchta boʻlimda. Klaviaturaning tugmalari katta, kimning raqamini terayotganingiz ham yozib turiladi.
+
+«Soʻnggilar»da kiruvchi, chiquvchi va javobsiz barcha qoʻngʻiroqlar vaqti bilan; bossangiz, qayta qoʻngʻiroq qiladi. «Kontaktlar»da bir bosishda qoʻngʻiroq qilinadigan odamlaringiz.
+
+U Bek telefonining SIM kartasi orqali qoʻngʻiroq qiladi. Kompyuterda va Androidda qoʻngʻiroq qilib boʻlmaydi.
+"""
+ru = """
+Звонки на телефоне Bek, в трёх вкладках. На клавиатуре крупные кнопки, и видно, чей номер вы набираете.
+
+В «Недавних» — все звонки, исходящие, входящие и пропущенные, со временем; нажатие перезванивает. В «Контактах» — все, кому можно позвонить одним нажатием.
+
+Звонит через SIM-карту телефона Bek. На компьютере и на Android звонить нечем.
+"""
+
+[news]
+en = "The first version."
+uz = "Birinchi versiya."
+ru = "Первая версия."

@@ -1,0 +1,32 @@
+category = "communication"
+publisher = "bek-family"
+updated = "2026-11-22"
+bek_phone = true
+
+[description]
+en = """
+Text messages on the Bek phone. Conversations are listed with the latest first, each under the contact's name.
+
+A conversation opens on its last message, with what you write at the foot. To start a new one, type a few digits and pick the contact from those it finds. A message shows as being sent until it has gone.
+
+It sends and reads messages through a Bek phone's SIM card. On a computer and on Android it has nothing to send with.
+"""
+uz = """
+Bek telefonidagi SMS xabarlar. Suhbatlar eng yangisidan boshlab, kontakt nomi bilan chiqadi.
+
+Suhbat oxirgi xabaridan ochiladi, yozish joyi pastda. Yangi suhbat uchun raqamning bir necha xonasini yozing va topilgan kontaktni tanlang. Xabar ketguncha «yuborilmoqda» deb turadi.
+
+U xabarlarni Bek telefonining SIM kartasi orqali yuboradi va oʻqiydi. Kompyuterda va Androidda xabar yuborib boʻlmaydi.
+"""
+ru = """
+SMS на телефоне Bek. Переписки — от самых новых, под именами контактов.
+
+Переписка открывается на последнем сообщении, поле ввода — внизу. Чтобы начать новую, наберите несколько цифр и выберите контакт из найденных. Пока сообщение не ушло, видно, что оно отправляется.
+
+Сообщения отправляются и читаются через SIM-карту телефона Bek. На компьютере и на Android отправлять их нечем.
+"""
+
+[news]
+en = "The first version."
+uz = "Birinchi versiya."
+ru = "Первая версия."

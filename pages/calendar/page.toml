@@ -1,0 +1,31 @@
+category = "productivity"
+publisher = "bek-family"
+updated = "2026-11-22"
+
+[description]
+en = """
+A month at a glance. Today is filled, a dot marks the days with events, and a tap on a day lists its events in the order of their times.
+
+Adding one takes a moment: its title, its day, its time on two steppers, and whether to be reminded of it. One button always brings you back to today.
+
+Your events stay on the device: the app never uses the network. Reminders come as notifications on a Bek phone; on a computer and on Android the app keeps your events but does not remind you yet.
+"""
+uz = """
+Bir oy bir qarashda. Bugungi kun ajratib koʻrsatiladi, tadbiri bor kunlarda nuqta turadi, kunni bossangiz, tadbirlari vaqti boʻyicha chiqadi.
+
+Tadbir qoʻshish bir zumda: nomi, kuni, vaqti va eslatish kerakmi-yoʻqmi. Bitta tugma sizni doim bugungi kunga qaytaradi.
+
+Tadbirlaringiz qurilmada qoladi: ilova internetdan foydalanmaydi. Eslatmalar Bek telefonida bildirishnoma boʻlib keladi; kompyuterda va Androidda ilova tadbirlarni saqlaydi, lekin hozircha eslatmaydi.
+"""
+ru = """
+Весь месяц на одном экране. Сегодняшний день выделен, точка отмечает дни с событиями, а нажатие на день показывает его события по порядку.
+
+Добавить событие — дело минуты: название, день, время и нужно ли напомнить. Одна кнопка всегда возвращает к сегодняшнему дню.
+
+События остаются на устройстве: приложение не выходит в сеть. Напоминания приходят уведомлениями на телефоне Bek; на компьютере и на Android приложение хранит события, но пока не напоминает о них.
+"""
+
+[news]
+en = "The first version."
+uz = "Birinchi versiya."
+ru = "Первая версия."

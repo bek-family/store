@@ -1,0 +1,32 @@
+category = "media"
+publisher = "bek-family"
+updated = "2026-11-22"
+bek_phone = true
+
+[description]
+en = """
+The Bek phone's camera. The view fills the screen's width, the shutter is under your thumb, and one button turns to the front camera and back.
+
+Photos go to Pictures and videos to Movies, named by when they were taken. While a video records, a red dot and its time show at the top. The newest photo is on the gallery's button, and a tap opens Photos.
+
+It needs a Bek phone's camera. On a computer and on Android it opens and says that there is none.
+"""
+uz = """
+Bek telefonining kamerasi. Koʻrinish ekranning butun enini egallaydi, suratga olish tugmasi barmogʻingiz ostida, bitta tugma old kameraga oʻtkazadi va qaytaradi.
+
+Suratlar «Rasmlar», videolar «Videolar» jildiga olingan vaqti nomi bilan tushadi. Video yozilayotganda yuqorida qizil nuqta va vaqt koʻrinib turadi. Eng yangi surat galereya tugmasida, bossangiz, Rasmlar ochiladi.
+
+Unga Bek telefonining kamerasi kerak. Kompyuterda va Androidda ilova ochiladi va kamera yoʻqligini aytadi.
+"""
+ru = """
+Камера телефона Bek. Изображение — во всю ширину экрана, кнопка съёмки — под большим пальцем, а ещё одна кнопка переключает на фронтальную камеру и обратно.
+
+Фото попадают в папку изображений, видео — в папку видео, с именами по времени съёмки. Во время записи сверху видны красная точка и время. Последний снимок — на кнопке галереи, нажатие открывает «Фото».
+
+Нужна камера телефона Bek. На компьютере и на Android приложение откроется и скажет, что камеры нет.
+"""
+
+[news]
+en = "The first version."
+uz = "Birinchi versiya."
+ru = "Первая версия."

@@ -1,0 +1,31 @@
+category = "tools"
+publisher = "bek-family"
+updated = "2026-12-15"
+
+[description]
+en = """
+The weather now, for the next 24 hours and for a week, on a picture of the sky as it is there. The air's quality too, with what its number means.
+
+Below are the details: what it feels like, humidity, wind, the chance of rain, the UV index, pressure, sunrise and sunset. Add as many cities as you like; their names are found in your language.
+
+Without the network it shows the weather it was told last, and says from when. The data is Open-Meteo's, an open service, so there is no account, and nothing is asked but the weather of your cities.
+"""
+uz = """
+Hozirgi, 24 soatlik va haftalik ob-havo, oʻsha yerdagi osmon rasmi ustida. Havo sifati ham bor, raqami nimani anglatishi bilan.
+
+Pastda tafsilotlar: qanday his qilinishi, namlik, shamol, yogʻin ehtimoli, UB indeksi, bosim, quyosh chiqishi va botishi. Istagancha shahar qoʻshing, nomini oʻzbekcha qidirsangiz ham topiladi.
+
+Internet boʻlmasa, oxirgi olingan ob-havoni koʻrsatadi va qaysi vaqtniki ekanini aytadi. Maʼlumot ochiq Open-Meteo xizmatidan olinadi: hisob kerak emas, shaharlaringiz ob-havosidan boshqa hech narsa soʻralmaydi.
+"""
+ru = """
+Погода сейчас, на сутки и на неделю — на картинке неба, какое оно там. И качество воздуха, с пояснением, что значит число.
+
+Ниже — подробности: как ощущается, влажность, ветер, вероятность осадков, УФ-индекс, давление, восход и закат. Городов можно добавить сколько угодно, искать — на своём языке.
+
+Без сети показывает последнюю полученную погоду и говорит, на какое время. Данные — открытого сервиса Open-Meteo: аккаунт не нужен, запрашивается только погода ваших городов.
+"""
+
+[news]
+en = "The network works from every version of Bek Browser's store."
+uz = "Internet Bek Browser doʻkonining barcha versiyalarida ishlaydi."
+ru = "Сеть работает в магазине Bek Browser любой версии."

@@ -1,0 +1,32 @@
+category = "productivity"
+publisher = "bek-family"
+updated = "2026-11-23"
+website = "https://github.com/bek-family/todo-cs"
+
+[description]
+en = """
+The same to-do list as Todo, written in C#: a task typed and added with Enter, ticked with a tap, swiped away to delete, with Undo.
+
+Compiled ahead of time, it takes about 4 MB instead of 18. Its list is its own: tasks in the one app do not show in the other.
+
+Its source is open, for those who want to see how one app is made in two languages. Install either; you need only one of them.
+"""
+uz = """
+Vazifalar ilovasining C# tilida yozilgan nusxasi: vazifa yozilib, Enter bilan qoʻshiladi, bosib belgilanadi, surib oʻchiriladi, «Qaytarish» ham bor.
+
+Oldindan kompilyatsiya qilingani uchun 18 emas, 4 MB atrofida joy oladi. Roʻyxati oʻziniki: bir ilovadagi vazifalar ikkinchisida koʻrinmaydi.
+
+Kodi ochiq: bitta ilova ikki tilda qanday yozilishini koʻrmoqchi boʻlganlar uchun. Istalganini oʻrnating, sizga bittasi yetadi.
+"""
+ru = """
+Тот же список дел, что и «Задачи», но на C#: задача добавляется клавишей Enter, отмечается нажатием, удаляется смахиванием, с отменой.
+
+Собран заранее в машинный код и занимает около 4 МБ вместо 18. Список у него свой: задачи одного приложения не видны в другом.
+
+Исходный код открыт — для тех, кому интересно, как одно приложение пишется на двух языках. Достаточно установить любое из двух.
+"""
+
+[news]
+en = "The first version."
+uz = "Birinchi versiya."
+ru = "Первая версия."

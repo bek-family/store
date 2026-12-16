@@ -1,0 +1,31 @@
+category = "tools"
+publisher = "bek-family"
+updated = "2026-11-22"
+
+[description]
+en = """
+Four clocks in one: alarms, the time in other cities, a stopwatch and a timer.
+
+An alarm has its time, its days and a label, and says how long is left until it rings. The clock shows fourteen cities, from London to Tokyo, each with its own summer time. The stopwatch keeps its laps, and both it and the timer count on while the app is closed.
+
+On a Bek phone alarms ring even when the phone sleeps. On a computer and on Android they do not ring yet: there the app is for the world clock, the stopwatch and the timer on the screen.
+"""
+uz = """
+Bitta ilovada toʻrtta soat: budilniklar, boshqa shaharlar vaqti, sekundomer va taymer.
+
+Budilnikning vaqti, kunlari va nomi bor, u jiringlashiga qancha qolganini ham aytadi. Soat Londondan Tokiogacha oʻn toʻrt shaharni yozgi vaqti bilan koʻrsatadi. Sekundomer davralarni saqlaydi; u ham, taymer ham ilova yopiq paytda hisoblashda davom etadi.
+
+Bek telefonida budilnik telefon uxlab yotganda ham jiringlaydi. Kompyuterda va Androidda hozircha jiringlamaydi: u yerda ilova dunyo vaqti, sekundomer va ekrandagi taymer uchun.
+"""
+ru = """
+Четыре вида часов в одном приложении: будильники, время в других городах, секундомер и таймер.
+
+У будильника есть время, дни и название, и видно, сколько осталось до сигнала. Часы показывают четырнадцать городов, от Лондона до Токио, с учётом летнего времени. Секундомер хранит круги; он и таймер продолжают считать, когда приложение закрыто.
+
+На телефоне Bek будильник звонит, даже когда телефон спит. На компьютере и на Android он пока не звонит: там приложение — для мирового времени, секундомера и таймера на экране.
+"""
+
+[news]
+en = "The first version."
+uz = "Birinchi versiya."
+ru = "Первая версия."

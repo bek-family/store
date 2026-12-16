@@ -1,0 +1,31 @@
+category = "productivity"
+publisher = "bek-family"
+updated = "2026-11-22"
+
+[description]
+en = """
+Notes with nothing in the way. Tap +, write a title and the text, and go back: it is kept as you type, with no button to save.
+
+Each note is a card with its title and first words, and the one you changed last is at the top. Swipe a card to delete it; Undo puts it back.
+
+Your notes stay on this device. The app has no network and asks for no account.
+"""
+uz = """
+Ortiqcha narsasiz eslatmalar. + ni bosing, sarlavha va matnni yozing, orqaga qayting: yozganingiz oʻsha zahoti saqlanadi, saqlash tugmasi yoʻq.
+
+Har bir eslatma sarlavhasi va birinchi soʻzlari bilan alohida kartada, oxirgi oʻzgartirganingiz eng yuqorida. Oʻchirish uchun kartani suring; «Qaytarish» uni joyiga qoʻyadi.
+
+Eslatmalaringiz shu qurilmada qoladi. Ilova internetga chiqmaydi va hisob soʻramaydi.
+"""
+ru = """
+Заметки без лишнего. Нажмите +, напишите заголовок и текст и вернитесь назад: всё сохраняется, пока вы печатаете, кнопки «Сохранить» нет.
+
+Каждая заметка — карточка с заголовком и первыми словами, последняя изменённая — сверху. Смахните карточку, чтобы удалить; «Отменить» вернёт её.
+
+Заметки остаются на этом устройстве. Приложение не выходит в сеть и не просит аккаунта.
+"""
+
+[news]
+en = "Swipe a note away to delete it, with Undo to put it back."
+uz = "Eslatmani surib oʻchiring, «Qaytarish» uni joyiga qoʻyadi."
+ru = "Заметку можно смахнуть, чтобы удалить, а «Отменить» вернёт её."

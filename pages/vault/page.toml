@@ -1,0 +1,31 @@
+category = "tools"
+publisher = "bek-family"
+updated = "2026-12-09"
+
+[description]
+en = """
+Your passwords under one master password. The vault asks for its storage and nothing else, so it cannot reach the network: what is in it stays on this device.
+
+Each password has its name, its site and a note, with a button to copy. Let the generator make strong ones, from 8 to 64 characters. The vault locks itself after five minutes without a touch, and a copied password leaves the clipboard after half a minute.
+
+Save a copy of the vault, sealed as it is, to keep it safe or to move it to another device. It is sealed with XChaCha20-Poly1305, its key made by Argon2id. Remember the master password: nobody can bring it back, not even us.
+"""
+uz = """
+Barcha parollaringiz bitta bosh parol ostida. Seyf oʻz xotirasidan boshqa hech narsa soʻramaydi, shuning uchun internetga chiqa olmaydi: ichidagisi shu qurilmada qoladi.
+
+Har bir parolning nomi, sayti va izohi bor, nusxa olish tugmasi bilan. Kuchli parollarni generator tuzib beradi, 8 tadan 64 tagacha belgi. Besh daqiqa tegilmasa, seyf oʻzi qulflanadi, nusxa olingan parol esa yarim daqiqadan keyin buferdan oʻchadi.
+
+Seyfning shifrlangan nusxasini saqlab qoʻying yoki boshqa qurilmaga oʻtkazing. U XChaCha20-Poly1305 bilan shifrlanadi, kaliti Argon2id orqali olinadi. Bosh parolni eslab qoling: uni hech kim, hatto biz ham tiklay olmaymiz.
+"""
+ru = """
+Все пароли под одним главным. Сейфу нужна только своя память, поэтому выйти в сеть он не может: всё остаётся на этом устройстве.
+
+У каждого пароля есть имя, сайт и заметка, рядом — кнопка копирования. Надёжные пароли, от 8 до 64 знаков, составит генератор. Через пять минут без касаний сейф запирается сам, а скопированный пароль исчезает из буфера через полминуты.
+
+Сохраните зашифрованную копию сейфа — на всякий случай или чтобы перенести на другое устройство. Шифр — XChaCha20-Poly1305, ключ — через Argon2id. Запомните главный пароль: восстановить его не может никто, даже мы.
+"""
+
+[news]
+en = "The first version."
+uz = "Birinchi versiya."
+ru = "Первая версия."

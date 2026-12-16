@@ -1,0 +1,31 @@
+category = "tools"
+publisher = "bek-family"
+updated = "2026-12-09"
+
+[description]
+en = """
+Your files in order. Recent shows the newest first, day by day, with their pictures; Browse has the documents, images, videos and music, and the folders with how much each holds.
+
+A picture, a text or a song opens right there. Make a folder, find your way by the path at the top, and delete a file once you have said yes.
+
+On a computer and on Android the app has folders of its own, which Music and Photos share. Add files copies in what you pick, and Save a copy puts a file where you want it. It sees nothing else of your device.
+"""
+uz = """
+Fayllaringiz tartibda. «Soʻnggilar» eng yangilarini kunma-kun, rasmlari bilan koʻrsatadi; «Koʻrish»da hujjatlar, rasmlar, videolar, musiqa va jildlar, har birida nechta fayl borligi bilan.
+
+Rasm, matn yoki qoʻshiq shu yerning oʻzida ochiladi. Jild yarating, yuqoridagi yoʻl orqali qayting, keraksiz faylni tasdiqlab oʻchiring.
+
+Kompyuterda va Androidda ilovaning oʻz jildlari bor, ularni Musiqa va Rasmlar ham koʻradi. «Fayl qoʻshish» siz tanlagan fayllarni nusxalaydi, «Nusxasini saqlash» esa faylni istagan joyingizga qoʻyadi. Qurilmangizdagi boshqa hech narsani koʻrmaydi.
+"""
+ru = """
+Файлы в порядке. «Недавние» показывают новые файлы по дням, с миниатюрами; в «Обзоре» — документы, изображения, видео, музыка и папки с числом файлов в каждой.
+
+Картинка, текст или песня открываются прямо здесь. Создавайте папки, возвращайтесь по пути наверху, удаляйте лишнее после подтверждения.
+
+На компьютере и на Android у приложения свои папки, общие с «Музыкой» и «Фото». «Добавить файлы» копирует выбранное вами, «Сохранить копию» кладёт файл куда нужно. Остального на устройстве оно не видит.
+"""
+
+[news]
+en = "Add files from your computer or phone, and save a copy of any file where you want it."
+uz = "Kompyuter yoki telefoningizdan fayl qoʻshing va istalgan faylning nusxasini kerakli joyga saqlang."
+ru = "Добавляйте файлы с компьютера или телефона и сохраняйте копию любого файла куда нужно."

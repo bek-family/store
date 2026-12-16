@@ -1,0 +1,31 @@
+category = "media"
+publisher = "bek-family"
+updated = "2026-12-09"
+
+[description]
+en = """
+Your own songs, with no account and no network. MP3, FLAC, Ogg Vorbis, WAV and M4A are listed by title, artist and album, with their covers.
+
+Tap a song and the rest play after it. The player has the cover large, a bar to move along the song, shuffle, and repeat for all or for one. Leave the player and what plays stays at the foot of the list.
+
+Add songs copies the ones you pick, as many as you like, into the app's Music folder. Your files stay where they were.
+"""
+uz = """
+Oʻz qoʻshiqlaringiz, hisobsiz va internetsiz. MP3, FLAC, Ogg Vorbis, WAV va M4A fayllar nomi, ijrochisi va albomi boʻyicha, muqovasi bilan chiqadi.
+
+Qoʻshiqni bossangiz, qolganlari ham ketma-ket ijro etiladi. Pleyerda katta muqova, qoʻshiq ichida surish chizigʻi, aralashtirish va takrorlash bor: hammasini yoki bittasini. Pleyerdan chiqsangiz, ijro roʻyxat pastida qoladi.
+
+«Qoʻshiq qoʻshish» siz tanlagan qoʻshiqlarni, nechta boʻlsa ham, ilovaning Musiqa jildiga nusxalaydi. Asl fayllaringiz joyida qoladi.
+"""
+ru = """
+Ваши песни — без аккаунта и без сети. MP3, FLAC, Ogg Vorbis, WAV и M4A — по названию, исполнителю и альбому, с обложками.
+
+Нажмите на песню — остальные зазвучат следом. В плеере — большая обложка, полоса перемотки, случайный порядок и повтор всех или одной. Вышли из плеера — играющая песня остаётся внизу списка.
+
+«Добавить песни» копирует выбранные, сколько угодно сразу, в папку «Музыка» приложения. Ваши файлы остаются на месте.
+"""
+
+[news]
+en = "Add songs from your computer or phone, as many as you like at once."
+uz = "Kompyuter yoki telefoningizdan birdaniga istagancha qoʻshiq qoʻshing."
+ru = "Добавляйте песни с компьютера или телефона, сколько угодно сразу."

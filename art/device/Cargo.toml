@@ -1,0 +1,14 @@
+[package]
+name = "device"
+version = "0.1.0"
+edition = "2024"
+publish = false
+
+# A workspace of its own: the store's repository is no crate.
+[workspace]
+
+[dependencies]
+apphost = { package = "bek-apphost", git = "https://github.com/bek-family/bek-sdk", rev = "2cd6d8e772c6dbb25b56b6ac8d1a66706f599ab7" }
+page = { package = "bek-page", git = "https://github.com/bek-family/bek-sdk", rev = "2cd6d8e772c6dbb25b56b6ac8d1a66706f599ab7" }
+preview = { package = "bek-preview", git = "https://github.com/bek-family/bek-sdk", rev = "2cd6d8e772c6dbb25b56b6ac8d1a66706f599ab7" }
+render = { package = "bek-render", git = "https://github.com/bek-family/bek-sdk", rev = "2cd6d8e772c6dbb25b56b6ac8d1a66706f599ab7" }

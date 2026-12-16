@@ -1,0 +1,31 @@
+category = "tools"
+publisher = "bek-family"
+updated = "2026-11-22"
+
+[description]
+en = """
+A calculator that shows the result while you type. What you type is along the top, what it comes to is under it, and = puts the result in its place so that you can go on from it.
+
+Times and divide come before plus and minus, and brackets come first. A bracket after a number multiplies it: 2(3+4) is 14. A bracket left open is closed at the end.
+
+Dividing by zero, an unfinished expression or a number too large is said in words, not with a code. It asks the device for nothing: no network, no files, no storage.
+"""
+uz = """
+Natijani yozayotganingizdayoq koʻrsatadigan kalkulyator. Yozganingiz yuqorida, natijasi uning ostida turadi; = natijani yozganingiz oʻrniga qoʻyadi va hisobni davom ettirasiz.
+
+Koʻpaytirish va boʻlish qoʻshish va ayirishdan oldin bajariladi, qavslar esa hammasidan oldin. Sondan keyingi qavs unga koʻpaytiriladi: 2(3+4) — 14. Ochiq qolgan qavs oxirida yopiladi.
+
+Nolga boʻlish, tugallanmagan ifoda yoki juda katta son kod bilan emas, soʻz bilan aytiladi. Ilova qurilmadan hech narsa soʻramaydi: na internet, na fayllar, na xotira.
+"""
+ru = """
+Калькулятор, который показывает результат, пока вы печатаете. Выражение — сверху, результат — под ним, а = ставит результат на место выражения, чтобы считать дальше.
+
+Умножение и деление выполняются раньше сложения и вычитания, скобки — раньше всего. Скобка после числа умножает его: 2(3+4) — это 14. Незакрытая скобка закрывается в конце.
+
+О делении на ноль, незаконченном выражении и слишком большом числе сказано словами, а не кодом. Приложению не нужно ничего: ни интернета, ни файлов, ни памяти.
+"""
+
+[news]
+en = "The first version."
+uz = "Birinchi versiya."
+ru = "Первая версия."

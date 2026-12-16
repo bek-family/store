@@ -1,0 +1,58 @@
+# The store's front page: its banners, and its shelves of apps. The
+# banners' pictures are drawn by art/draw.py.
+
+[[banner]]
+app = "weather"
+ground = "weather-ground.jpg"
+art = "weather-art.png"
+title = { en = "Sun or umbrella?", uz = "Quyoshmi yoki soyabon?", ru = "Солнце или зонт?" }
+
+[banner.text]
+en = "The weather now, for a day and for a week, in your cities"
+uz = "Shaharlaringizda hozirgi, bir kunlik va haftalik ob-havo"
+ru = "Погода сейчас, на день и на неделю в ваших городах"
+
+[[banner]]
+app = "vault"
+ground = "vault-ground.jpg"
+art = "vault-art.png"
+title = { en = "One password for all", uz = "Hammasiga bitta parol", ru = "Один пароль на всё" }
+
+[banner.text]
+en = "The rest stay sealed on your device, never on the network"
+uz = "Qolganlari qurilmangizda shifrlangan, internetga chiqmaydi"
+ru = "Остальные зашифрованы на устройстве и не выходят в сеть"
+
+[[banner]]
+app = "music"
+ground = "music-ground.jpg"
+art = "music-art.png"
+title = { en = "Your songs, your way", uz = "Oʻz qoʻshiqlaringiz", ru = "Ваша музыка" }
+
+[banner.text]
+en = "No account, no network: just the music you have"
+uz = "Hisobsiz, internetsiz: faqat oʻzingizdagi musiqa"
+ru = "Без аккаунта и без сети: только то, что есть у вас"
+
+[[banner]]
+app = "notes"
+ground = "notes-ground.jpg"
+art = "notes-art.png"
+title = { en = "Write it down", uz = "Yozib qoʻying", ru = "Запишите" }
+
+[banner.text]
+en = "Notes kept as you type, with no button to save"
+uz = "Eslatmalar yozayotganingizdayoq saqlanadi"
+ru = "Заметки сохраняются, пока вы печатаете"
+
+[[shelf]]
+title = { en = "For every day", uz = "Har kuni kerak", ru = "На каждый день" }
+apps = ["weather", "notes", "todo", "calendar", "clock", "calculator"]
+
+[[shelf]]
+title = { en = "Work without the internet", uz = "Internetsiz ishlaydi", ru = "Работают без интернета" }
+apps = ["vault", "notes", "music", "files", "calculator", "todo-cs"]
+
+[[shelf]]
+title = { en = "Photos, music and files", uz = "Surat, musiqa va fayllar", ru = "Фото, музыка и файлы" }
+apps = ["photos", "music", "files"]

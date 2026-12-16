@@ -1,0 +1,32 @@
+category = "communication"
+publisher = "bek-family"
+updated = "2026-11-22"
+bek_phone = true
+
+[description]
+en = """
+The people you call and write to, in the order of their names. A search finds them by name or by the digits of their number.
+
+A contact's page has their number with a button to call and one to write, and the last five calls with them. A number typed wrong is said at once, before it is saved.
+
+The phone keeps the contacts, so Phone, Messages and the call screen say the same names. That is why it needs a Bek phone: on a computer and on Android the list starts empty each time, and nothing added stays.
+"""
+uz = """
+Qoʻngʻiroq qiladigan va yozadigan odamlaringiz, ismi boʻyicha tartibda. Qidiruv ularni ismidan yoki raqamining bir qismidan topadi.
+
+Kontakt sahifasida raqami, qoʻngʻiroq va xabar tugmalari hamda u bilan oxirgi beshta qoʻngʻiroq bor. Notoʻgʻri yozilgan raqam saqlashdan oldin darrov aytiladi.
+
+Kontaktlarni telefon saqlaydi, shuning uchun Telefon, Xabarlar va qoʻngʻiroq ekrani bir xil ismlarni koʻrsatadi. Shu sababli unga Bek telefoni kerak: kompyuterda va Androidda roʻyxat har safar boʻsh ochiladi, qoʻshilgani saqlanmaydi.
+"""
+ru = """
+Люди, которым вы звоните и пишете, по порядку имён. Поиск находит их по имени или по цифрам номера.
+
+На странице контакта — номер с кнопками звонка и сообщения и последние пять звонков. Об ошибке в номере сказано сразу, до сохранения.
+
+Контакты хранит телефон, поэтому «Телефон», «Сообщения» и экран звонка показывают одни и те же имена. Для этого и нужен телефон Bek: на компьютере и на Android список каждый раз пуст, и добавленное не сохраняется.
+"""
+
+[news]
+en = "The first version."
+uz = "Birinchi versiya."
+ru = "Первая версия."

@@ -1,0 +1,31 @@
+category = "media"
+publisher = "bek-family"
+updated = "2026-12-09"
+
+[description]
+en = """
+A gallery by days: Today, Yesterday, and every day before, with photos and videos side by side.
+
+A tap shows one whole on a dark stage; swipe or use the arrows to go to the next. Videos play with their sound, and Delete asks first.
+
+Add photos and Add videos copy in what you pick from your computer or phone, and Save a copy puts one back wherever you want. Everything stays on the device. On Android videos do not play yet.
+"""
+uz = """
+Kunma-kun galereya: Bugun, Kecha va undan oldingi har bir kun, suratlar va videolar yonma-yon.
+
+Bossangiz, surat qorongʻi fonda toʻliq ochiladi; keyingisiga surib yoki strelka bilan oʻtasiz. Videolar ovozi bilan ijro etiladi, oʻchirishdan oldin soʻraladi.
+
+«Rasm qoʻshish» va «Video qoʻshish» kompyuter yoki telefoningizdan tanlaganlaringizni nusxalaydi, «Nusxasini saqlash» istagan joyingizga qoʻyadi. Hammasi qurilmada qoladi. Androidda videolar hozircha ijro etilmaydi.
+"""
+ru = """
+Галерея по дням: сегодня, вчера и все дни до этого, фото и видео рядом.
+
+Нажатие открывает снимок целиком на тёмном фоне; к следующему — смахиванием или стрелками. Видео идут со звуком, а перед удалением приложение спросит.
+
+«Добавить фото» и «Добавить видео» копируют выбранное с компьютера или телефона, «Сохранить копию» кладёт снимок куда нужно. Всё остаётся на устройстве. На Android видео пока не воспроизводятся.
+"""
+
+[news]
+en = "Add photos and videos from your computer or phone, and save a copy of any of them."
+uz = "Kompyuter yoki telefoningizdan surat va video qoʻshing, istalganining nusxasini saqlang."
+ru = "Добавляйте фото и видео с компьютера или телефона и сохраняйте копию любого из них."

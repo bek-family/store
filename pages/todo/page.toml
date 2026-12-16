@@ -1,0 +1,32 @@
+category = "productivity"
+publisher = "bek-family"
+updated = "2026-11-23"
+website = "https://github.com/bek-family/todo"
+
+[description]
+en = """
+A list of things to do, and nothing more. Type a task, press Enter, type the next; tap one when it is done.
+
+Filters show every task, those left or those done, and the line above the list counts how many are left. Swipe a task away to delete it, or clear all the done ones at once; Undo puts them back.
+
+This is the Todo written in Python, with its source open to read. It carries Python in it, so it takes about 18 MB; Todo in C# is the same app in a smaller package, with a list of its own.
+"""
+uz = """
+Qilinadigan ishlar roʻyxati, ortiqchasiz. Vazifani yozing, Enter bosing, keyingisini yozing; bajarilganini bosib belgilang.
+
+Saralash hamma vazifani, qolganlarini yoki bajarilganlarini koʻrsatadi, roʻyxat ustida nechta qolgani yoziladi. Vazifani surib oʻchiring yoki bajarilganlarini birdaniga tozalang; «Qaytarish» joyiga qoʻyadi.
+
+Bu Python tilida yozilgan Vazifalar, kodi ochiq. Ichida Python bor, shuning uchun 18 MB atrofida joy oladi; C# dagi Vazifalar — shu ilovaning ixchamroq nusxasi, roʻyxati alohida.
+"""
+ru = """
+Список дел и ничего лишнего. Напишите задачу, нажмите Enter, пишите следующую; готовую отметьте нажатием.
+
+Фильтры показывают все задачи, оставшиеся или выполненные, а строка над списком считает, сколько осталось. Смахните задачу, чтобы удалить, или уберите сразу все готовые; «Отменить» вернёт их.
+
+Это «Задачи» на Python, с открытым исходным кодом. Внутри сам Python, поэтому приложение занимает около 18 МБ; «Задачи» на C# — то же приложение поменьше, со своим списком.
+"""
+
+[news]
+en = "The first version."
+uz = "Birinchi versiya."
+ru = "Первая версия."

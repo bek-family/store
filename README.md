@@ -33,6 +33,17 @@ publisher (`s2ky2mqttooefye64yzs2nydwm`).
 | vault | Your passwords, sealed under one master password, never on the network |
 | weather | The weather now, for 24 hours and for a week, and the air's quality, from Open-Meteo |
 
+## What a store shows of them
+
+Each app has its page in `pages/<app>/`: `page.toml` (its category, its
+description and what is new, in English, Uzbek and Russian), `icon.png` and
+its screenshots in each language, `shots/<language>-<number>`. The store's
+front is `front/front.toml`: its banners and its shelves. `bek-app index`
+lists all of it in `index.json`, each picture by its size and SHA-256, so
+that a store shows only what was signed. `art/` draws the icons and the
+banners (`draw.py`) and takes the screenshots again (`shots.py`), in apps
+filled with made-up people and places.
+
 ## Publishing
 
 `apps.list` names each app, its repository and the commit published. After
