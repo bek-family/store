@@ -28,10 +28,10 @@
         "website": "",
         "icon": {
           "file": "pages/calculator/icon.png",
-          "width": 512,
-          "height": 512,
-          "size": 141073,
-          "sha256": "a4e25eb16913e7003b50516ae0b92d2d1a934dffb9d0f308b66572ce681c6a0e"
+          "width": 256,
+          "height": 256,
+          "size": 15531,
+          "sha256": "360b8e445707a5a308cbda409013d2a741ea21313ccc1943818076a1df862333"
         },
         "texts": {
           "en": {
@@ -132,10 +132,10 @@
         "website": "",
         "icon": {
           "file": "pages/calendar/icon.png",
-          "width": 512,
-          "height": 512,
-          "size": 128660,
-          "sha256": "cabb3602b18e4b16fdd56b749de7eba1cb353926f198601064d774fa6f45ced9"
+          "width": 256,
+          "height": 256,
+          "size": 14594,
+          "sha256": "8ea41a7e83e6b850cb3c55420f418bff28468f9fe8e5e059e01a91527013d3a7"
         },
         "texts": {
           "en": {
@@ -257,10 +257,10 @@
         "bek_phone": true,
         "icon": {
           "file": "pages/camera/icon.png",
-          "width": 512,
-          "height": 512,
-          "size": 149782,
-          "sha256": "4fc44b199c6de5bc8468da7c83505708f0677c102c9e23b727c1041d0d49c5b8"
+          "width": 256,
+          "height": 256,
+          "size": 18271,
+          "sha256": "593518081bca55e1d07a2a93acee2c51cf0a571a2de29661bacc269be0d0ba66"
         },
         "texts": {
           "en": {
@@ -362,10 +362,10 @@
         "website": "",
         "icon": {
           "file": "pages/clock/icon.png",
-          "width": 512,
-          "height": 512,
-          "size": 145106,
-          "sha256": "f3c5c6851d9d77c321c3cf405c7e0253c75b9e469d2f90f6f5f03fa1a1ed1a1e"
+          "width": 256,
+          "height": 256,
+          "size": 16015,
+          "sha256": "e24d5ee70bf539522b47b8e06b0d396aac89d7b105585a2371352fc42c86c013"
         },
         "texts": {
           "en": {
@@ -487,10 +487,10 @@
         "bek_phone": true,
         "icon": {
           "file": "pages/contacts/icon.png",
-          "width": 512,
-          "height": 512,
-          "size": 123652,
-          "sha256": "cbee085b674662b1fde01807aa75bedcd989555a42258a6db47fbdb15410bce7"
+          "width": 256,
+          "height": 256,
+          "size": 14648,
+          "sha256": "a6af160dcf80b9473c993dd085bc8889b6ee08ae3b53d77d7f0ab6d032805c22"
         },
         "texts": {
           "en": {
@@ -610,10 +610,10 @@
         "website": "",
         "icon": {
           "file": "pages/files/icon.png",
-          "width": 512,
-          "height": 512,
-          "size": 124681,
-          "sha256": "f50f5dc4b72204be28ffce55e08cfba0c592161b49b932dd9829f569c037146d"
+          "width": 256,
+          "height": 256,
+          "size": 14514,
+          "sha256": "caf4ff890d1573a8c8b4afb1a68606a3c3b1805ea55907437ea03a6ea8370aaa"
         },
         "texts": {
           "en": {
@@ -735,10 +735,10 @@
         "bek_phone": true,
         "icon": {
           "file": "pages/messages/icon.png",
-          "width": 512,
-          "height": 512,
-          "size": 125601,
-          "sha256": "101c28e5d4f0dfe29c406a4ad7201dc4e2472aa70ccf0bb8a4566694163804ba"
+          "width": 256,
+          "height": 256,
+          "size": 14915,
+          "sha256": "a22d67971d4eef5bfee9d04a1ae50b05ebe4d8dd6aae968f34fff326065f33ae"
         },
         "texts": {
           "en": {
@@ -858,10 +858,10 @@
         "website": "",
         "icon": {
           "file": "pages/music/icon.png",
-          "width": 512,
-          "height": 512,
-          "size": 148137,
-          "sha256": "414febbd58abcc4215a6480825688685401044570590076df6db12ffb66f0c49"
+          "width": 256,
+          "height": 256,
+          "size": 16209,
+          "sha256": "b41a00d6a232c72f2d34dba9c28771c01740c67fe0c3a8930a316ce3823c0c1f"
         },
         "texts": {
           "en": {
@@ -981,10 +981,10 @@
         "website": "",
         "icon": {
           "file": "pages/notes/icon.png",
-          "width": 512,
-          "height": 512,
-          "size": 120305,
-          "sha256": "3c15322d99bdfaa4fd045d345bf5669161eaea28068da7442c687830207a716f"
+          "width": 256,
+          "height": 256,
+          "size": 13812,
+          "sha256": "b9a38c983968bdf1e2b6a23d6a5990b47ec7348712777e9d39f5887d00de36c9"
         },
         "texts": {
           "en": {
@@ -1106,10 +1106,10 @@
         "bek_phone": true,
         "icon": {
           "file": "pages/phone/icon.png",
-          "width": 512,
-          "height": 512,
-          "size": 159445,
-          "sha256": "14767aa0b09d53d1c8bd9561e27b5b8f742d04e2d34b0d5df7874d4e708a64e2"
+          "width": 256,
+          "height": 256,
+          "size": 16544,
+          "sha256": "fbbd5c0e702f2d82d04260f8b629c8f752c05198b4f66a683c03554ce22ef2e8"
         },
         "texts": {
           "en": {
@@ -1229,10 +1229,10 @@
         "website": "",
         "icon": {
           "file": "pages/photos/icon.png",
-          "width": 512,
-          "height": 512,
-          "size": 143214,
-          "sha256": "7ea3427b5d951019b640a166941f00b09833d43191dc66a5969d60f96677f9e3"
+          "width": 256,
+          "height": 256,
+          "size": 16219,
+          "sha256": "8b4a0d7b142a83fe08c7dd56a241d3b996a7e32416da91bea12065be17993ef1"
         },
         "texts": {
           "en": {
@@ -1352,10 +1352,10 @@
         "website": "https://github.com/bek-family/todo",
         "icon": {
           "file": "pages/todo/icon.png",
-          "width": 512,
-          "height": 512,
-          "size": 138505,
-          "sha256": "dd64c086d49208bf3b7c62440fc95f0484956100e5905ca18081c9e729488221"
+          "width": 256,
+          "height": 256,
+          "size": 14791,
+          "sha256": "5e48adf70098f3c7f8433b7ee5e99491f3e59431d3f95ce963fda2e01a0b3bfe"
         },
         "texts": {
           "en": {
@@ -1454,10 +1454,10 @@
         "website": "https://github.com/bek-family/todo-cs",
         "icon": {
           "file": "pages/todo-cs/icon.png",
-          "width": 512,
-          "height": 512,
-          "size": 137406,
-          "sha256": "62bac6ab141959fc7a5fd765b3bfbedc906d2cc24dcce7cecbc53def2cc0809a"
+          "width": 256,
+          "height": 256,
+          "size": 15575,
+          "sha256": "4abcd9b0685149ab35950fbad047ab73d7568f5325cfd1739488d5a0a3cdf3fa"
         },
         "texts": {
           "en": {
@@ -1556,10 +1556,10 @@
         "website": "",
         "icon": {
           "file": "pages/vault/icon.png",
-          "width": 512,
-          "height": 512,
-          "size": 143085,
-          "sha256": "07b368c668512d36ceecc9123e74b0f59ee4c281f30c3fb43c5d3b0fb2a9f3de"
+          "width": 256,
+          "height": 256,
+          "size": 15791,
+          "sha256": "6165e674f53ee61999333a8101ea256be35add18cd4d8490f2451f6aa3119263"
         },
         "texts": {
           "en": {
@@ -1708,10 +1708,10 @@
         "website": "",
         "icon": {
           "file": "pages/weather/icon.png",
-          "width": 512,
-          "height": 512,
-          "size": 137321,
-          "sha256": "154a826568af53ad746365e03704e67f409430158fa9aa83d41fc549f44df3f5"
+          "width": 256,
+          "height": 256,
+          "size": 15544,
+          "sha256": "63eca73e88853d6ae28a5763399700cc7bb335f5f16474cf0e857bfddaca9c94"
         },
         "texts": {
           "en": {
@@ -1851,8 +1851,8 @@
           "file": "front/weather-art.png",
           "width": 720,
           "height": 640,
-          "size": 305636,
-          "sha256": "057aac1c44bb9ae89ed134435595cd7cfda164680f76b1c0655d4f37769f3f2e"
+          "size": 92970,
+          "sha256": "0aea8581ab6a4a32905ecbb7e94dc0bfaba08347aa2c73911f4aab11ee918380"
         }
       },
       {
@@ -1882,8 +1882,8 @@
           "file": "front/vault-art.png",
           "width": 720,
           "height": 640,
-          "size": 153077,
-          "sha256": "5fdffae8dbaa09d7363412cb4e7f140f56f80880fa146baf8f3f4df4daa024be"
+          "size": 49444,
+          "sha256": "06f3a5b84dd30991b601f29ad4250fc6224526cb6d0983510c827d8f15322206"
         }
       },
       {
@@ -1913,8 +1913,8 @@
           "file": "front/music-art.png",
           "width": 720,
           "height": 640,
-          "size": 241081,
-          "sha256": "d7fd9b3a56be45264ed2b94f36bf7bdc78787d898749dfde42d41a980ee25497"
+          "size": 64618,
+          "sha256": "02bc68685e422c942e4a1e55d91e4b4bcdc273cda39fe0511b8ff01f3ddf42d4"
         }
       },
       {
@@ -1944,8 +1944,8 @@
           "file": "front/notes-art.png",
           "width": 720,
           "height": 640,
-          "size": 201708,
-          "sha256": "d36e178233fc3843b6162d275dfada1c822079f67009d054e4804b8a64fbb20a"
+          "size": 66878,
+          "sha256": "fa4e20ae01bfd0c99af9c73c34ebd512603a6deae3eac6a613c0794dfba947d9"
         }
       }
     ],
