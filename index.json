@@ -1673,7 +1673,7 @@
       "manifest": {
         "name": "weather",
         "display_name": "Weather",
-        "version": "0.1.1",
+        "version": "0.1.2",
         "description": "The weather now, for 24 hours and for a week, and the air's quality, in the cities you choose",
         "permissions": [
           "storage",
@@ -1698,9 +1698,9 @@
         }
       },
       "publisher": "s2ky2mqttooefye64yzs2nydwm",
-      "file": "weather-0.1.1.wasm",
-      "size": 430442,
-      "sha256": "f1a93bd651b6a6a6a7b968f83c96f00d2c44f6f8db21ab1c232677c3deda9f97",
+      "file": "weather-0.1.2.wasm",
+      "size": 430447,
+      "sha256": "9e4f20b2c8a7388e05df5f4f3c1211d35734b28146362143033b496c017050de",
       "page": {
         "category": "tools",
         "publisher": "bek-family",
