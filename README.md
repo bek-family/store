@@ -26,6 +26,7 @@ publisher (`s2ky2mqttooefye64yzs2nydwm`).
 | calculator | Add, subtract, multiply and divide, with brackets |
 | calendar | The month, its days and your events, with reminders at their times |
 | camera | Take photos and videos (a phone's camera) |
+| chittak | Messages encrypted end to end, with Chittak |
 | clock | Alarms on time, a clock, a stopwatch and a timer |
 | contacts | The people you call and write to |
 | files | Browse and manage your files |

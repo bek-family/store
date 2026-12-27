@@ -191,6 +191,40 @@ def book(language):
     return {"contacts": contacts, "calls": calls, "messages": messages}
 
 
+def chittak(work, language):
+    """An account ready, its chats made up. The network is kept from the
+    preview (`unshare`): the server is not to be asked about it."""
+    said = WORDS[language]
+    who = ["%08d-0000-4000-8000-000000000000" % n for n in range(1, 10)]
+    me, device = who[8], "00000099-0000-4000-8000-000000000000"
+    tokens = {"accessToken": "a", "accessTokenExpiresAt": "2100-01-01T00:00:00Z",
+              "refreshToken": "r", "userId": me, "deviceId": device}
+
+    def line(at, out, text, status, ago):
+        return {"id": f"{at:08d}-1111-4000-8000-000000000000", "out": out, "what": "Text",
+                "text": text, "at": NOON - ago * MINUTE, "status": status}
+    talk = [line(n, n % 2 == 1, text, "Read", 30 - n * 4) for n, text in enumerate(said["talk"])]
+    talk[-1]["status"] = "Delivered"
+    chats = {who[0]: talk}
+    for n, (person, text, out) in enumerate([
+            (5, said["last"][0], False), (1, said["last"][1], True), (2, said["last"][2], False),
+            (3, said["last"][3], True), (4, said["last"][4], True)]):
+        status = "Delivered" if n < 1 else "Read"
+        chats[who[person]] = [line(50 + n, out, text, status, 90 + n * 7 * 60)]
+    keys = {"identity": None, "registration": 1, "signed": [], "once": {}, "next_once": 1,
+            "device": device, "published": True, "checked": 0, "asked": True}
+    people = {who[n]: {"name": name, "phone": number}
+              for n, (name, number) in enumerate(zip(said["people"][:8], NUMBERS))}
+    account = {"tokens": tokens, "signer": None, "user": me, "phone": NUMBERS[8]}
+    stored = {"account": account, "keys": keys, "people": people}
+    stored |= {f"m/{user}/0": messages for user, messages in chats.items()}
+    stored = {key: json.dumps(value) for key, value in stored.items()}
+    yield Screen(work, "chittak", language, stored=stored)
+    yield Screen(work, "chittak", language, stored=stored).tap(said["people"][0])
+    new = {"en": "New chat", "uz": "Yangi suhbat", "ru": "Новый чат"}[language]
+    yield Screen(work, "chittak", language, True, stored).tap(new)
+
+
 def contacts(work, language):
     phone = book(language)
     yield Screen(work, "contacts", language, phone=phone)
@@ -397,7 +431,8 @@ def fields(screen, name, website):
 
 
 SHOTS = {
-    "calculator": calculator, "calendar": calendar, "camera": camera, "clock": clock,
+    "calculator": calculator, "calendar": calendar, "camera": camera, "chittak": chittak,
+    "clock": clock,
     "contacts": contacts, "files": files, "messages": messages, "music": music, "notes": notes,
     "phone": phone, "photos": photos, "todo": todo, "todo-cs": todo_cs, "vault": vault,
     "weather": weather,

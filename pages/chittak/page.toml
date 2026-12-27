@@ -1,0 +1,39 @@
+category = "communication"
+publisher = "bek-family"
+updated = "2026-12-27"
+website = "https://chittak.musanna.uz"
+bek_phone = true
+
+[description]
+en = """
+Chittak on Bek OS: messages only you and the person you write to can read. They are encrypted on your phone and opened on theirs, and the server cannot read them.
+
+You sign in with your Musanna account and link this phone to your other device with a code. Write to a contact who is on Chittak, or to a phone number. A message shows when it has been sent, delivered and read, and your other devices have it too.
+
+This first version sends text. Photos, voice messages, stickers and calls that come are named but not opened. Messages are kept on the phone in up to 16 MB, encrypted with its lock; when that is full, the oldest go first.
+
+It needs a Bek OS that lets apps keep a connection open; an older one does not start it.
+"""
+uz = """
+Bek OS uchun Chittak: faqat siz va suhbatdoshingiz oʻqiy oladigan xabarlar. Ular telefoningizda shifrlanadi, suhbatdoshingiz telefonida ochiladi, server ularni oʻqiy olmaydi.
+
+Musanna hisobingiz bilan kirasiz va bu telefonni boshqa qurilmangizga kod bilan ulaysiz. Chittakdagi kontaktga yoki telefon raqamiga yozing. Xabar yuborilgani, yetkazilgani va oʻqilgani koʻrinadi, u boshqa qurilmalaringizda ham boʻladi.
+
+Bu birinchi versiya matn yuboradi. Kelgan surat, ovozli xabar, stiker va qoʻngʻiroqlarning nomi koʻrinadi, lekin ochilmaydi. Xabarlar telefonda 16 MB gacha joyda, uning qulfi bilan shifrlangan holda saqlanadi; joy toʻlsa, avval eng eskilari oʻchadi.
+
+Ilovalarga doimiy ulanish beradigan Bek OS kerak; eskirogʻida u ochilmaydi.
+"""
+ru = """
+Chittak для Bek OS: сообщения, которые можете прочесть только вы и ваш собеседник. Они шифруются на вашем телефоне и открываются на его телефоне, сервер прочесть их не может.
+
+Вход — через учётную запись Musanna; телефон привязывается к другому вашему устройству кодом. Пишите контакту, который есть в Chittak, или на номер телефона. Видно, когда сообщение отправлено, доставлено и прочитано, и оно есть на других ваших устройствах.
+
+Первая версия отправляет текст. Пришедшие фото, голосовые сообщения, стикеры и звонки названы, но не открываются. Сообщения хранятся на телефоне, зашифрованные его блокировкой, до 16 МБ; когда место заканчивается, первыми удаляются самые старые.
+
+Нужна Bek OS, которая даёт приложениям держать соединение открытым; на более старой оно не запустится.
+"""
+
+[news]
+en = "The first version."
+uz = "Birinchi versiya."
+ru = "Первая версия."

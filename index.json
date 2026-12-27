@@ -330,6 +330,139 @@
     },
     {
       "manifest": {
+        "name": "chittak",
+        "display_name": "Chittak",
+        "version": "0.1.0",
+        "description": "Messages only you and the person you write to can read, encrypted end to end",
+        "permissions": [
+          "storage",
+          "web",
+          "background",
+          "notify",
+          "contacts",
+          {
+            "network": [
+              "https://chittak.musanna.uz"
+            ]
+          }
+        ],
+        "translations": {
+          "ru": {
+            "display_name": "Chittak",
+            "description": "Сообщения, которые можете прочесть только вы и ваш собеседник: сквозное шифрование"
+          },
+          "uz": {
+            "display_name": "Chittak",
+            "description": "Faqat siz va suhbatdoshingiz oʻqiy oladigan xabarlar: boshidan oxirigacha shifrlangan"
+          }
+        }
+      },
+      "publisher": "s2ky2mqttooefye64yzs2nydwm",
+      "file": "chittak-0.1.0.wasm",
+      "size": 841657,
+      "sha256": "88e9d311d5621e20a04b84394666b8c16a53672fae1ff8fe4803388f60f101a3",
+      "page": {
+        "category": "communication",
+        "publisher": "bek-family",
+        "updated": "2026-12-27",
+        "website": "https://chittak.musanna.uz",
+        "bek_phone": true,
+        "icon": {
+          "file": "pages/chittak/icon.png",
+          "width": 256,
+          "height": 256,
+          "size": 9032,
+          "sha256": "5c32de14820833b4a7a359801b78a27cf83433fe0bf2544b9fb38ab10042f76e"
+        },
+        "texts": {
+          "en": {
+            "description": "Chittak on Bek OS: messages only you and the person you write to can read. They are encrypted on your phone and opened on theirs, and the server cannot read them.\n\nYou sign in with your Musanna account and link this phone to your other device with a code. Write to a contact who is on Chittak, or to a phone number. A message shows when it has been sent, delivered and read, and your other devices have it too.\n\nThis first version sends text. Photos, voice messages, stickers and calls that come are named but not opened. Messages are kept on the phone in up to 16 MB, encrypted with its lock; when that is full, the oldest go first.\n\nIt needs a Bek OS that lets apps keep a connection open; an older one does not start it.",
+            "news": "The first version."
+          },
+          "ru": {
+            "description": "Chittak для Bek OS: сообщения, которые можете прочесть только вы и ваш собеседник. Они шифруются на вашем телефоне и открываются на его телефоне, сервер прочесть их не может.\n\nВход — через учётную запись Musanna; телефон привязывается к другому вашему устройству кодом. Пишите контакту, который есть в Chittak, или на номер телефона. Видно, когда сообщение отправлено, доставлено и прочитано, и оно есть на других ваших устройствах.\n\nПервая версия отправляет текст. Пришедшие фото, голосовые сообщения, стикеры и звонки названы, но не открываются. Сообщения хранятся на телефоне, зашифрованные его блокировкой, до 16 МБ; когда место заканчивается, первыми удаляются самые старые.\n\nНужна Bek OS, которая даёт приложениям держать соединение открытым; на более старой оно не запустится.",
+            "news": "Первая версия."
+          },
+          "uz": {
+            "description": "Bek OS uchun Chittak: faqat siz va suhbatdoshingiz oʻqiy oladigan xabarlar. Ular telefoningizda shifrlanadi, suhbatdoshingiz telefonida ochiladi, server ularni oʻqiy olmaydi.\n\nMusanna hisobingiz bilan kirasiz va bu telefonni boshqa qurilmangizga kod bilan ulaysiz. Chittakdagi kontaktga yoki telefon raqamiga yozing. Xabar yuborilgani, yetkazilgani va oʻqilgani koʻrinadi, u boshqa qurilmalaringizda ham boʻladi.\n\nBu birinchi versiya matn yuboradi. Kelgan surat, ovozli xabar, stiker va qoʻngʻiroqlarning nomi koʻrinadi, lekin ochilmaydi. Xabarlar telefonda 16 MB gacha joyda, uning qulfi bilan shifrlangan holda saqlanadi; joy toʻlsa, avval eng eskilari oʻchadi.\n\nIlovalarga doimiy ulanish beradigan Bek OS kerak; eskirogʻida u ochilmaydi.",
+            "news": "Birinchi versiya."
+          }
+        },
+        "shots": {
+          "en": [
+            {
+              "file": "pages/chittak/shots/en-1.png",
+              "width": 360,
+              "height": 716,
+              "size": 14769,
+              "sha256": "284855dfa20bda8b1660316e8189accde7231e97a15cd39fbb35ffdd4db2fed5"
+            },
+            {
+              "file": "pages/chittak/shots/en-2.png",
+              "width": 360,
+              "height": 716,
+              "size": 16268,
+              "sha256": "f31799fb169afaeb7caf5d0e3ffd5ade3ae2a0499cf634e14a419660c15b7428"
+            },
+            {
+              "file": "pages/chittak/shots/en-3.png",
+              "width": 360,
+              "height": 716,
+              "size": 15501,
+              "sha256": "f65d5a7cc3a073f33b865f1b27f7c6712f68d77aa44fc5afbc209f0af9c1faf2"
+            }
+          ],
+          "ru": [
+            {
+              "file": "pages/chittak/shots/ru-1.png",
+              "width": 360,
+              "height": 716,
+              "size": 15942,
+              "sha256": "28a56e835ab1332bc52191432b54ab4c19210cfd941491176cb73e96941348f9"
+            },
+            {
+              "file": "pages/chittak/shots/ru-2.png",
+              "width": 360,
+              "height": 716,
+              "size": 15267,
+              "sha256": "e196a819d4c40a871e245be11069a62a094d398c5338bcea077d250f5d96ac2c"
+            },
+            {
+              "file": "pages/chittak/shots/ru-3.png",
+              "width": 360,
+              "height": 716,
+              "size": 15451,
+              "sha256": "5aee7fc6efe2ca50836e9190179426231fb5f72d2763878ab983881aa4e8257f"
+            }
+          ],
+          "uz": [
+            {
+              "file": "pages/chittak/shots/uz-1.png",
+              "width": 360,
+              "height": 716,
+              "size": 15124,
+              "sha256": "91d449c211a10204a1ed6048d0230726435f0297e4926c10e02be7e7fffddf47"
+            },
+            {
+              "file": "pages/chittak/shots/uz-2.png",
+              "width": 360,
+              "height": 716,
+              "size": 16180,
+              "sha256": "dda74a9a43d490fcd6bd472c31ce209796e1fa89bae952bcd740f5dfe14d2214"
+            },
+            {
+              "file": "pages/chittak/shots/uz-3.png",
+              "width": 360,
+              "height": 716,
+              "size": 15569,
+              "sha256": "ee14d19b2c36bbd6ff2bfd9b5b31268564d80b127eb293acd0b99543b6c1b365"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "manifest": {
         "name": "clock",
         "display_name": "Clock",
         "version": "0.1.0",
