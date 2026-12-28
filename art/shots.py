@@ -4,7 +4,8 @@
 (BEK_PREVIEW) with the demo data of `words.py` and `demo.py`, time standing
 still on 10 November 2026. Camera, and Music's player, need what the preview
 has not, a camera and a speaker: `device/` has them (`cargo build --release`
-there first).
+there first). Chittak's are of its demo build (CHITTAK_DEMO, a .wasm of
+`cargo build --release --target wasm32-wasip2 --features demo`).
 
     python3 art/shots.py [app…]
 """
@@ -15,11 +16,14 @@ import shutil
 import subprocess
 import sys
 import tempfile
+import uuid
 from pathlib import Path
 
 from PIL import Image
 
 import demo
+from chrome import drawn
+from scenes import mountain_lake
 from words import CITIES, WORDS
 
 ART = Path(__file__).resolve().parent
@@ -53,6 +57,9 @@ class Screen:
         if files:
             self.options += ["--files", str(files)]
 
+    def package(self):
+        return package(self.app)
+
     def run(self, out, tree=False):
         data = self.work / "data"
         shutil.rmtree(data, ignore_errors=True)
@@ -61,7 +68,7 @@ class Screen:
         data.mkdir(exist_ok=True)
         for key, value in self.stored.items():
             (data / key.encode().hex()).write_text(value)
-        command = [PREVIEW, "shot", package(self.app), out, *self.options, "--data", data,
+        command = [PREVIEW, "shot", self.package(), out, *self.options, "--data", data,
                    *self.steps] + (["--tree"] if tree else [])
         done = subprocess.run(command, capture_output=True, text=True)
         if done.returncode:
@@ -96,6 +103,24 @@ def found(tree, words):
             x, y, width, height = map(float, place.groups())
             places.append((round(x + width / 2), round(y + height / 2)))
     return places
+
+
+class Demo(Screen):
+    """A screen of an app's demo build, which <APP>_DEMO names: beside its
+    `manifest.toml`, three folders up. `own` are its own files."""
+
+    def __init__(self, *given, own=None, **more):
+        super().__init__(*given, **more)
+        self.wasm = Path(os.environ[f"{self.app.upper()}_DEMO"]).resolve()
+        self.options += ["--manifest", str(self.wasm.parents[3] / "manifest.toml")]
+        self.kept = Path(tempfile.mkdtemp(dir=self.work))
+        for name, file in (own or {}).items():
+            place = self.kept / "files" / name
+            place.parent.mkdir(parents=True, exist_ok=True)
+            shutil.copy(file, place)
+
+    def package(self):
+        return self.wasm
 
 
 def lines(rows):
@@ -192,37 +217,72 @@ def book(language):
 
 
 def chittak(work, language):
-    """An account ready, its chats made up. The network is kept from the
-    preview (`unshare`): the server is not to be asked about it."""
+    """An account ready, its chats made up: Chittak's demo build opens the
+    chats it is given and asks no server about them."""
     said = WORDS[language]
-    who = ["%08d-0000-4000-8000-000000000000" % n for n in range(1, 10)]
-    me, device = who[8], "00000099-0000-4000-8000-000000000000"
-    tokens = {"accessToken": "a", "accessTokenExpiresAt": "2100-01-01T00:00:00Z",
-              "refreshToken": "r", "userId": me, "deviceId": device}
-
-    def line(at, out, text, status, ago):
-        return {"id": f"{at:08d}-1111-4000-8000-000000000000", "out": out, "what": "Text",
-                "text": text, "at": NOON - ago * MINUTE, "status": status}
-    talk = [line(n, n % 2 == 1, text, "Read", 30 - n * 4) for n, text in enumerate(said["talk"])]
-    talk[-1]["status"] = "Delivered"
-    chats = {who[0]: talk}
-    for n, (person, text, out) in enumerate([
-            (5, said["last"][0], False), (1, said["last"][1], True), (2, said["last"][2], False),
-            (3, said["last"][3], True), (4, said["last"][4], True)]):
-        status = "Delivered" if n < 1 else "Read"
-        chats[who[person]] = [line(50 + n, out, text, status, 90 + n * 7 * 60)]
-    keys = {"identity": None, "registration": 1, "signed": [], "once": {}, "next_once": 1,
-            "device": device, "published": True, "checked": 0, "asked": True}
+    who = [str(uuid.UUID(bytes=bytes([n] * 16))) for n in range(1, 10)]
+    account = {"tokens": {"accessToken": "a", "accessTokenExpiresAt": "2099-01-01T00:00:00Z",
+                          "refreshToken": "r", "userId": who[8], "deviceId": who[7]},
+               "signer": None, "user": who[8], "phone": NUMBERS[8]}
     people = {who[n]: {"name": name, "phone": number}
               for n, (name, number) in enumerate(zip(said["people"][:8], NUMBERS))}
-    account = {"tokens": tokens, "signer": None, "user": me, "phone": NUMBERS[8]}
-    stored = {"account": account, "keys": keys, "people": people}
+    chats = {who[0]: with_photo(said["talk"], who[0], who[8]),
+             who[7]: with_files(said["documents"])}
+    for n, (person, text, out) in enumerate(zip((5, 1, 2, 3, 4), said["last"],
+                                                (False, True, False, True, True))):
+        chats[who[person]] = [line(50 + n, out, text, 90 + n * 7 * 60, "Read" if n else "Delivered")]
+    stored = {"account": account, "people": people}
     stored |= {f"m/{user}/0": messages for user, messages in chats.items()}
-    stored = {key: json.dumps(value) for key, value in stored.items()}
-    yield Screen(work, "chittak", language, stored=stored)
-    yield Screen(work, "chittak", language, stored=stored).tap(said["people"][0])
-    new = {"en": "New chat", "uz": "Yangi suhbat", "ru": "Новый чат"}[language]
-    yield Screen(work, "chittak", language, True, stored).tap(new)
+    given = {"stored": {key: json.dumps(value) for key, value in stored.items()},
+             "own": lake_photo(chats[who[0]])}
+    yield Demo(work, "chittak", language, **given)
+    yield Demo(work, "chittak", language, **given).tap(said["people"][0])
+    call = {"en": "Call", "uz": "Qoʻngʻiroq", "ru": "Звонок"}[language]
+    yield Demo(work, "chittak", language, True, **given).tap(said["people"][7])
+    yield Demo(work, "chittak", language, **given).tap(said["people"][0]).tap(call)
+
+
+def line(number, out, text, ago, status="Read", **more):
+    """A message of Chittak, so many minutes ago."""
+    return {"id": f"{number:08d}-1111-4000-8000-000000000000", "out": out, "what": "Text",
+            "text": text, "at": NOON - ago * MINUTE, "status": status} | more
+
+
+def file_of(name, media, kind, size, **more):
+    held = {"id": str(uuid.UUID(int=0)), "key": "", "size": size, "media": media, "name": name,
+            "kind": kind}
+    return {"File": [held | more, "Here"]}
+
+
+def with_photo(talk, other, me):
+    """The first chat: a quote, a photo, what was set to them."""
+    said = [line(n, n % 2 == 1, text, 30 - n * 4) for n, text in enumerate(talk)]
+    said[2]["reactions"] = [(me, "👍")]
+    said[3]["quote"] = {"message": said[2]["id"], "author": other, "text": talk[2]}
+    said[4]["held"] = file_of("lake.jpg", "Photo", "image/jpeg", 90_000, width=900, height=675)
+    said[4]["reactions"] = [(me, "🔥")]
+    said[5]["status"] = "Delivered"
+    return said
+
+
+def with_files(documents):
+    """Another: documents, a song and voices."""
+    (plan, text), (budget, sums) = documents[:2]
+    song = file_of("Navo - Chorvoq.mp3", "Audio", "audio/mpeg", 3_870_000, lasts=242_000)
+    voice = [file_of("voice.ogg", "Voice", "audio/ogg", 21_000, lasts=lasts)
+             for lasts in (7_000, 12_000)]
+    return [line(80, False, "", 2900, held=file_of(plan, "File", "text/plain", len(text) * 40)),
+            line(81, True, "", 2890, held=file_of(budget, "File", "text/csv", len(sums) * 90)),
+            line(82, False, "", 2880, held=voice[0]), line(83, True, "", 2875, held=voice[1]),
+            line(84, False, "", 2870, held=song), line(85, True, "👍", 2865)]
+
+
+def lake_photo(talk):
+    """The photo of the first chat, where the app keeps it."""
+    photo = Path(tempfile.gettempdir(), "bek-shots-lake.jpg")
+    if not photo.exists():
+        drawn(mountain_lake(900, 675), 900, 675).convert("RGB").save(photo, quality=88)
+    return {f"media/{talk[4]['id']}.jpg": photo}
 
 
 def contacts(work, language):

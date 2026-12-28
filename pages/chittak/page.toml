@@ -1,39 +1,51 @@
 category = "communication"
 publisher = "bek-family"
-updated = "2026-12-28"
+updated = "2026-12-29"
 website = "https://chittak.musanna.uz"
 bek_phone = true
 
 [description]
 en = """
-Chittak on Bek OS: messages only you and the person you write to can read. They are encrypted on your phone and opened on theirs, and the server cannot read them.
+Chittak on Bek OS: messages, files and calls only you and the person you talk to can open. They are encrypted on your phone and opened on theirs, and the server cannot read them.
 
-You sign in with your Musanna account and link this phone to your other device with a code. Write to a contact who is on Chittak, or to a phone number. A message shows when it has been sent, delivered and read, and your other devices have it too.
+Write, answer, edit, forward and delete; set an emoji to a message; send photos several at once, videos, files, songs, stickers and voice messages. A photo can be cut, turned, drawn and written on before it goes. A message shows when it has been sent, delivered and read, and may disappear by itself after a time you choose.
 
-This first version sends text. Photos, voice messages, stickers and calls that come are named but not opened. Messages are kept on the phone in up to 16 MB, encrypted with its lock; when that is full, the oldest go first.
+Call by voice, straight between the two phones. Compare your safety numbers to be sure nobody is in between.
 
-It needs a Bek OS that lets apps keep a connection open; an older one does not start it.
+Sign in with your Musanna account, up to three accounts at once, and link your other devices with a code: the chats go to the new device with it. Lock the app with a code of its own, choose who sees when you were here, block whom you do not want to hear from.
+
+Not here yet: video in calls, recording round videos, and choosing GIFs to send. Messages are kept on the phone in up to 16 MB, encrypted with its lock; when that is full, the oldest go first.
+
+It needs the newest Bek OS; an older one does not start it.
 """
 uz = """
-Bek OS uchun Chittak: faqat siz va suhbatdoshingiz oʻqiy oladigan xabarlar. Ular telefoningizda shifrlanadi, suhbatdoshingiz telefonida ochiladi, server ularni oʻqiy olmaydi.
+Bek OS uchun Chittak: faqat siz va suhbatdoshingiz ocha oladigan xabarlar, fayllar va qoʻngʻiroqlar. Ular telefoningizda shifrlanadi, suhbatdoshingiz telefonida ochiladi, server ularni oʻqiy olmaydi.
 
-Musanna hisobingiz bilan kirasiz va bu telefonni boshqa qurilmangizga kod bilan ulaysiz. Chittakdagi kontaktga yoki telefon raqamiga yozing. Xabar yuborilgani, yetkazilgani va oʻqilgani koʻrinadi, u boshqa qurilmalaringizda ham boʻladi.
+Yozing, javob bering, tahrirlang, uzating va oʻchiring; xabarga emoji qoʻying; bir nechta suratni birga, video, fayl, musiqa, stiker va ovozli xabar yuboring. Suratni yuborishdan oldin kesish, burish, ustiga chizish va yozish mumkin. Xabar yuborilgani, yetkazilgani va oʻqilgani koʻrinadi, xohlasangiz, belgilangan vaqtdan keyin oʻzi oʻchadi.
 
-Bu birinchi versiya matn yuboradi. Kelgan surat, ovozli xabar, stiker va qoʻngʻiroqlarning nomi koʻrinadi, lekin ochilmaydi. Xabarlar telefonda 16 MB gacha joyda, uning qulfi bilan shifrlangan holda saqlanadi; joy toʻlsa, avval eng eskilari oʻchadi.
+Ovozli qoʻngʻiroq qiling: u ikki telefon orasida toʻgʻridan-toʻgʻri boradi. Oʻrtada hech kim yoʻqligiga ishonch hosil qilish uchun xavfsizlik raqamlaringizni solishtiring.
 
-Ilovalarga doimiy ulanish beradigan Bek OS kerak; eskirogʻida u ochilmaydi.
+Musanna hisobingiz bilan kiring, bir vaqtda uchtagacha hisob ishlaydi. Boshqa qurilmalaringizni kod bilan ulang: suhbatlar yangi qurilmaga ham oʻtadi. Ilovani alohida parol bilan qulflang, oxirgi faolligingizni kim koʻrishini tanlang, istamagan odamingizni bloklang.
+
+Hozircha yoʻq: qoʻngʻiroqda video, dumaloq video yozish va GIF tanlab yuborish. Xabarlar telefonda 16 MB gacha joyda, uning qulfi bilan shifrlangan holda saqlanadi; joy toʻlsa, avval eng eskilari oʻchadi.
+
+Eng yangi Bek OS kerak; eskirogʻida u ochilmaydi.
 """
 ru = """
-Chittak для Bek OS: сообщения, которые можете прочесть только вы и ваш собеседник. Они шифруются на вашем телефоне и открываются на его телефоне, сервер прочесть их не может.
+Chittak для Bek OS: сообщения, файлы и звонки, которые можете открыть только вы и ваш собеседник. Они шифруются на вашем телефоне и открываются на его телефоне, сервер прочесть их не может.
 
-Вход — через учётную запись Musanna; телефон привязывается к другому вашему устройству кодом. Пишите контакту, который есть в Chittak, или на номер телефона. Видно, когда сообщение отправлено, доставлено и прочитано, и оно есть на других ваших устройствах.
+Пишите, отвечайте, исправляйте, пересылайте и удаляйте; ставьте сообщению эмодзи; отправляйте несколько фото сразу, видео, файлы, музыку, стикеры и голосовые сообщения. Фото перед отправкой можно обрезать, повернуть, рисовать и писать на нём. Видно, когда сообщение отправлено, доставлено и прочитано, а через выбранное вами время оно может исчезнуть само.
 
-Первая версия отправляет текст. Пришедшие фото, голосовые сообщения, стикеры и звонки названы, но не открываются. Сообщения хранятся на телефоне, зашифрованные его блокировкой, до 16 МБ; когда место заканчивается, первыми удаляются самые старые.
+Звоните голосом — напрямую между двумя телефонами. Сравните коды безопасности, чтобы убедиться, что между вами никого нет.
 
-Нужна Bek OS, которая даёт приложениям держать соединение открытым; на более старой оно не запустится.
+Вход — через учётную запись Musanna, до трёх аккаунтов сразу. Другие свои устройства привязывайте кодом: чаты перейдут и на новое. Закройте приложение своим паролем, выберите, кто видит время вашего захода, заблокируйте, кого не хотите слышать.
+
+Пока нет: видео в звонках, записи круглых видео и выбора GIF для отправки. Сообщения хранятся на телефоне, зашифрованные его блокировкой, до 16 МБ; когда место заканчивается, первыми удаляются самые старые.
+
+Нужна самая новая Bek OS; на более старой приложение не запустится.
 """
 
 [news]
-en = "A notification says only that a message has come; who wrote, and what, once you turn that on in the settings. A message may have up to 4096 characters. A new key whose making stopped halfway is finished, a full storage loses no message, and the app wakes the phone less."
-uz = "Bildirishnoma faqat xabar kelganini aytadi; kim va nima yozganini sozlamalarda yoqsangiz koʻrsatadi. Xabar 4096 belgigacha boʻladi. Yarmida toʻxtagan yangi kalit yasash oxiriga yetkaziladi, joy toʻlganda xabar yoʻqolmaydi, ilova telefonni kamroq uygʻotadi."
-ru = "Уведомление говорит только, что пришло сообщение; кто написал и что — если включить это в настройках. В сообщении может быть до 4096 знаков. Создание нового ключа, прерванное на середине, завершается, при заполненном месте сообщения не теряются, и приложение реже будит телефон."
+en = "Chittak looks and works as on its other phones now: photos, albums, videos, files, songs, voice messages, stickers and emoji; answers, edits, forwarding, search and an archive; a photo drawn and written on before it goes; voice calls; up to three accounts; the chats given to a new device; a lock of its own, blocking, and a dark look."
+uz = "Chittak endi boshqa telefonlardagidek koʻrinadi va ishlaydi: surat, albom, video, fayl, musiqa, ovozli xabar, stiker va emoji; javob, tahrir, uzatish, qidiruv va arxiv; yuborishdan oldin surat ustiga chizish va yozish; ovozli qoʻngʻiroqlar; uchtagacha hisob; suhbatlarning yangi qurilmaga oʻtishi; ilovaning oʻz qulfi, bloklash va tungi koʻrinish."
+ru = "Chittak теперь выглядит и работает так же, как на других телефонах: фото, альбомы, видео, файлы, музыка, голосовые сообщения, стикеры и эмодзи; ответы, правка, пересылка, поиск и архив; рисунок и надпись на фото перед отправкой; голосовые звонки; до трёх аккаунтов; перенос чатов на новое устройство; свой пароль приложения, блокировка и тёмный вид."

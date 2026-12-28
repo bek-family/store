@@ -332,7 +332,7 @@
       "manifest": {
         "name": "chittak",
         "display_name": "Chittak",
-        "version": "0.1.1",
+        "version": "0.2.0",
         "description": "Messages only you and the person you write to can read, encrypted end to end",
         "permissions": [
           "storage",
@@ -340,9 +340,20 @@
           "background",
           "notify",
           "contacts",
+          "links",
+          "files",
+          "camera",
+          "microphone",
+          "calls",
           {
             "network": [
-              "https://chittak.musanna.uz"
+              "https://chittak.musanna.uz",
+              "https://*.r2.cloudflarestorage.com",
+              "https://platform.musanna.uz",
+              "https://api.klipy.com",
+              "https://static.klipy.com",
+              "https://static1.klipy.com",
+              "https://static2.klipy.com"
             ]
           }
         ],
@@ -358,13 +369,13 @@
         }
       },
       "publisher": "s2ky2mqttooefye64yzs2nydwm",
-      "file": "chittak-0.1.1.wasm",
-      "size": 871025,
-      "sha256": "16b8ed768128c34a0f36efff5537d29498406cb0db8c40ae40e9a2c832f7598f",
+      "file": "chittak-0.2.0.wasm",
+      "size": 4722470,
+      "sha256": "518e1505b28ae3cd2cbbf3de7ac44a10bba8a92cbb6aa0c8072505a3fb350074",
       "page": {
         "category": "communication",
         "publisher": "bek-family",
-        "updated": "2026-12-28",
+        "updated": "2026-12-29",
         "website": "https://chittak.musanna.uz",
         "bek_phone": true,
         "icon": {
@@ -376,86 +387,107 @@
         },
         "texts": {
           "en": {
-            "description": "Chittak on Bek OS: messages only you and the person you write to can read. They are encrypted on your phone and opened on theirs, and the server cannot read them.\n\nYou sign in with your Musanna account and link this phone to your other device with a code. Write to a contact who is on Chittak, or to a phone number. A message shows when it has been sent, delivered and read, and your other devices have it too.\n\nThis first version sends text. Photos, voice messages, stickers and calls that come are named but not opened. Messages are kept on the phone in up to 16 MB, encrypted with its lock; when that is full, the oldest go first.\n\nIt needs a Bek OS that lets apps keep a connection open; an older one does not start it.",
-            "news": "A notification says only that a message has come; who wrote, and what, once you turn that on in the settings. A message may have up to 4096 characters. A new key whose making stopped halfway is finished, a full storage loses no message, and the app wakes the phone less."
+            "description": "Chittak on Bek OS: messages, files and calls only you and the person you talk to can open. They are encrypted on your phone and opened on theirs, and the server cannot read them.\n\nWrite, answer, edit, forward and delete; set an emoji to a message; send photos several at once, videos, files, songs, stickers and voice messages. A photo can be cut, turned, drawn and written on before it goes. A message shows when it has been sent, delivered and read, and may disappear by itself after a time you choose.\n\nCall by voice, straight between the two phones. Compare your safety numbers to be sure nobody is in between.\n\nSign in with your Musanna account, up to three accounts at once, and link your other devices with a code: the chats go to the new device with it. Lock the app with a code of its own, choose who sees when you were here, block whom you do not want to hear from.\n\nNot here yet: video in calls, recording round videos, and choosing GIFs to send. Messages are kept on the phone in up to 16 MB, encrypted with its lock; when that is full, the oldest go first.\n\nIt needs the newest Bek OS; an older one does not start it.",
+            "news": "Chittak looks and works as on its other phones now: photos, albums, videos, files, songs, voice messages, stickers and emoji; answers, edits, forwarding, search and an archive; a photo drawn and written on before it goes; voice calls; up to three accounts; the chats given to a new device; a lock of its own, blocking, and a dark look."
           },
           "ru": {
-            "description": "Chittak для Bek OS: сообщения, которые можете прочесть только вы и ваш собеседник. Они шифруются на вашем телефоне и открываются на его телефоне, сервер прочесть их не может.\n\nВход — через учётную запись Musanna; телефон привязывается к другому вашему устройству кодом. Пишите контакту, который есть в Chittak, или на номер телефона. Видно, когда сообщение отправлено, доставлено и прочитано, и оно есть на других ваших устройствах.\n\nПервая версия отправляет текст. Пришедшие фото, голосовые сообщения, стикеры и звонки названы, но не открываются. Сообщения хранятся на телефоне, зашифрованные его блокировкой, до 16 МБ; когда место заканчивается, первыми удаляются самые старые.\n\nНужна Bek OS, которая даёт приложениям держать соединение открытым; на более старой оно не запустится.",
-            "news": "Уведомление говорит только, что пришло сообщение; кто написал и что — если включить это в настройках. В сообщении может быть до 4096 знаков. Создание нового ключа, прерванное на середине, завершается, при заполненном месте сообщения не теряются, и приложение реже будит телефон."
+            "description": "Chittak для Bek OS: сообщения, файлы и звонки, которые можете открыть только вы и ваш собеседник. Они шифруются на вашем телефоне и открываются на его телефоне, сервер прочесть их не может.\n\nПишите, отвечайте, исправляйте, пересылайте и удаляйте; ставьте сообщению эмодзи; отправляйте несколько фото сразу, видео, файлы, музыку, стикеры и голосовые сообщения. Фото перед отправкой можно обрезать, повернуть, рисовать и писать на нём. Видно, когда сообщение отправлено, доставлено и прочитано, а через выбранное вами время оно может исчезнуть само.\n\nЗвоните голосом — напрямую между двумя телефонами. Сравните коды безопасности, чтобы убедиться, что между вами никого нет.\n\nВход — через учётную запись Musanna, до трёх аккаунтов сразу. Другие свои устройства привязывайте кодом: чаты перейдут и на новое. Закройте приложение своим паролем, выберите, кто видит время вашего захода, заблокируйте, кого не хотите слышать.\n\nПока нет: видео в звонках, записи круглых видео и выбора GIF для отправки. Сообщения хранятся на телефоне, зашифрованные его блокировкой, до 16 МБ; когда место заканчивается, первыми удаляются самые старые.\n\nНужна самая новая Bek OS; на более старой приложение не запустится.",
+            "news": "Chittak теперь выглядит и работает так же, как на других телефонах: фото, альбомы, видео, файлы, музыка, голосовые сообщения, стикеры и эмодзи; ответы, правка, пересылка, поиск и архив; рисунок и надпись на фото перед отправкой; голосовые звонки; до трёх аккаунтов; перенос чатов на новое устройство; свой пароль приложения, блокировка и тёмный вид."
           },
           "uz": {
-            "description": "Bek OS uchun Chittak: faqat siz va suhbatdoshingiz oʻqiy oladigan xabarlar. Ular telefoningizda shifrlanadi, suhbatdoshingiz telefonida ochiladi, server ularni oʻqiy olmaydi.\n\nMusanna hisobingiz bilan kirasiz va bu telefonni boshqa qurilmangizga kod bilan ulaysiz. Chittakdagi kontaktga yoki telefon raqamiga yozing. Xabar yuborilgani, yetkazilgani va oʻqilgani koʻrinadi, u boshqa qurilmalaringizda ham boʻladi.\n\nBu birinchi versiya matn yuboradi. Kelgan surat, ovozli xabar, stiker va qoʻngʻiroqlarning nomi koʻrinadi, lekin ochilmaydi. Xabarlar telefonda 16 MB gacha joyda, uning qulfi bilan shifrlangan holda saqlanadi; joy toʻlsa, avval eng eskilari oʻchadi.\n\nIlovalarga doimiy ulanish beradigan Bek OS kerak; eskirogʻida u ochilmaydi.",
-            "news": "Bildirishnoma faqat xabar kelganini aytadi; kim va nima yozganini sozlamalarda yoqsangiz koʻrsatadi. Xabar 4096 belgigacha boʻladi. Yarmida toʻxtagan yangi kalit yasash oxiriga yetkaziladi, joy toʻlganda xabar yoʻqolmaydi, ilova telefonni kamroq uygʻotadi."
+            "description": "Bek OS uchun Chittak: faqat siz va suhbatdoshingiz ocha oladigan xabarlar, fayllar va qoʻngʻiroqlar. Ular telefoningizda shifrlanadi, suhbatdoshingiz telefonida ochiladi, server ularni oʻqiy olmaydi.\n\nYozing, javob bering, tahrirlang, uzating va oʻchiring; xabarga emoji qoʻying; bir nechta suratni birga, video, fayl, musiqa, stiker va ovozli xabar yuboring. Suratni yuborishdan oldin kesish, burish, ustiga chizish va yozish mumkin. Xabar yuborilgani, yetkazilgani va oʻqilgani koʻrinadi, xohlasangiz, belgilangan vaqtdan keyin oʻzi oʻchadi.\n\nOvozli qoʻngʻiroq qiling: u ikki telefon orasida toʻgʻridan-toʻgʻri boradi. Oʻrtada hech kim yoʻqligiga ishonch hosil qilish uchun xavfsizlik raqamlaringizni solishtiring.\n\nMusanna hisobingiz bilan kiring, bir vaqtda uchtagacha hisob ishlaydi. Boshqa qurilmalaringizni kod bilan ulang: suhbatlar yangi qurilmaga ham oʻtadi. Ilovani alohida parol bilan qulflang, oxirgi faolligingizni kim koʻrishini tanlang, istamagan odamingizni bloklang.\n\nHozircha yoʻq: qoʻngʻiroqda video, dumaloq video yozish va GIF tanlab yuborish. Xabarlar telefonda 16 MB gacha joyda, uning qulfi bilan shifrlangan holda saqlanadi; joy toʻlsa, avval eng eskilari oʻchadi.\n\nEng yangi Bek OS kerak; eskirogʻida u ochilmaydi.",
+            "news": "Chittak endi boshqa telefonlardagidek koʻrinadi va ishlaydi: surat, albom, video, fayl, musiqa, ovozli xabar, stiker va emoji; javob, tahrir, uzatish, qidiruv va arxiv; yuborishdan oldin surat ustiga chizish va yozish; ovozli qoʻngʻiroqlar; uchtagacha hisob; suhbatlarning yangi qurilmaga oʻtishi; ilovaning oʻz qulfi, bloklash va tungi koʻrinish."
           }
         },
         "shots": {
           "en": [
             {
               "file": "pages/chittak/shots/en-1.png",
-              "width": 360,
-              "height": 716,
-              "size": 14769,
-              "sha256": "284855dfa20bda8b1660316e8189accde7231e97a15cd39fbb35ffdd4db2fed5"
+              "width": 402,
+              "height": 800,
+              "size": 21060,
+              "sha256": "b1d7de4e702121d39220e63fe4e7974e4c6e2ea3cf54495a95c4c5b4d58653e9"
             },
             {
-              "file": "pages/chittak/shots/en-2.png",
-              "width": 360,
-              "height": 716,
-              "size": 16268,
-              "sha256": "f31799fb169afaeb7caf5d0e3ffd5ade3ae2a0499cf634e14a419660c15b7428"
+              "file": "pages/chittak/shots/en-2.jpg",
+              "width": 402,
+              "height": 800,
+              "size": 78215,
+              "sha256": "1dafbe69e27ee8971a64d85e0c1b5a96eda16e5006f15480fa2fb35568c2e3ac"
             },
             {
               "file": "pages/chittak/shots/en-3.png",
-              "width": 360,
-              "height": 716,
-              "size": 15501,
-              "sha256": "f65d5a7cc3a073f33b865f1b27f7c6712f68d77aa44fc5afbc209f0af9c1faf2"
+              "width": 402,
+              "height": 800,
+              "size": 23166,
+              "sha256": "84f9f486890fc40737fa732a9904793cb369a2fe284026d2406c6d1671f2616b"
+            },
+            {
+              "file": "pages/chittak/shots/en-4.png",
+              "width": 402,
+              "height": 800,
+              "size": 15234,
+              "sha256": "2e53e682dbb4afb06c68f870a67783f13b276b98c32ff953aefaeafa6763f01c"
             }
           ],
           "ru": [
             {
               "file": "pages/chittak/shots/ru-1.png",
-              "width": 360,
-              "height": 716,
-              "size": 15942,
-              "sha256": "28a56e835ab1332bc52191432b54ab4c19210cfd941491176cb73e96941348f9"
+              "width": 402,
+              "height": 800,
+              "size": 21623,
+              "sha256": "008ebb01f468c57c9ee923839736356b51da3a94555fe576acbf86a3975944dc"
             },
             {
-              "file": "pages/chittak/shots/ru-2.png",
-              "width": 360,
-              "height": 716,
-              "size": 15267,
-              "sha256": "e196a819d4c40a871e245be11069a62a094d398c5338bcea077d250f5d96ac2c"
+              "file": "pages/chittak/shots/ru-2.jpg",
+              "width": 402,
+              "height": 800,
+              "size": 74273,
+              "sha256": "0704a6ac190ab6533aab760e7e5582206555aee0c222706c712fa61db0ff5969"
             },
             {
               "file": "pages/chittak/shots/ru-3.png",
-              "width": 360,
-              "height": 716,
-              "size": 15451,
-              "sha256": "5aee7fc6efe2ca50836e9190179426231fb5f72d2763878ab983881aa4e8257f"
+              "width": 402,
+              "height": 800,
+              "size": 23655,
+              "sha256": "ea3d9448b14385f2ca23574f0a2f3f88fe3cb82f6055e94aea2245b2c4cefb8d"
+            },
+            {
+              "file": "pages/chittak/shots/ru-4.png",
+              "width": 402,
+              "height": 800,
+              "size": 15825,
+              "sha256": "930eeb23c6eacf7311dc7374f5eff23a881d7e40496b8f8f5a1527e9d264c660"
             }
           ],
           "uz": [
             {
               "file": "pages/chittak/shots/uz-1.png",
-              "width": 360,
-              "height": 716,
-              "size": 15124,
-              "sha256": "91d449c211a10204a1ed6048d0230726435f0297e4926c10e02be7e7fffddf47"
+              "width": 402,
+              "height": 800,
+              "size": 21562,
+              "sha256": "8daec502382b2e055a86ae5bcddab0d3f25017c0aca54686dc3266561704fe50"
             },
             {
-              "file": "pages/chittak/shots/uz-2.png",
-              "width": 360,
-              "height": 716,
-              "size": 16180,
-              "sha256": "dda74a9a43d490fcd6bd472c31ce209796e1fa89bae952bcd740f5dfe14d2214"
+              "file": "pages/chittak/shots/uz-2.jpg",
+              "width": 402,
+              "height": 800,
+              "size": 76824,
+              "sha256": "bb0a2d9bfcccf73c6290063f34188ba02f60906c29966e4509dc63457aedcec7"
             },
             {
               "file": "pages/chittak/shots/uz-3.png",
-              "width": 360,
-              "height": 716,
-              "size": 15569,
-              "sha256": "ee14d19b2c36bbd6ff2bfd9b5b31268564d80b127eb293acd0b99543b6c1b365"
+              "width": 402,
+              "height": 800,
+              "size": 23159,
+              "sha256": "34926cfb0c7104469d24221a793a666382494cc9d787c61e0dfe703167e4c017"
+            },
+            {
+              "file": "pages/chittak/shots/uz-4.png",
+              "width": 402,
+              "height": 800,
+              "size": 15837,
+              "sha256": "663588c6968e62eb6c5bea1987c5c781eaa09889714dc6fac20b0bb58f9254ba"
             }
           ]
         }
