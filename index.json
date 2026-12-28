@@ -332,7 +332,7 @@
       "manifest": {
         "name": "chittak",
         "display_name": "Chittak",
-        "version": "0.1.0",
+        "version": "0.1.1",
         "description": "Messages only you and the person you write to can read, encrypted end to end",
         "permissions": [
           "storage",
@@ -358,13 +358,13 @@
         }
       },
       "publisher": "s2ky2mqttooefye64yzs2nydwm",
-      "file": "chittak-0.1.0.wasm",
-      "size": 841657,
-      "sha256": "88e9d311d5621e20a04b84394666b8c16a53672fae1ff8fe4803388f60f101a3",
+      "file": "chittak-0.1.1.wasm",
+      "size": 871025,
+      "sha256": "16b8ed768128c34a0f36efff5537d29498406cb0db8c40ae40e9a2c832f7598f",
       "page": {
         "category": "communication",
         "publisher": "bek-family",
-        "updated": "2026-12-27",
+        "updated": "2026-12-28",
         "website": "https://chittak.musanna.uz",
         "bek_phone": true,
         "icon": {
@@ -377,15 +377,15 @@
         "texts": {
           "en": {
             "description": "Chittak on Bek OS: messages only you and the person you write to can read. They are encrypted on your phone and opened on theirs, and the server cannot read them.\n\nYou sign in with your Musanna account and link this phone to your other device with a code. Write to a contact who is on Chittak, or to a phone number. A message shows when it has been sent, delivered and read, and your other devices have it too.\n\nThis first version sends text. Photos, voice messages, stickers and calls that come are named but not opened. Messages are kept on the phone in up to 16 MB, encrypted with its lock; when that is full, the oldest go first.\n\nIt needs a Bek OS that lets apps keep a connection open; an older one does not start it.",
-            "news": "The first version."
+            "news": "A notification says only that a message has come; who wrote, and what, once you turn that on in the settings. A message may have up to 4096 characters. A new key whose making stopped halfway is finished, a full storage loses no message, and the app wakes the phone less."
           },
           "ru": {
             "description": "Chittak для Bek OS: сообщения, которые можете прочесть только вы и ваш собеседник. Они шифруются на вашем телефоне и открываются на его телефоне, сервер прочесть их не может.\n\nВход — через учётную запись Musanna; телефон привязывается к другому вашему устройству кодом. Пишите контакту, который есть в Chittak, или на номер телефона. Видно, когда сообщение отправлено, доставлено и прочитано, и оно есть на других ваших устройствах.\n\nПервая версия отправляет текст. Пришедшие фото, голосовые сообщения, стикеры и звонки названы, но не открываются. Сообщения хранятся на телефоне, зашифрованные его блокировкой, до 16 МБ; когда место заканчивается, первыми удаляются самые старые.\n\nНужна Bek OS, которая даёт приложениям держать соединение открытым; на более старой оно не запустится.",
-            "news": "Первая версия."
+            "news": "Уведомление говорит только, что пришло сообщение; кто написал и что — если включить это в настройках. В сообщении может быть до 4096 знаков. Создание нового ключа, прерванное на середине, завершается, при заполненном месте сообщения не теряются, и приложение реже будит телефон."
           },
           "uz": {
             "description": "Bek OS uchun Chittak: faqat siz va suhbatdoshingiz oʻqiy oladigan xabarlar. Ular telefoningizda shifrlanadi, suhbatdoshingiz telefonida ochiladi, server ularni oʻqiy olmaydi.\n\nMusanna hisobingiz bilan kirasiz va bu telefonni boshqa qurilmangizga kod bilan ulaysiz. Chittakdagi kontaktga yoki telefon raqamiga yozing. Xabar yuborilgani, yetkazilgani va oʻqilgani koʻrinadi, u boshqa qurilmalaringizda ham boʻladi.\n\nBu birinchi versiya matn yuboradi. Kelgan surat, ovozli xabar, stiker va qoʻngʻiroqlarning nomi koʻrinadi, lekin ochilmaydi. Xabarlar telefonda 16 MB gacha joyda, uning qulfi bilan shifrlangan holda saqlanadi; joy toʻlsa, avval eng eskilari oʻchadi.\n\nIlovalarga doimiy ulanish beradigan Bek OS kerak; eskirogʻida u ochilmaydi.",
-            "news": "Birinchi versiya."
+            "news": "Bildirishnoma faqat xabar kelganini aytadi; kim va nima yozganini sozlamalarda yoqsangiz koʻrsatadi. Xabar 4096 belgigacha boʻladi. Yarmida toʻxtagan yangi kalit yasash oxiriga yetkaziladi, joy toʻlganda xabar yoʻqolmaydi, ilova telefonni kamroq uygʻotadi."
           }
         },
         "shots": {

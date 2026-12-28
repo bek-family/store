@@ -1,6 +1,6 @@
 category = "communication"
 publisher = "bek-family"
-updated = "2026-12-27"
+updated = "2026-12-28"
 website = "https://chittak.musanna.uz"
 bek_phone = true
 
@@ -34,6 +34,6 @@ Chittak для Bek OS: сообщения, которые можете проч�
 """
 
 [news]
-en = "The first version."
-uz = "Birinchi versiya."
-ru = "Первая версия."
+en = "A notification says only that a message has come; who wrote, and what, once you turn that on in the settings. A message may have up to 4096 characters. A new key whose making stopped halfway is finished, a full storage loses no message, and the app wakes the phone less."
+uz = "Bildirishnoma faqat xabar kelganini aytadi; kim va nima yozganini sozlamalarda yoqsangiz koʻrsatadi. Xabar 4096 belgigacha boʻladi. Yarmida toʻxtagan yangi kalit yasash oxiriga yetkaziladi, joy toʻlganda xabar yoʻqolmaydi, ilova telefonni kamroq uygʻotadi."
+ru = "Уведомление говорит только, что пришло сообщение; кто написал и что — если включить это в настройках. В сообщении может быть до 4096 знаков. Создание нового ключа, прерванное на середине, завершается, при заполненном месте сообщения не теряются, и приложение реже будит телефон."
