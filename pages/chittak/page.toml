@@ -46,6 +46,6 @@ Chittak для Bek OS: сообщения, файлы и звонки, кото�
 """
 
 [news]
-en = "Chittak looks and works as on its other phones now: photos, albums, videos, files, songs, voice messages, stickers and emoji; answers, edits, forwarding, search and an archive; a photo drawn and written on before it goes; voice calls; up to three accounts; the chats given to a new device; a lock of its own, blocking, and a dark look."
-uz = "Chittak endi boshqa telefonlardagidek koʻrinadi va ishlaydi: surat, albom, video, fayl, musiqa, ovozli xabar, stiker va emoji; javob, tahrir, uzatish, qidiruv va arxiv; yuborishdan oldin surat ustiga chizish va yozish; ovozli qoʻngʻiroqlar; uchtagacha hisob; suhbatlarning yangi qurilmaga oʻtishi; ilovaning oʻz qulfi, bloklash va tungi koʻrinish."
-ru = "Chittak теперь выглядит и работает так же, как на других телефонах: фото, альбомы, видео, файлы, музыка, голосовые сообщения, стикеры и эмодзи; ответы, правка, пересылка, поиск и архив; рисунок и надпись на фото перед отправкой; голосовые звонки; до трёх аккаунтов; перенос чатов на новое устройство; свой пароль приложения, блокировка и тёмный вид."
+en = "The screen does not flash any more as you go from tab to tab."
+uz = "Boʻlimdan boʻlimga oʻtganda ekran endi lipillamaydi."
+ru = "Экран больше не вспыхивает при переходе между вкладками."
