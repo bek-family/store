@@ -46,6 +46,6 @@ Chittak для Bek OS: сообщения, файлы и звонки, кото�
 """
 
 [news]
-en = "All four tabs lie on one colour now: the screen does not change its shade between them."
-uz = "Toʻrttala boʻlimning foni endi bir xil: ular orasida ekran rangi oʻzgarmaydi."
-ru = "Фон всех четырёх вкладок теперь один: цвет экрана между ними не меняется."
+en = "Stickers, emoji and GIFs move on their own: a chat with them scrolls and types without a hitch. It needs the newest Bek OS."
+uz = "Stiker, emoji va GIF’lar endi alohida harakatlanadi: ular bor suhbat ham qotmay suriladi va yoziladi. Eng yangi Bek OS kerak."
+ru = "Стикеры, эмодзи и GIF движутся сами по себе: чат с ними листается и пишется без рывков. Нужна новейшая Bek OS."
