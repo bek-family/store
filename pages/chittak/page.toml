@@ -46,6 +46,6 @@ Chittak для Bek OS: сообщения, файлы и звонки, кото�
 """
 
 [news]
-en = "The tabs change without the screen's colours flickering."
-uz = "Boʻlimlar almashganda ekran ranglari endi pirpiramaydi."
-ru = "При переходе между вкладками цвета экрана больше не мерцают."
+en = "All four tabs lie on one colour now: the screen does not change its shade between them."
+uz = "Toʻrttala boʻlimning foni endi bir xil: ular orasida ekran rangi oʻzgarmaydi."
+ru = "Фон всех четырёх вкладок теперь один: цвет экрана между ними не меняется."
