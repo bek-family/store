@@ -46,6 +46,6 @@ Chittak для Bek OS: сообщения, файлы и звонки, кото�
 """
 
 [news]
-en = "The screen does not flash any more as you go from tab to tab."
-uz = "Boʻlimdan boʻlimga oʻtganda ekran endi lipillamaydi."
-ru = "Экран больше не вспыхивает при переходе между вкладками."
+en = "The tabs change without the screen's colours flickering."
+uz = "Boʻlimlar almashganda ekran ranglari endi pirpiramaydi."
+ru = "При переходе между вкладками цвета экрана больше не мерцают."
