@@ -8,44 +8,44 @@ bek_phone = true
 en = """
 Chittak on Bek OS: messages, files and calls only you and the person you talk to can open. They are encrypted on your phone and opened on theirs, and the server cannot read them.
 
-Write, answer, edit, forward and delete; set an emoji to a message; send photos several at once, videos, files, songs, stickers and voice messages. A photo can be cut, turned, drawn and written on before it goes. A message shows when it has been sent, delivered and read, and may disappear by itself after a time you choose.
+Write, answer, edit, forward and delete; set an emoji to a message; send photos several at once, videos, files, songs, stickers, GIFs, voice messages and round videos. A photo can be cut, turned, drawn and written on before it goes; a video cut to the part you want, made smaller or silent. Share to Chittak from your photos, files or browser, and from Chittak to your other apps. A message shows when it has been sent, delivered and read, and may disappear by itself after a time you choose.
 
-Call by voice, straight between the two phones. Compare your safety numbers to be sure nobody is in between.
+Call by voice or with video, straight between the two phones. Compare your safety numbers to be sure nobody is in between.
 
 Sign in with your Musanna account, up to three accounts at once, and link your other devices with a code: the chats go to the new device with it. Lock the app with a code of its own, choose who sees when you were here, block whom you do not want to hear from.
 
-Not here yet: video in calls, recording round videos, and choosing GIFs to send. Messages are kept on the phone in up to 16 MB, encrypted with its lock; when that is full, the oldest go first.
+GIFs are found at KLIPY, which sees the words you look for and your address, but not whom you write to; you can turn them off in Privacy. Messages are kept on the phone in up to 16 MB, encrypted with its lock; when that is full, the oldest go first.
 
 It needs the newest Bek OS; an older one does not start it.
 """
 uz = """
 Bek OS uchun Chittak: faqat siz va suhbatdoshingiz ocha oladigan xabarlar, fayllar va qoʻngʻiroqlar. Ular telefoningizda shifrlanadi, suhbatdoshingiz telefonida ochiladi, server ularni oʻqiy olmaydi.
 
-Yozing, javob bering, tahrirlang, uzating va oʻchiring; xabarga emoji qoʻying; bir nechta suratni birga, video, fayl, musiqa, stiker va ovozli xabar yuboring. Suratni yuborishdan oldin kesish, burish, ustiga chizish va yozish mumkin. Xabar yuborilgani, yetkazilgani va oʻqilgani koʻrinadi, xohlasangiz, belgilangan vaqtdan keyin oʻzi oʻchadi.
+Yozing, javob bering, tahrirlang, uzating va oʻchiring; xabarga emoji qoʻying; bir nechta suratni birga, video, fayl, musiqa, stiker, GIF, ovozli xabar va dumaloq video yuboring. Suratni yuborishdan oldin kesish, burish, ustiga chizish va yozish, videoni esa kesish, kichraytirish va ovozini oʻchirish mumkin. Rasmlar, Fayllar va Brauzerdan Chittakka, Chittakdan boshqa ilovalarga ulashing. Xabar yuborilgani, yetkazilgani va oʻqilgani koʻrinadi, xohlasangiz, belgilangan vaqtdan keyin oʻzi oʻchadi.
 
-Ovozli qoʻngʻiroq qiling: u ikki telefon orasida toʻgʻridan-toʻgʻri boradi. Oʻrtada hech kim yoʻqligiga ishonch hosil qilish uchun xavfsizlik raqamlaringizni solishtiring.
+Ovozli yoki video qoʻngʻiroq qiling: u ikki telefon orasida toʻgʻridan-toʻgʻri boradi. Oʻrtada hech kim yoʻqligiga ishonch hosil qilish uchun xavfsizlik raqamlaringizni solishtiring.
 
 Musanna hisobingiz bilan kiring, bir vaqtda uchtagacha hisob ishlaydi. Boshqa qurilmalaringizni kod bilan ulang: suhbatlar yangi qurilmaga ham oʻtadi. Ilovani alohida parol bilan qulflang, oxirgi faolligingizni kim koʻrishini tanlang, istamagan odamingizni bloklang.
 
-Hozircha yoʻq: qoʻngʻiroqda video, dumaloq video yozish va GIF tanlab yuborish. Xabarlar telefonda 16 MB gacha joyda, uning qulfi bilan shifrlangan holda saqlanadi; joy toʻlsa, avval eng eskilari oʻchadi.
+GIF’lar KLIPY’dan qidiriladi: u qidirgan soʻzingiz va manzilingizni koʻradi, kimga yozayotganingizni bilmaydi; Maxfiylik boʻlimida oʻchirib qoʻyish mumkin. Xabarlar telefonda 16 MB gacha joyda, uning qulfi bilan shifrlangan holda saqlanadi; joy toʻlsa, avval eng eskilari oʻchadi.
 
 Eng yangi Bek OS kerak; eskirogʻida u ochilmaydi.
 """
 ru = """
 Chittak для Bek OS: сообщения, файлы и звонки, которые можете открыть только вы и ваш собеседник. Они шифруются на вашем телефоне и открываются на его телефоне, сервер прочесть их не может.
 
-Пишите, отвечайте, исправляйте, пересылайте и удаляйте; ставьте сообщению эмодзи; отправляйте несколько фото сразу, видео, файлы, музыку, стикеры и голосовые сообщения. Фото перед отправкой можно обрезать, повернуть, рисовать и писать на нём. Видно, когда сообщение отправлено, доставлено и прочитано, а через выбранное вами время оно может исчезнуть само.
+Пишите, отвечайте, исправляйте, пересылайте и удаляйте; ставьте сообщению эмодзи; отправляйте несколько фото сразу, видео, файлы, музыку, стикеры, GIF, голосовые сообщения и круглые видео. Фото перед отправкой можно обрезать, повернуть, рисовать и писать на нём, а видео — обрезать, уменьшить или оставить без звука. Делитесь в Chittak из фото, файлов и браузера, а из Chittak — с другими приложениями. Видно, когда сообщение отправлено, доставлено и прочитано, а через выбранное вами время оно может исчезнуть само.
 
-Звоните голосом — напрямую между двумя телефонами. Сравните коды безопасности, чтобы убедиться, что между вами никого нет.
+Звоните голосом или с видео — напрямую между двумя телефонами. Сравните коды безопасности, чтобы убедиться, что между вами никого нет.
 
 Вход — через учётную запись Musanna, до трёх аккаунтов сразу. Другие свои устройства привязывайте кодом: чаты перейдут и на новое. Закройте приложение своим паролем, выберите, кто видит время вашего захода, заблокируйте, кого не хотите слышать.
 
-Пока нет: видео в звонках, записи круглых видео и выбора GIF для отправки. Сообщения хранятся на телефоне, зашифрованные его блокировкой, до 16 МБ; когда место заканчивается, первыми удаляются самые старые.
+GIF ищутся в KLIPY: он видит слова поиска и ваш адрес, но не то, кому вы пишете; отключить их можно в разделе «Конфиденциальность». Сообщения хранятся на телефоне, зашифрованные его блокировкой, до 16 МБ; когда место заканчивается, первыми удаляются самые старые.
 
 Нужна самая новая Bek OS; на более старой приложение не запустится.
 """
 
 [news]
-en = "Stickers, emoji and GIFs move on their own: a chat with them scrolls and types without a hitch. It needs the newest Bek OS."
-uz = "Stiker, emoji va GIF’lar endi alohida harakatlanadi: ular bor suhbat ham qotmay suriladi va yoziladi. Eng yangi Bek OS kerak."
-ru = "Стикеры, эмодзи и GIF движутся сами по себе: чат с ними листается и пишется без рывков. Нужна новейшая Bek OS."
+en = "Video in calls, round video messages, a video cut, made smaller or silent before it goes, GIFs to choose from, and sharing with your other apps. Tabs glide with your finger. It needs the newest Bek OS."
+uz = "Videoqoʻngʻiroq, dumaloq video xabarlar, videoni yuborishdan oldin kesish, kichraytirish va ovozini oʻchirish, GIF tanlab yuborish hamda boshqa ilovalar bilan ulashish. Sahifalar barmoq bilan silliq suriladi. Eng yangi Bek OS kerak."
+ru = "Видеозвонки, круглые видеосообщения, обрезка, уменьшение и отключение звука видео перед отправкой, выбор GIF и обмен с другими приложениями. Вкладки плавно следуют за пальцем. Нужна новейшая Bek OS."
